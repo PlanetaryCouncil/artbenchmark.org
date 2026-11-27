@@ -1,0 +1,131 @@
+{
+  "id": "003",
+  "title": "Reality Is Multidimensional (and Chaotic)",
+  "declared": "2026-11-27",
+  "declaration": "Specimen №3. The white rabbit from Specimen №1, now the whole subject: it leaps out of the rabbit hole toward you, across a grid of dimensions, under a sentence that is interrupted by its own second half. Signed.",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 1254,
+    "height": 1254,
+    "source_sha256": "c5a8a8f327b8f52673aafdb0b3fef159d3fe6298d5b1c1dbd2f3a84b49045863",
+    "source_format": "webp",
+    "alt": "A white rabbit made of glowing wireframe lines leaps from left to right, out of a swirling magenta and orange vortex, a rabbit hole. Above, in thick blue extruded neon letters: reality is multidimensional. Below left, scrawled in sparking handwriting: and chaotic. Wireframe cubes, hexagons and icosahedra float over a blue perspective grid that recedes to the right. Small lowercase text laid along a grid line reads: marsita the ultra."
+  },
+  "provenance": "Signed in the image: “marsita the ultra”. Date of making and tools: to be recorded.",
+  "keywords_from_artist": ["rabbit hole", "white rabbit", "perspectives", "font", "isometric", "symbolism", "clarity", "lovely signature", "ultra"],
+
+  "symbols": [
+    { "id": "inscription", "name": "The headline", "family": "text",
+      "box": [2.0, 2.8, 93.3, 31.9],
+      "reads": "“reality is multidimensional” in heavy, lowercase, extruded neon: solid letters with depth, lit from inside by the same constellation lines as everything else.",
+      "role": "The statement. Its type is itself three-dimensional: the letters have the extra dimension they describe." },
+
+    { "id": "chaos-scrawl", "name": "The chaos scrawl", "family": "text",
+      "box": [2.8, 67.0, 43.9, 23.9],
+      "reads": "“and chaotic”, scratched in sparks, uneven, half-legible. A different hand entirely.",
+      "role": "The interruption. The second typeface is the argument: order states its thesis, chaos adds a footnote in its own handwriting." },
+
+    { "id": "rabbit-hole", "name": "The rabbit hole", "family": "portal",
+      "box": [8.0, 33.5, 37.5, 39.1],
+      "reads": "A black vortex ringed in magenta and orange threads, spinning, with streaks of light pouring out of it.",
+      "role": "The other side. The only warm colour in the image apart from the scrawl: chaos lives here." },
+
+    { "id": "white-rabbit", "name": "The white rabbit", "family": "guide",
+      "box": [32.7, 33.9, 59.0, 35.9],
+      "reads": "A rabbit drawn as a constellation: a mesh of nodes and lines, with a lit eye, at full stretch mid-leap.",
+      "role": "The protagonist. Not leading you into the hole: coming out of it, toward this side, at speed." },
+
+    { "id": "sacred-solids", "name": "The isometric solids", "family": "structure",
+      "box": [71.8, 3.2, 25.5, 22.3],
+      "reads": "Wireframe cubes, hexagons and icosahedra floating in the upper right and scattered over the floor, drawn in isometric line.",
+      "role": "Dimensions made into objects. Each is a 3D form flattened onto a 2D plane, which is the headline's claim in miniature." },
+
+    { "id": "perspective-grid", "name": "The perspective grid", "family": "field",
+      "box": [46.3, 68.6, 53.7, 31.4],
+      "reads": "A blue grid floor receding to the right, crossed by beams and nodes.",
+      "role": "The ground the rabbit runs over: space as coordinates. Order's half of the picture." },
+
+    { "id": "code-rain", "name": "The data columns", "family": "interface",
+      "box": [92.5, 33.5, 7.5, 18.3],
+      "reads": "Faint columns of tiny characters at the right edge, almost lost in the mesh.",
+      "role": "A quiet echo of the code faces in №1 and №2. The machine layer is still here, but in the margin now." },
+
+    { "id": "signature", "name": "The signature", "family": "text",
+      "box": [57.0, 91.7, 16.7, 8.3],
+      "reads": "“marsita the ultra” in small lowercase, laid along a grid line in perspective.",
+      "role": "Signed into the space rather than onto the surface: the name obeys the image's geometry like any other object in it." }
+  ],
+
+  "palette": [
+    { "hex": "#070525", "name": "Deep space", "where": "the ground: the darkest third of the image" },
+    { "hex": "#10105A", "name": "Grid navy", "where": "the field behind the mesh" },
+    { "hex": "#2D49B6", "name": "Dimension blue", "where": "the headline's body, the grid" },
+    { "hex": "#5B92E3", "name": "Signal blue", "where": "lit edges, beams, the solids" },
+    { "hex": "#ADB1DD", "name": "Rabbit white", "where": "the rabbit's mesh" },
+    { "hex": "#BA42BD", "name": "Chaos magenta", "where": "the hole and the scrawl" },
+    { "hex": "#F3A66B", "name": "Ember orange", "where": "the inner rim of the hole and the scrawl's sparks" }
+  ],
+
+  "relations": [
+    { "type": "emerges-from", "from": "white-rabbit", "to": "rabbit-hole",
+      "note": "The usual story runs the other way: you follow the rabbit down the hole. Here it comes out, toward you. The other side is visiting." },
+    { "type": "becomes", "from": "white-rabbit", "to": "001/white-rabbit",
+      "note": "In Specimen №1 the rabbit was a small guide at the left edge. Here it fills the frame. The building block has been promoted to a subject." },
+    { "type": "becomes", "from": "rabbit-hole", "to": "001/hexagon-portal",
+      "note": "№1's doorway was neat geometry; this one is a vortex. The portal has turned chaotic, as the caption says." },
+    { "type": "interrupts", "from": "chaos-scrawl", "to": "inscription",
+      "note": "Two typefaces, two halves of one sentence. Extruded, ordered, blue; then scrawled, sparking, warm. The font carries the meaning." },
+    { "type": "rhymes", "from": "chaos-scrawl", "to": "rabbit-hole",
+      "note": "Same magenta and ember: “chaotic” and the hole share a colour, so chaos is where the rabbit comes from." },
+    { "type": "made-of", "from": "white-rabbit", "to": "perspective-grid",
+      "note": "The rabbit is drawn in the same nodes and lines as the grid and the headline. Guide, ground and text are one material." },
+    { "type": "lies-on", "from": "signature", "to": "perspective-grid",
+      "note": "The name follows a grid line into the distance." },
+    { "type": "echoes", "from": "sacred-solids", "to": "inscription",
+      "note": "Isometric solids are 3D drawn in 2D: the headline's claim, as objects." }
+  ],
+
+  "reading": [
+    "Clarity first. One creature, one action, one sentence. The rabbit leaps from left to right, which is the direction we read, so the image and the text move together. Of the three specimens this is the easiest to take in from across a room, or at thumbnail size in a feed.",
+    "The rabbit has been promoted. In Specimen №1 it was a small spectral guide at the edge of the frame. Here it is the whole subject, and it runs the wrong way through the story: not down the rabbit hole, but out of it, toward you. You don't have to go to the other side, because the other side is coming.",
+    "The font is the argument. “reality is multidimensional” is set in heavy, extruded, ordered blue: letters that literally have a third dimension. Then “and chaotic” arrives in a different hand, scratched in sparks, in the warm colours of the hole. The sentence is interrupted by its own second half. Order makes the claim; chaos signs the footnote.",
+    "Everything is made of one material: the rabbit, the letters, the grid and the solids are all nodes joined by lines of light. Perspective and isometry sit side by side. The floor recedes to a vanishing point while the solids stay flat-projected, so the image holds two ways of drawing space at once. That is multidimensional, shown rather than told.",
+    "Then the signature: “marsita the ultra”, small, lowercase, laid along a grid line in perspective. It is not stamped on the surface but placed in the space, obeying its geometry. A lovely, quiet decision."
+  ],
+
+  "critique": [
+    "The headline is heavy. Extruded neon lettering is a familiar look, and at this weight it crowds the rabbit's ears and competes with the rabbit for first read. A lighter headline would let the rabbit lead.",
+    "“and” is nearly illegible. The scrawl should be wild, but if a viewer misses “and” the sentence loses its turn.",
+    "The lower right is the busiest passage: grid, beams, solids and nodes all at the same brightness. It is where the signature lives, and it nearly swallows it.",
+    "Unlike №1 and №2 there is no anatomy problem: the rabbit is well drawn and its pose reads instantly."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 7,
+        "why": "Dimensions given form as a grid and solids, and the other side given a doorway." },
+      { "criterion": "Compress complexity", "score": 8,
+        "why": "A worldview in one sentence and one leap. The typeface split compresses order and chaos into a single line." },
+      { "criterion": "Generate emotion", "score": 7,
+        "why": "Exhilaration. Speed, glow, the lit eye: it feels like being overtaken." },
+      { "criterion": "Spark discussion", "score": 7,
+        "why": "“and chaotic” is the hook: is it a confession, a warning or a joke?" },
+      { "criterion": "Force a reflection", "score": 6,
+        "why": "The reversed rabbit hole rewards a second look, but the image moves too fast to make you stop." },
+      { "criterion": "Reprogram your brain", "score": 7,
+        "why": "The rabbit leaving the hole flips a story everyone knows." },
+      { "criterion": "Fill the room with energy", "score": 9,
+        "why": "Maximum velocity. The densest light of the three specimens, all of it moving in one direction." },
+      { "criterion": "Inspire you to do something", "score": 7,
+        "why": "The instinct is to chase it. It is going somewhere and you want to know where." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 8,
+        "why": "One clear diagonal, one material, a strong palette split of cool order against warm chaos, and no render artefacts." }
+    ],
+    "overall": 8,
+    "overall_label": "Great",
+    "to_reach_next": "To reach 9 (Wow): lighten the headline so the rabbit leads, make “and” readable, and dim the lower right so the signature has room."
+  }
+}

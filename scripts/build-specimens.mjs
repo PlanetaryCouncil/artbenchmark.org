@@ -60,7 +60,7 @@ for (const [n, id] of ids.entries()) {
   // Largest first, so smaller outlines sit on top and stay hoverable.
   const hot = [...s.symbols].sort((a, b) => b.box[2] * b.box[3] - a.box[2] * a.box[3]).map(x => {
     const [l, t, w, h] = x.box;
-    return `<a class="hot" href="#${esc(x.id)}" data-id="${esc(x.id)}" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%" aria-label="${esc(x.name)}"><span>${esc(x.name)}</span></a>`;
+    return `<a class="hot${l + w / 2 > 50 ? ' hot-r' : ''}" href="#${esc(x.id)}" data-id="${esc(x.id)}" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%" aria-label="${esc(x.name)}"><span>${esc(x.name)}</span></a>`;
   }).join('\n            ');
 
   const alsoIn = x => {
