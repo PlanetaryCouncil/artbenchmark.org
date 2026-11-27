@@ -1,0 +1,196 @@
+// Builds the specimen pages and the shared lexicon from the data files.
+//
+//   node scripts/build-specimens.mjs
+//
+// Source of truth: specimens/NNN/specimen.json (+ specimen.jpg, blocks/<symbol-id>.jpg).
+// Generated:       specimens/NNN/index.html and specimens/lexicon.json.
+// Never edit the generated files by hand; edit the JSON and re-run.
+
+import { readdir, readFile, writeFile, access } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const dir = join(root, 'specimens');
+const SITE = 'https://artbenchmark.org';
+const LABELS = { 0: 'Sloppy', 1: 'Sloppy', 2: 'Sloppy', 3: 'Sloppy', 4: 'Acceptable', 5: 'Acceptable',
+  6: 'Nice', 7: 'Really good', 8: 'Great', 9: 'Wow', 10: 'Ultra', 11: 'Beyond' };
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const exists = p => access(p).then(() => true, () => false);
+const meter = n => `<span class="meter" role="img" aria-label="${n} of 11">${
+  Array.from({ length: 11 }, (_, i) => `<i${i < n ? ' class="on"' : ''}></i>`).join('')}</span>`;
+
+const ids = (await readdir(dir, { withFileTypes: true }))
+  .filter(d => d.isDirectory() && /^\d{3,}$/.test(d.name)).map(d => d.name).sort();
+
+const lexicon = {};
+
+for (const id of ids) {
+  const base = join(dir, id);
+  const s = JSON.parse(await readFile(join(base, 'specimen.json'), 'utf8'));
+  if (s.id !== id) throw new Error(`specimens/${id}: id field is "${s.id}"`);
+  const byId = Object.fromEntries(s.symbols.map(x => [x.id, x]));
+  for (const x of s.symbols) {
+    if (!(await exists(join(base, 'blocks', `${x.id}.jpg`)))) throw new Error(`specimens/${id}: missing blocks/${x.id}.jpg`);
+    const entry = lexicon[x.id] ??= { name: x.name, family: x.family, seen_in: [] };
+    entry.seen_in.push({ specimen: id, block: `specimens/${id}/blocks/${x.id}.jpg`, box: x.box, reads: x.reads });
+  }
+  const name = v => byId[v]?.name ?? v;
+  const url = `${SITE}/specimens/${id}/`;
+  const num = String(Number(id));
+
+  const hot = s.symbols.map(x => {
+    const [l, t, w, h] = x.box;
+    return `<a class="hot" href="#${esc(x.id)}" data-id="${esc(x.id)}" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%" aria-label="${esc(x.name)}"><span>${esc(x.name)}</span></a>`;
+  }).join('\n            ');
+
+  const cards = s.symbols.map((x, i) => `
+          <li class="block" id="${esc(x.id)}" data-id="${esc(x.id)}">
+            <img src="blocks/${esc(x.id)}.jpg" alt="" loading="lazy">
+            <div>
+              <p class="block-meta">${String(i + 1).padStart(2, '0')} · ${esc(x.family)}</p>
+              <h3>${esc(x.name)}</h3>
+              <p>${esc(x.reads)}</p>
+              <p class="role">${esc(x.role)}</p>
+            </div>
+          </li>`).join('');
+
+  const rel = s.relations.map(r => `
+          <li><span class="rel">${esc(name(r.from))} <em>${esc(r.type)}</em> ${esc([].concat(r.to).map(name).join(' ↔ '))}</span>${esc(r.note)}</li>`).join('');
+
+  const crit = s.benchmark.criteria.map(c => `
+            <tr><th scope="row">${esc(c.criterion)}<span>${esc(c.why)}</span></th><td>${meter(c.score)}<b>${c.score}</b></td></tr>`).join('');
+
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'VisualArtwork', name: s.title, url,
+    image: `${url}${s.image.file}`, width: `${s.image.width} px`, height: `${s.image.height} px`,
+    artform: 'Digital image', description: s.reading[0],
+    creator: { '@type': 'Organization', name: s.collection },
+    keywords: s.symbols.map(x => x.name.replace(/^The /, '')).join(', ')
+  };
+
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffbee">
+  <meta name="color-scheme" content="light">
+  <title>Specimen №${num}: ${esc(s.title)} | Art Benchmark</title>
+  <meta name="description" content="${esc(s.declaration)} ${esc(s.symbols.length)} building blocks, read and scored.">
+  <link rel="canonical" href="${url}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Art Benchmark">
+  <meta property="og:url" content="${url}">
+  <meta property="og:title" content="Specimen №${num}: ${esc(s.title)}">
+  <meta property="og:description" content="${esc(s.declaration)}">
+  <meta property="og:image" content="${url}${s.image.file}">
+  <meta property="og:image:alt" content="${esc(s.image.alt)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PlanetCouncil">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/specimens/specimen.css">
+  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Art Benchmark home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
+        <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
+      </a>
+      <span class="status"><span aria-hidden="true"></span> Specimen №${num}</span>
+    </header>
+
+    <main id="main" class="specimen">
+      <section class="specimen-head">
+        <p class="eyebrow">Specimen №${num} · declared ${esc(s.declared)} · ${esc(s.symbols.length)} building blocks</p>
+        <h1>${esc(s.title)}</h1>
+        <p class="description">${esc(s.declaration)}</p>
+      </section>
+
+      <section class="specimen-grid">
+        <figure class="plate">
+          <input type="checkbox" id="show-blocks" checked>
+          <div class="plate-img">
+            <img src="${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" fetchpriority="high" alt="${esc(s.image.alt)}">
+            ${hot}
+          </div>
+          <figcaption><label for="show-blocks">Outline the building blocks</label><a class="text-link" href="${esc(s.image.file)}">Full size <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+
+        <div class="reading">
+          <h2>Reading</h2>
+          ${s.reading.map(p => `<p>${esc(p)}</p>`).join('\n          ')}
+          <div class="verdict">
+            <span class="verdict-n">${s.benchmark.overall}</span>
+            <span><strong>${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</strong><br>on the ${esc(s.benchmark.scale)} scale · ${esc(s.benchmark.assessor)}</span>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="blocks-title">
+        <div class="figure-heading"><h2 id="blocks-title">The building blocks</h2><span>${esc(s.symbols.length)}</span></div>
+        <p class="section-note">Each symbol cut out of the specimen, named and catalogued in the shared <a href="/specimens/lexicon.json">lexicon</a>. Future works are built from these blocks and traced back to them.</p>
+        <ol class="blocks">${cards}
+        </ol>
+      </section>
+
+      <section aria-labelledby="grammar-title">
+        <div class="figure-heading"><h2 id="grammar-title">The grammar</h2><span>${esc(s.relations.length)}</span></div>
+        <p class="section-note">The symbols are the vocabulary; the relations between them make the work.</p>
+        <ul class="relations">${rel}
+        </ul>
+      </section>
+
+      <section aria-labelledby="bench-title">
+        <div class="figure-heading"><h2 id="bench-title">Against the benchmark</h2><span>${esc(s.benchmark.scale)}</span></div>
+        <table class="bench">
+          <thead><tr><th scope="col">Art should…</th><th scope="col">0–11</th></tr></thead>
+          <tbody>${crit}
+          </tbody>
+          <tfoot><tr><th scope="row">Overall<span>${esc(s.benchmark.to_reach_next)}</span></th><td>${meter(s.benchmark.overall)}<b>${s.benchmark.overall}</b></td></tr></tfoot>
+        </table>
+        <h3 class="critique-title">Critique</h3>
+        <ul class="critique">
+          ${s.critique.map(c => `<li>${esc(c)}</li>`).join('\n          ')}
+        </ul>
+        <p class="section-note">Scored by AI in a single pass. Disagree? <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Argue it in the Telegram ↗</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
+      <nav aria-label="Find us elsewhere">
+        <a href="/">The benchmark</a>
+        <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
+        <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  </div>
+  <script>
+    // Pair each outline on the plate with its card: hovering either lights both.
+    for (const el of document.querySelectorAll('[data-id]')) {
+      const pair = on => document.querySelectorAll('[data-id="' + el.dataset.id + '"]').forEach(n => n.classList.toggle('lit', on));
+      el.addEventListener('mouseenter', () => pair(true));
+      el.addEventListener('mouseleave', () => pair(false));
+    }
+  </script>
+</body>
+</html>
+`;
+  await writeFile(join(base, 'index.html'), html);
+  console.log(`specimens/${id}/index.html  (${s.symbols.length} blocks, ${s.relations.length} relations)`);
+}
+
+const sorted = Object.fromEntries(Object.entries(lexicon).sort(([a], [b]) => a.localeCompare(b)));
+await writeFile(join(dir, 'lexicon.json'), JSON.stringify({
+  about: 'Every symbol identified across the specimens: the building blocks of the collection. Generated by scripts/build-specimens.mjs; do not edit by hand.',
+  specimens: ids.length,
+  symbols: sorted
+}, null, 2) + '\n');
+console.log(`specimens/lexicon.json  (${Object.keys(sorted).length} symbols across ${ids.length} specimen${ids.length === 1 ? '' : 's'})`);

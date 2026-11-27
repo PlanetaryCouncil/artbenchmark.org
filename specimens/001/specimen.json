@@ -1,0 +1,140 @@
+{
+  "id": "001",
+  "title": "Memetic Hacker: Permission Not Required",
+  "declared": "2026-11-27",
+  "declaration": "Specimen №1. Declared an artifact: the first work entered into the benchmark and taken apart into its building blocks.",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 1024,
+    "height": 1024,
+    "source_sha256": "a56946bd540470a4106e74ec75edb0b8888ec980f7d56d82594df96f5a5ff1a4",
+    "source_format": "webp",
+    "alt": "A hooded figure with arms crossed. Where the face should be, green code rains down. A glowing golden heart of concentric rings burns at the chest. To the left, a world of green: code, hexagons and a glowing white rabbit. To the right, an orange spiral galaxy and a starfield. Rainbow streams of light and social media icons sweep across the bottom. The title reads: Memetic hacker: permission not required."
+  },
+  "provenance": "Supplied by the artist. Date of making and tools: to be recorded.",
+
+  "symbols": [
+    { "id": "inscription", "name": "The inscription", "family": "text",
+      "box": [12.7, 2.9, 72.3, 11.5],
+      "reads": "“Memetic hacker: permission not required.” A title that is also a licence: it grants itself.",
+      "role": "Names the thesis. Without it the image is a mood; with it, a manifesto." },
+
+    { "id": "hooded-figure", "name": "The hooded figure", "family": "figure",
+      "box": [22.9, 15.6, 55.2, 78.1],
+      "reads": "The anonymous hacker of stock photography, standing still. Anonymous, so anyone can stand inside it.",
+      "role": "The bridge. It stands exactly on the seam between the green world and the cosmic one." },
+
+    { "id": "code-face", "name": "The code face", "family": "interface",
+      "box": [41.5, 24.4, 17.6, 21.0],
+      "reads": "No face, only falling green code. The person has become the signal.",
+      "role": "The first swap: face → information. Identity replaced by transmission." },
+
+    { "id": "radiant-heart", "name": "The radiant heart", "family": "energy",
+      "box": [38.6, 51.3, 24.4, 22.0],
+      "reads": "A heart drawn as concentric rings, the brightest point in the image, with a beam running up through the figure.",
+      "role": "The second swap, and the turn of the whole piece: the hacker's power source is love, not malice." },
+
+    { "id": "crossed-arms", "name": "The crossed arms", "family": "figure",
+      "box": [34.7, 65.9, 38.6, 12.2],
+      "reads": "Arms folded just under the heart. Refusal, patience, guard.",
+      "role": "Body language for “permission not required”. It is not asking." },
+
+    { "id": "white-rabbit", "name": "The white rabbit", "family": "guide",
+      "box": [3.4, 52.2, 22.0, 21.0],
+      "reads": "A spectral white rabbit, mid-leap, eye lit. Follow it.",
+      "role": "The invitation. The only creature in the image, and the only thing in motion toward the viewer." },
+
+    { "id": "hexagon-portal", "name": "The hexagon portal", "family": "portal",
+      "box": [0.0, 36.6, 23.0, 22.5],
+      "reads": "Nested green hexagons around a light: a doorway built from geometry.",
+      "role": "Where the rabbit comes from. The way in." },
+
+    { "id": "code-rain", "name": "The code rain", "family": "interface",
+      "box": [0.0, 0.0, 11.7, 32.2],
+      "reads": "Vertical streams of green characters at the edge of the frame.",
+      "role": "Establishes the left half as the machine world, and rhymes with the code face." },
+
+    { "id": "node-network", "name": "The node network", "family": "field",
+      "box": [2.0, 16.6, 39.1, 24.4],
+      "reads": "Glowing nodes joined by lines and arcs: a circuit, a constellation, a social graph.",
+      "role": "The network the meme travels through." },
+
+    { "id": "orb-nucleus", "name": "The orb nucleus", "family": "energy",
+      "box": [26.2, 17.4, 11.2, 10.3],
+      "reads": "A violet-white star with orbits and crosshairs: an atom, a target, a seed.",
+      "role": "A second centre of light that answers the heart. The idea before it spreads." },
+
+    { "id": "spiral-galaxy", "name": "The spiral galaxy", "family": "cosmos",
+      "box": [66.4, 27.8, 31.7, 23.4],
+      "reads": "An orange spiral galaxy in a dense starfield.",
+      "role": "Anchors the right half as the cosmic world: scale, origin, the long view." },
+
+    { "id": "light-streams", "name": "The rainbow streams", "family": "field",
+      "box": [67.4, 70.3, 32.6, 28.3],
+      "reads": "Bands of spectrum light sweeping in from the lower right.",
+      "role": "The spread itself: motion, speed, the whole spectrum carried outward." },
+
+    { "id": "social-icons", "name": "The platform icons", "family": "platform",
+      "box": [12.5, 84.8, 31.7, 12.9],
+      "reads": "Social media icons drifting on the stream: two birds, Facebook twice, Instagram, and two icons that belong to no real platform.",
+      "role": "Where the signal lands. Also the weakest passage, see the critique." }
+  ],
+
+  "relations": [
+    { "type": "replaces", "from": "code-face", "to": "face",
+      "note": "Face swapped for code. The person becomes the transmission." },
+    { "type": "replaces", "from": "radiant-heart", "to": "chest",
+      "note": "Where a reactor, a logo or a weapon would go, a heart." },
+    { "type": "bridges", "from": "hooded-figure", "to": ["code-rain", "spiral-galaxy"],
+      "note": "Machine world on the left (green, cool), cosmos on the right (orange, warm). The figure stands on the seam." },
+    { "type": "beams", "from": "radiant-heart", "to": "code-face",
+      "note": "A vertical line runs from the heart up into the face: the signal is powered from the chest." },
+    { "type": "emerges-from", "from": "white-rabbit", "to": "hexagon-portal",
+      "note": "The guide leaves the doorway toward the viewer." },
+    { "type": "carries", "from": "light-streams", "to": "social-icons",
+      "note": "The spectrum carries the signal onto the platforms." },
+    { "type": "answers", "from": "orb-nucleus", "to": "radiant-heart",
+      "note": "Two lights: the idea (upper left) and the love that powers it (centre)." }
+  ],
+
+  "reading": [
+    "Thirteen symbols, but the work is not the count. It is the grammar between them. Two swaps carry it: the face becomes code, and the chest becomes a heart. A hacker whose identity is the signal and whose engine is love. Everything else is setting.",
+    "The setting is a split. On the left is a green machine world of code rain, hexagons and a circuit of nodes. On the right is an orange cosmos with a galaxy and stars. The figure stands exactly on the seam, so it reads as a bridge between the made world and the given one. The rabbit and the portal sit on the machine side. The invitation comes from the code.",
+    "The title does what a caption usually can't: it turns the hood from a threat into a licence. Permission not required, because what is being spread is a heart."
+  ],
+
+  "critique": [
+    "The platform icons are the weakest passage. The bird appears twice, Facebook twice, and two of the icons are no real platform. They read as a render artefact and date the image. Remove them, or replace them with real, deliberate marks.",
+    "The hands and lower sleeves are soft and anatomically loose. They are tolerable because the eye is held by the heart, but a close crop exposes them.",
+    "Thirteen symbols is at the edge of what one frame holds. The image survives it because of the strict central symmetry and the single brightest point. A second work could take the same grammar with a third of the symbols."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 7,
+        "why": "Shows the hidden motive (the heart) inside the figure the culture reads as a threat." },
+      { "criterion": "Compress complexity", "score": 6,
+        "why": "A whole thesis about memes and agency in one frame, but it leans on the title and on symbol count to get there." },
+      { "criterion": "Generate emotion", "score": 6,
+        "why": "Warmth, wonder. The facelessness never turns menacing because the heart outshines it." },
+      { "criterion": "Spark discussion", "score": 8,
+        "why": "“Permission not required” is a provocation. People will argue with it, which is the point." },
+      { "criterion": "Force a reflection", "score": 6,
+        "why": "Asks what you would broadcast if nobody had to approve it." },
+      { "criterion": "Reprogram your brain", "score": 6,
+        "why": "Hacker → heart is a genuine reframe; it lands once, then becomes familiar." },
+      { "criterion": "Fill the room with energy", "score": 8,
+        "why": "Full saturation, two light sources, motion in every corner. It is loud on any wall or feed." },
+      { "criterion": "Inspire you to do something", "score": 7,
+        "why": "It is a call to post. The rabbit and the streams both point outward." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 6,
+        "why": "Strong symmetry and a single focal point; let down by the icons and the hands." }
+    ],
+    "overall": 7,
+    "overall_label": "Really good",
+    "to_reach_next": "To reach 8 (Great): cut the platform icons, keep the heart as the only hot colour, and let the code face carry one legible glyph."
+  }
+}

@@ -6,7 +6,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, 'dist');
 // Explicitly select public files, so deployment cannot include repository tooling,
 // local credentials, node_modules, or the syndication ledger.
-const publicFiles = ['index.html', 'styles.css', 'favicon.ico', 'robots.txt', 'sitemap.xml', 'assets'];
+const publicFiles = ['index.html', 'styles.css', 'favicon.ico', 'robots.txt', 'sitemap.xml', 'assets', 'specimens'];
 for (const name of publicFiles) await stat(join(root, name));
 await rm(output, { recursive: true, force: true });
 await mkdir(output);

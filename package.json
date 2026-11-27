@@ -6,7 +6,8 @@
   "scripts": {
     "syndicate": "node syndicate.mjs",
     "dry-run": "node syndicate.mjs --dry-run",
-    "build:site": "node scripts/build-static.mjs",
+    "build:specimens": "node scripts/build-specimens.mjs",
+    "build:site": "node scripts/build-specimens.mjs && node scripts/build-static.mjs",
     "deploy": "bash scripts/publish-cloudflare.sh",
     "deploy:check": "bash scripts/publish-cloudflare.sh --dry-run",
     "verify:live": "node scripts/verify-live.mjs"

@@ -19,6 +19,7 @@ to GitHub Pages does not update that Worker. `CNAME` retains the GitHub Pages do
 - `assets/share-preview.svg` / `.png` — editable source and 1200 × 630 social preview.
 - `assets/favicon.svg`, `favicon.ico`, and `assets/apple-touch-icon.png` — site icons.
 - `robots.txt` / `sitemap.xml` — crawler discovery.
+- `specimens/` — dissected works; see below.
 
 Open `index.html` through a local static server to preview root-relative asset links.
 When changing the public domain, update `CNAME`, the canonical URL, social image URLs,
@@ -61,6 +62,34 @@ login or environment; never commit them.
 
 For Cloudflare Workers Builds, use `npm run build:site` as the build command and
 `npx wrangler@4.162.0 deploy` as the deploy command with `main` as the production branch.
+
+## Specimens: works taken apart into building blocks
+
+`/specimens/001/` is Specimen №1, *Memetic Hacker: Permission Not Required*. A specimen
+is a work declared an artifact and dissected: every symbol in it is located on the image,
+cut out as its own block, named, and read. The relations between the symbols (what replaces
+what, what bridges what) are recorded separately. Finally the work is scored against the
+provisional v.01 benchmark, on all nine "Art should…" criteria and the 0–11 scale.
+
+```
+specimens/
+  001/
+    specimen.json      ← the source of truth: symbols, relations, reading, critique, scores
+    specimen.jpg       ← the work
+    blocks/<id>.jpg    ← one cut-out per symbol, named by the symbol's id
+    index.html         ← generated
+  lexicon.json         ← generated: every symbol across all specimens, with where it appears
+  specimen.css
+```
+
+Each symbol has a `box` of `[left, top, width, height]` in percent of the image, so blocks
+can be re-cut at any resolution. Symbol ids are shared across specimens: when a later work
+reuses the white rabbit, give it the id `white-rabbit` and the lexicon will list both
+appearances. That is how the building blocks become a vocabulary.
+
+To add a specimen, create `specimens/NNN/` with `specimen.json`, `specimen.jpg` and the
+blocks, then run `node scripts/build-specimens.mjs`. Edit the JSON, never the generated
+HTML. Specimens are not in `WORKS`, so they are not broadcast by the syndicator.
 
 ## Future collection and existing syndication
 
