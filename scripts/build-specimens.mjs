@@ -25,26 +25,63 @@ const ids = (await readdir(dir, { withFileTypes: true }))
   .filter(d => d.isDirectory() && /^\d{3,}$/.test(d.name)).map(d => d.name).sort();
 
 const lexicon = {};
+const all = {};
 
+// Pass 1: load and validate everything, so pages can link across specimens.
 for (const id of ids) {
   const base = join(dir, id);
   const s = JSON.parse(await readFile(join(base, 'specimen.json'), 'utf8'));
   if (s.id !== id) throw new Error(`specimens/${id}: id field is "${s.id}"`);
-  const byId = Object.fromEntries(s.symbols.map(x => [x.id, x]));
+  all[id] = s;
   for (const x of s.symbols) {
     if (!(await exists(join(base, 'blocks', `${x.id}.jpg`)))) throw new Error(`specimens/${id}: missing blocks/${x.id}.jpg`);
     const entry = lexicon[x.id] ??= { name: x.name, family: x.family, seen_in: [] };
-    entry.seen_in.push({ specimen: id, block: `specimens/${id}/blocks/${x.id}.jpg`, box: x.box, reads: x.reads });
+    entry.seen_in.push({ specimen: id, name: x.name, block: `specimens/${id}/blocks/${x.id}.jpg`, box: x.box, reads: x.reads });
   }
-  const name = v => byId[v]?.name ?? v;
+}
+
+// Pass 2: write the pages.
+for (const [n, id] of ids.entries()) {
+  const base = join(dir, id);
+  const s = all[id];
+  const byId = Object.fromEntries(s.symbols.map(x => [x.id, x]));
+  // "face" → plain word; "crown" → this specimen's symbol; "001/crossed-arms" → link to another specimen.
+  const name = v => {
+    const m = /^(\d{3,})\/(.+)$/.exec(v);
+    if (!m) return esc(byId[v]?.name ?? v);
+    const other = all[m[1]]?.symbols.find(x => x.id === m[2]);
+    if (!other) throw new Error(`specimens/${id}: relation points at missing ${v}`);
+    return `<a href="/specimens/${m[1]}/#${esc(m[2])}">№${Number(m[1])} · ${esc(other.name)}</a>`;
+  };
+  const prev = ids[n - 1], next = ids[n + 1];
   const url = `${SITE}/specimens/${id}/`;
   const num = String(Number(id));
 
-  const hot = s.symbols.map(x => {
+  // Largest first, so smaller outlines sit on top and stay hoverable.
+  const hot = [...s.symbols].sort((a, b) => b.box[2] * b.box[3] - a.box[2] * a.box[3]).map(x => {
     const [l, t, w, h] = x.box;
     return `<a class="hot" href="#${esc(x.id)}" data-id="${esc(x.id)}" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%" aria-label="${esc(x.name)}"><span>${esc(x.name)}</span></a>`;
   }).join('\n            ');
 
+  const alsoIn = x => {
+    const others = lexicon[x.id].seen_in.filter(o => o.specimen !== id);
+    return others.length ? `\n              <p class="also">Also in ${others.map(o =>
+      `<a href="/specimens/${o.specimen}/#${esc(x.id)}">№${Number(o.specimen)}</a>`).join(', ')}</p>` : '';
+  };
+  const palette = s.palette?.length ? `
+      <section aria-labelledby="palette-title">
+        <div class="figure-heading"><h2 id="palette-title">The palette</h2><span>${s.palette.length}</span></div>
+        <ul class="palette">${s.palette.map(c => `
+          <li><span class="swatch" style="background:${esc(c.hex)}"></span><strong>${esc(c.name)}</strong><code>${esc(c.hex)}</code><span>${esc(c.where)}</span></li>`).join('')}
+        </ul>
+      </section>
+` : '';
+  const pager = (prev || next) ? `
+      <nav class="pager" aria-label="Specimens">
+        ${prev ? `<a href="/specimens/${prev}/">← №${Number(prev)} · ${esc(all[prev].title)}</a>` : '<span></span>'}
+        ${next ? `<a href="/specimens/${next}/">№${Number(next)} · ${esc(all[next].title)} →</a>` : '<span></span>'}
+      </nav>
+` : '';
   const cards = s.symbols.map((x, i) => `
           <li class="block" id="${esc(x.id)}" data-id="${esc(x.id)}">
             <img src="blocks/${esc(x.id)}.jpg" alt="" loading="lazy">
@@ -52,12 +89,12 @@ for (const id of ids) {
               <p class="block-meta">${String(i + 1).padStart(2, '0')} · ${esc(x.family)}</p>
               <h3>${esc(x.name)}</h3>
               <p>${esc(x.reads)}</p>
-              <p class="role">${esc(x.role)}</p>
+              <p class="role">${esc(x.role)}</p>${alsoIn(x)}
             </div>
           </li>`).join('');
 
   const rel = s.relations.map(r => `
-          <li><span class="rel">${esc(name(r.from))} <em>${esc(r.type)}</em> ${esc([].concat(r.to).map(name).join(' ↔ '))}</span>${esc(r.note)}</li>`).join('');
+          <li><span class="rel">${name(r.from)} <em>${esc(r.type)}</em> ${[].concat(r.to).map(name).join(r.type === 'bridges' ? ' ↔ ' : ', ')}</span>${esc(r.note)}</li>`).join('');
 
   const crit = s.benchmark.criteria.map(c => `
             <tr><th scope="row">${esc(c.criterion)}<span>${esc(c.why)}</span></th><td>${meter(c.score)}<b>${c.score}</b></td></tr>`).join('');
@@ -147,7 +184,7 @@ for (const id of ids) {
         </ul>
       </section>
 
-      <section aria-labelledby="bench-title">
+${palette}      <section aria-labelledby="bench-title">
         <div class="figure-heading"><h2 id="bench-title">Against the benchmark</h2><span>${esc(s.benchmark.scale)}</span></div>
         <table class="bench">
           <thead><tr><th scope="col">Art should…</th><th scope="col">0–11</th></tr></thead>
@@ -161,7 +198,7 @@ for (const id of ids) {
         </ul>
         <p class="section-note">Scored by AI in a single pass. Disagree? <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Argue it in the Telegram ↗</a></p>
       </section>
-    </main>
+${pager}    </main>
 
     <footer class="site-footer">
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>

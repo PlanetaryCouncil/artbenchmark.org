@@ -86,6 +86,9 @@ Each symbol has a `box` of `[left, top, width, height]` in percent of the image,
 can be re-cut at any resolution. Symbol ids are shared across specimens: when a later work
 reuses the white rabbit, give it the id `white-rabbit` and the lexicon will list both
 appearances. That is how the building blocks become a vocabulary.
+A relation can point into another specimen with `"NNN/symbol-id"`: Specimen №2's open
+hands `opens` `"001/crossed-arms"`, so the pages link to each other and read as a sequence.
+An optional `palette` list (`hex`, `name`, `where`) renders as swatches.
 
 To add a specimen, create `specimens/NNN/` with `specimen.json`, `specimen.jpg` and the
 blocks, then run `node scripts/build-specimens.mjs`. Edit the JSON, never the generated
