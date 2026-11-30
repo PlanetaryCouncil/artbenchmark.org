@@ -8,9 +8,17 @@ transcript, and links to Planetary Council, Telegram, Twitter / X and Instagram.
 
 ## Website
 
-Static HTML and CSS with no runtime dependencies. The production domains are attached
-to the Cloudflare Worker **artbenchmark**. GitHub Pages is also enabled, but publishing
-to GitHub Pages does not update that Worker. `CNAME` retains the GitHub Pages domain setting.
+Static HTML and CSS with no runtime dependencies. Two hosts serve the same files:
+
+- **GitHub Pages**, updated on every push to `main`:
+  https://planetarycouncil.github.io/artbenchmark.org/ (specimens at `/specimens/`).
+  No `CNAME` file, so Pages serves at the project path instead of redirecting to the domain.
+  `.nojekyll` publishes the files as they are.
+- **Cloudflare Worker `artbenchmark`** on artbenchmark.org, updated only by `npm run deploy`.
+
+All internal links are relative, so the same files work at a domain root and under the
+Pages project path. Absolute URLs (canonical, social images) use `SITE_URL` in
+`scripts/build-specimens.mjs`, which defaults to the GitHub Pages address.
 
 - `index.html` — page copy, links, accessible poster transcript, and social metadata.
 - `styles.css` — responsive cream, yellow and violet layout.
@@ -22,7 +30,7 @@ to GitHub Pages does not update that Worker. `CNAME` retains the GitHub Pages do
 - `specimens/` — dissected works; see below.
 
 Open `index.html` through a local static server to preview root-relative asset links.
-When changing the public domain, update `CNAME`, the canonical URL, social image URLs,
+When changing the public domain, update the canonical URL, social image URLs,
 `robots.txt` and `sitemap.xml` together. To update the share card, edit the SVG and
 export it as a 1200 × 630 PNG. Social platforms may cache old previews.
 

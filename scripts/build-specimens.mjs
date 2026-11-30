@@ -12,7 +12,9 @@ import { join } from 'node:path';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dir = join(root, 'specimens');
-const SITE = 'https://artbenchmark.org';
+// Where the pages are served. Internal links are relative, so the same files work
+// at a domain root or under a GitHub Pages project path.
+const SITE = process.env.SITE_URL || 'https://planetarycouncil.github.io/artbenchmark.org';
 const LABELS = { 0: 'Sloppy', 1: 'Sloppy', 2: 'Sloppy', 3: 'Sloppy', 4: 'Acceptable', 5: 'Acceptable',
   6: 'Nice', 7: 'Really good', 8: 'Great', 9: 'Wow', 10: 'Ultra', 11: 'Beyond' };
 
@@ -51,9 +53,10 @@ for (const [n, id] of ids.entries()) {
     if (!m) return esc(byId[v]?.name ?? v);
     const other = all[m[1]]?.symbols.find(x => x.id === m[2]);
     if (!other) throw new Error(`specimens/${id}: relation points at missing ${v}`);
-    return `<a href="/specimens/${m[1]}/#${esc(m[2])}">№${Number(m[1])} · ${esc(other.name)}</a>`;
+    return `<a href="${R}specimens/${m[1]}/#${esc(m[2])}">№${Number(m[1])} · ${esc(other.name)}</a>`;
   };
   const prev = ids[n - 1], next = ids[n + 1];
+  const R = '../../'; // from specimens/NNN/ back to the site root
   const url = `${SITE}/specimens/${id}/`;
   const num = String(Number(id));
 
@@ -66,7 +69,7 @@ for (const [n, id] of ids.entries()) {
   const alsoIn = x => {
     const others = lexicon[x.id].seen_in.filter(o => o.specimen !== id);
     return others.length ? `\n              <p class="also">Also in ${others.map(o =>
-      `<a href="/specimens/${o.specimen}/#${esc(x.id)}">№${Number(o.specimen)}</a>`).join(', ')}</p>` : '';
+      `<a href="${R}specimens/${o.specimen}/#${esc(x.id)}">№${Number(o.specimen)}</a>`).join(', ')}</p>` : '';
   };
   const palette = s.palette?.length ? `
       <section aria-labelledby="palette-title">
@@ -78,8 +81,8 @@ for (const [n, id] of ids.entries()) {
 ` : '';
   const pager = (prev || next) ? `
       <nav class="pager" aria-label="Specimens">
-        ${prev ? `<a href="/specimens/${prev}/">← №${Number(prev)} · ${esc(all[prev].title)}</a>` : '<span></span>'}
-        ${next ? `<a href="/specimens/${next}/">№${Number(next)} · ${esc(all[next].title)} →</a>` : '<span></span>'}
+        ${prev ? `<a href="${R}specimens/${prev}/">← №${Number(prev)} · ${esc(all[prev].title)}</a>` : '<span></span>'}
+        ${next ? `<a href="${R}specimens/${next}/">№${Number(next)} · ${esc(all[next].title)} →</a>` : '<span></span>'}
       </nav>
 ` : '';
   const cards = s.symbols.map((x, i) => `
@@ -117,8 +120,8 @@ for (const [n, id] of ids.entries()) {
   <title>Specimen №${num}: ${esc(s.title)} | Art Benchmark</title>
   <meta name="description" content="${esc(s.declaration)} ${esc(s.symbols.length)} building blocks, read and scored.">
   <link rel="canonical" href="${url}">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="${R}assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${R}favicon.ico" sizes="32x32">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Art Benchmark">
   <meta property="og:url" content="${url}">
@@ -128,15 +131,15 @@ for (const [n, id] of ids.entries()) {
   <meta property="og:image:alt" content="${esc(s.image.alt)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@PlanetCouncil">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/specimens/specimen.css">
+  <link rel="stylesheet" href="${R}styles.css">
+  <link rel="stylesheet" href="${R}specimens/specimen.css">
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page">
     <header class="site-header">
-      <a class="wordmark" href="/" aria-label="Art Benchmark home">
+      <a class="wordmark" href="${R}" aria-label="Art Benchmark home">
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
@@ -172,7 +175,7 @@ for (const [n, id] of ids.entries()) {
 
       <section aria-labelledby="blocks-title">
         <div class="figure-heading"><h2 id="blocks-title">The building blocks</h2><span>${esc(s.symbols.length)}</span></div>
-        <p class="section-note">Each symbol cut out of the specimen, named and catalogued in the shared <a href="/specimens/lexicon.json">lexicon</a>. Future works are built from these blocks and traced back to them.</p>
+        <p class="section-note">Each symbol cut out of the specimen, named and catalogued in the shared <a href="${R}specimens/lexicon.json">lexicon</a>. Future works are built from these blocks and traced back to them.</p>
         <ol class="blocks">${cards}
         </ol>
       </section>
@@ -203,8 +206,8 @@ ${pager}    </main>
     <footer class="site-footer">
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
-        <a href="/">The benchmark</a>
-        <a href="/specimens/">All specimens</a>
+        <a href="${R}">The benchmark</a>
+        <a href="${R}specimens/">All specimens</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
       </nav>
@@ -226,11 +229,12 @@ ${pager}    </main>
 }
 
 // The collection page: every specimen, newest first.
+const R = '../'; // from specimens/ back to the site root
 const tiles = [...ids].reverse().map(id => {
   const s = all[id];
   return `
-        <li><a href="/specimens/${id}/">
-          <img src="/specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
+        <li><a href="${R}specimens/${id}/">
+          <img src="${R}specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
           <span class="block-meta">№${Number(id)} · ${esc(s.declared)} · ${s.symbols.length} blocks</span>
           <strong>${esc(s.title)}</strong>
           <span class="tile-score">${meter(s.benchmark.overall)}<b>${s.benchmark.overall}</b> ${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</span>
@@ -238,7 +242,7 @@ const tiles = [...ids].reverse().map(id => {
 }).join('');
 const recurring = Object.entries(lexicon).filter(([, v]) => v.seen_in.length > 1)
   .sort((a, b) => b[1].seen_in.length - a[1].seen_in.length)
-  .map(([k, v]) => `<li><a href="/${v.seen_in[0].block.replace(/blocks\/.*$/, '')}#${esc(k)}"><img src="/${esc(v.seen_in.at(-1).block)}" alt="" loading="lazy"><span>${esc(v.name)}<em>${v.seen_in.map(o => '№' + Number(o.specimen)).join(' · ')}</em></span></a></li>`).join('\n          ');
+  .map(([k, v]) => `<li><a href="${R}${v.seen_in[0].block.replace(/blocks\/.*$/, '')}#${esc(k)}"><img src="${R}${esc(v.seen_in.at(-1).block)}" alt="" loading="lazy"><span>${esc(v.name)}<em>${v.seen_in.map(o => '№' + Number(o.specimen)).join(' · ')}</em></span></a></li>`).join('\n          ');
 await writeFile(join(dir, 'index.html'), `<!doctype html>
 <html lang="en">
 <head>
@@ -249,22 +253,22 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
   <title>Specimens | Art Benchmark</title>
   <meta name="description" content="Works from Marsita the Ultra and Planetary Council, declared artifacts and taken apart into their building blocks: ${ids.length} specimens, ${Object.keys(lexicon).length} symbols.">
   <link rel="canonical" href="${SITE}/specimens/">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="${R}assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${R}favicon.ico" sizes="32x32">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Art Benchmark">
   <meta property="og:url" content="${SITE}/specimens/">
   <meta property="og:title" content="Specimens: art taken apart into its building blocks">
   <meta property="og:image" content="${SITE}/specimens/${ids.at(-1)}/${all[ids.at(-1)].image.file}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/specimens/specimen.css">
+  <link rel="stylesheet" href="${R}styles.css">
+  <link rel="stylesheet" href="${R}specimens/specimen.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page">
     <header class="site-header">
-      <a class="wordmark" href="/" aria-label="Art Benchmark home">
+      <a class="wordmark" href="${R}" aria-label="Art Benchmark home">
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
@@ -283,7 +287,7 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
       </section>
       <section aria-labelledby="recur-title">
         <div class="figure-heading"><h2 id="recur-title">Recurring building blocks</h2><span>${Object.values(lexicon).filter(v => v.seen_in.length > 1).length}</span></div>
-        <p class="section-note">Symbols that appear in more than one specimen. The full list is in the <a href="/specimens/lexicon.json">lexicon</a>.</p>
+        <p class="section-note">Symbols that appear in more than one specimen. The full list is in the <a href="${R}specimens/lexicon.json">lexicon</a>.</p>
         <ul class="recurring">
           ${recurring}
         </ul>
@@ -292,7 +296,7 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
     <footer class="site-footer">
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
-        <a href="/">The benchmark</a>
+        <a href="${R}">The benchmark</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
       </nav>
