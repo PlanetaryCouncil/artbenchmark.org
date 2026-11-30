@@ -1,0 +1,156 @@
+{
+  "id": "005",
+  "title": "Heart Lady",
+  "title_note": "Working title, from the artist's own name for it. Rename freely.",
+  "declared": "2026-11-30",
+  "declaration": "Specimen №5. The first specimen with a face that looks back, and the first with two people. A luminous woman with a pink heart meets the gaze of a man we see only from behind, while small pink figures on ripple pools carry the heart into the distance.",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 1024,
+    "height": 1024,
+    "source_sha256": "984f842b84746d3cb566002118285eee334adde5f97382aeffae6296102dd424",
+    "source_format": "webp",
+    "alt": "A woman with long silver-blonde hair and a gentle smile stands in a cosmic space, wearing a translucent jewelled gown. A pale blue jewel marks her forehead, a beam of light rises from her crown, and rainbow rings form a halo behind her head. A glowing pink heart radiates from her chest above a column of jewels that runs down the gown. On the left a man in a dark suit is seen from behind, looking at her; a burst of light and swirling patterns spreads across the back of his jacket. Around them hang an atom symbol, glowing orbs on threads, a lattice of hexagons, and, at the lower right, small pink figures standing on circular ripple pools that recede into the distance."
+  },
+  "provenance": "Supplied by the artist. Date of making and tools: to be recorded.",
+  "keywords_from_artist": ["heart", "lady"],
+
+  "symbols": [
+    { "id": "luminous-lady", "name": "The luminous lady", "family": "figure",
+      "box": [27.8, 9.3, 54.7, 90.7],
+      "reads": "A woman made partly of light: silver hair turning to aqua at the ends, a translucent gown set with jewels, a calm smile.",
+      "role": "The source. Every light in the image either comes from her or answers her." },
+
+    { "id": "third-eye", "name": "The third eye", "family": "energy",
+      "box": [45.9, 14.6, 7.3, 8.3],
+      "reads": "A pale blue jewel on her forehead, shaped like a drop or a flame.",
+      "role": "Inner sight. The top of the chakra column before the beam leaves the body." },
+
+    { "id": "crown-beam", "name": "The crown beam", "family": "energy",
+      "box": [48.3, 0.0, 5.4, 17.1],
+      "reads": "A shaft of white light rising from the top of her head out of the frame.",
+      "role": "The crown chakra, open: in №2 the crown hovered, here it is a channel." },
+
+    { "id": "halo-rings", "name": "The rainbow halo", "family": "field",
+      "box": [25.9, 1.5, 51.8, 38.1],
+      "reads": "Concentric rings of rainbow light behind her head, like a sun or a stained-glass rose.",
+      "role": "Sanctity. The halo that №2 spun around the head and №4 gave to one face only, here full and many-coloured." },
+
+    { "id": "radiant-heart", "name": "The pink heart", "family": "energy",
+      "box": [43.0, 44.4, 16.1, 13.2],
+      "reads": "A soft pink heart at her chest, bursting outward in rays and sparks.",
+      "role": "The subject the artist named. Pink rather than red or gold: tender rather than burning." },
+
+    { "id": "chakra-column", "name": "The chakra column", "family": "energy",
+      "box": [45.4, 38.1, 11.2, 61.9],
+      "reads": "A line of jewels and lights running from her throat down the centre of the gown to the hem.",
+      "role": "The body as an axis of energy centres, from the crown beam to the floor." },
+
+    { "id": "the-witness", "name": "The witness", "family": "figure",
+      "box": [0.0, 0.0, 34.7, 100.0],
+      "reads": "A man in a dark suit, seen from behind and cut off by the frame, looking at her.",
+      "role": "Our stand-in. We see her over his shoulder, so we stand where he stands." },
+
+    { "id": "constellation-back", "name": "The constellation on his back", "family": "energy",
+      "box": [0.0, 43.0, 24.4, 43.9],
+      "reads": "A burst of pink and blue light and swirling circuit-like patterns spreading across the back of his jacket.",
+      "role": "Proof of contact. The witness is no longer plain cloth: he is being lit up, or lighting up." },
+
+    { "id": "atom", "name": "The atom", "family": "structure",
+      "box": [79.6, 5.4, 15.1, 17.1],
+      "reads": "A glowing atom symbol: three elliptical orbits around a bright nucleus.",
+      "role": "Science, hung in the same sky as the halo. Matter and spirit in one cosmos." },
+
+    { "id": "cosmic-orbs", "name": "The hanging orbs", "family": "cosmos",
+      "box": [11.2, 11.7, 11.7, 11.7],
+      "reads": "Glowing spheres, like small worlds or nebulae, hanging on vertical threads of light.",
+      "role": "Worlds as ornaments, a cosmic mobile around the pair." },
+
+    { "id": "light-threads", "name": "The light threads", "family": "field",
+      "box": [13.7, 0.0, 10.3, 33.2],
+      "reads": "Thin vertical lines of coloured light falling through the space, some with beads or orbs on them.",
+      "role": "A curtain of strings: the code rain of №1, made soft and coloured." },
+
+    { "id": "hexagon-lattice", "name": "The hexagon lattice", "family": "structure",
+      "box": [79.6, 45.4, 20.4, 13.7],
+      "reads": "A faint honeycomb of hexagons on the right, at the horizon.",
+      "role": "The structured world in the background: the lattice of №2 and the hexagons of №1 and №3, receding." },
+
+    { "id": "ripple-pools", "name": "The ripple pools and their figures", "family": "field",
+      "box": [80.6, 63.5, 19.4, 34.2],
+      "reads": "Small glowing pink figures, each standing on its own circle of ripples, receding toward the horizon.",
+      "role": "The spread. The figures are the heart's colour, so the heart has already reached others, each on their own pool." }
+  ],
+
+  "palette": [
+    { "hex": "#121A2F", "name": "Night navy", "where": "the cosmic ground and the man's suit" },
+    { "hex": "#243055", "name": "Deep indigo", "where": "the space around the pair" },
+    { "hex": "#365D98", "name": "Gown blue", "where": "the body of the gown" },
+    { "hex": "#649DB7", "name": "Aqua glow", "where": "the hair ends, the pools, the threads" },
+    { "hex": "#B6BBC5", "name": "Silver light", "where": "her hair and skin: the most common colour in the image" },
+    { "hex": "#DFABE3", "name": "Heart pink", "where": "the heart, the burst on his back, the small figures" }
+  ],
+
+  "relations": [
+    { "type": "meets", "from": "luminous-lady", "to": "the-witness",
+      "note": "Her eyes go to him. After four specimens of faces made of code, eyes closed and profiles turned away, this is the first gaze that is returned." },
+    { "type": "answers", "from": "luminous-lady", "to": "004/face-forward",
+      "note": "№4's centre face lowered its eyes and withheld. №5 looks straight across and smiles: the opposite stance." },
+    { "type": "lights", "from": "radiant-heart", "to": "constellation-back",
+      "note": "The same pink appears in her heart and on his back. The heart has crossed the gap between them, though the image never draws the line." },
+    { "type": "spreads-to", "from": "radiant-heart", "to": "ripple-pools",
+      "note": "The small figures are heart-pink: the love moves out from one person to many, each standing on their own ripple." },
+    { "type": "recurs", "from": "ripple-pools", "to": "002/ripple-pools",
+      "note": "In №2 the ripples spread under the offered gifts. Here they have become places where people stand." },
+    { "type": "runs-through", "from": "chakra-column", "to": ["crown-beam", "third-eye", "radiant-heart"],
+      "note": "One vertical axis from the light above her to the hem: crown, third eye, heart, and down." },
+    { "type": "softens", "from": "light-threads", "to": "001/code-rain",
+      "note": "The falling green code of №1 has become falling threads of coloured light. Same gesture, different temperature." },
+    { "type": "stands-in-for", "from": "the-witness", "to": "viewer",
+      "note": "A figure seen from behind, looking where we look: we enter the image through him." }
+  ],
+
+  "reading": [
+    "A turn in the collection. Specimens №1 to №4 hide their faces: code for a face, eyes closed, profiles turned away. Here, for the first time, a face looks back and smiles. And for the first time there are two people, so the heart is no longer a symbol on one body. It becomes something that passes between them.",
+    "The man is our way in. We see him only from behind, cut off by the frame, looking at her, so we stand where he stands. Painters have used this device for centuries: a figure with their back to us, gazing into the scene, who makes the viewer a participant. Here the back of his suit is already alight with the same pink as her heart. Contact has been made.",
+    "She is built on a vertical axis: a beam from the crown, a jewel at the third eye, the pink heart, and a column of jewels down to the hem. It is the fullest chakra column in the collection; №2 sketched one with moved colours, this one is complete. The rainbow halo behind her head makes her a figure of devotion.",
+    "Then the spread, at the lower right: small figures in heart-pink, each on its own ripple pool, receding to the horizon. The heart has already reached many others. The ripple pools are the same building block as №2's, now carrying people rather than gifts.",
+    "Around everything hangs a cosmic mobile: an atom, glowing orbs, threads of light, a hexagon lattice. Science and spirit in one sky."
+  ],
+
+  "critique": [
+    "The most conventional specimen so far. The idealised glowing goddess is a familiar fantasy-art figure, and her face carries less of the collection's own voice than the code faces of №1 to №3 or the poster of №4.",
+    "Too many ornaments. The atom, the orbs, the hexagons and the threads are pleasant, but none is needed: they decorate rather than mean, and they dilute the one relation that matters, between her heart and him.",
+    "The connection between the two figures is implied only by colour. A visible line or beam from her heart to his back would make the transmission the subject.",
+    "The gown's ornament turns soft and muddy at full size, the usual render artefact in dense detail."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 7,
+        "why": "Love shown as something that travels: from her chest to his back, and out to the figures on the pools." },
+      { "criterion": "Compress complexity", "score": 6,
+        "why": "The core is simple, one heart and two people, but thirteen elements crowd it." },
+      { "criterion": "Generate emotion", "score": 7,
+        "why": "Warmth and tenderness. The smile and the returned gaze do what no other specimen has done yet." },
+      { "criterion": "Spark discussion", "score": 6,
+        "why": "People will talk about who the two figures are, but it doesn't provoke the way №1 and №4 do." },
+      { "criterion": "Force a reflection", "score": 6,
+        "why": "Standing in the man's place makes you ask how you would be seen by her." },
+      { "criterion": "Reprogram your brain", "score": 5,
+        "why": "It confirms a familiar image of the divine feminine rather than overturning one." },
+      { "criterion": "Fill the room with energy", "score": 8,
+        "why": "Luminous, saturated and soft: the whole image glows." },
+      { "criterion": "Inspire you to do something", "score": 6,
+        "why": "An invitation to open up, gentler than a call to act." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 6,
+        "why": "Lush and pleasing at first sight; crowded and conventional on a longer look." }
+    ],
+    "overall": 6,
+    "overall_label": "Nice",
+    "to_reach_next": "To reach 7 (Really good): cut the atom, the orbs and the hexagons, and draw the transmission. Give the light a visible path from her heart to his back, so the relation between the two people is the subject."
+  }
+}
