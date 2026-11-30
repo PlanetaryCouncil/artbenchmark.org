@@ -8,17 +8,25 @@ transcript, and links to Planetary Council, Telegram, Twitter / X and Instagram.
 
 ## Website
 
-Static HTML and CSS with no runtime dependencies. Two hosts serve the same files:
+Static HTML and CSS with no runtime dependencies, live at https://artbenchmark.org/
+(specimens at https://artbenchmark.org/specimens/). The domain is served by the Cloudflare
+Worker **artbenchmark**. GitHub Pages is also enabled; `CNAME` makes it redirect to the
+domain.
 
-- **GitHub Pages**, updated on every push to `main`:
-  https://planetarycouncil.github.io/artbenchmark.org/ (specimens at `/specimens/`).
-  No `CNAME` file, so Pages serves at the project path instead of redirecting to the domain.
-  `.nojekyll` publishes the files as they are.
-- **Cloudflare Worker `artbenchmark`** on artbenchmark.org, updated only by `npm run deploy`.
+**Every push to `main` deploys itself** through `.github/workflows/deploy.yml`, once these
+two repository secrets exist (Settings → Secrets and variables → Actions → New repository
+secret):
 
-All internal links are relative, so the same files work at a domain root and under the
-Pages project path. Absolute URLs (canonical, social images) use `SITE_URL` in
-`scripts/build-specimens.mjs`, which defaults to the GitHub Pages address.
+| secret | where to get it |
+| ------ | --------------- |
+| `CLOUDFLARE_API_TOKEN` | Cloudflare dashboard → My Profile → API Tokens → Create Token → template **Edit Cloudflare Workers** → Account Resources: your account, Zone Resources: artbenchmark.org → Create. Copy it once. |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare dashboard → Workers & Pages → the Account ID in the right-hand column. |
+
+Without them the workflow skips with a warning. `npm run deploy` from a laptop still works.
+
+All internal links are relative, so the same files work at the domain root and under a
+GitHub Pages project path. Absolute URLs (canonical, social images) use `SITE_URL` in
+`scripts/build-specimens.mjs` (default https://artbenchmark.org).
 
 - `index.html` — page copy, links, accessible poster transcript, and social metadata.
 - `styles.css` — responsive cream, yellow and violet layout.

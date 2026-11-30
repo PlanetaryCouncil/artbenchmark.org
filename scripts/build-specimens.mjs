@@ -13,8 +13,8 @@ import { join } from 'node:path';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dir = join(root, 'specimens');
 // Where the pages are served. Internal links are relative, so the same files work
-// at a domain root or under a GitHub Pages project path.
-const SITE = process.env.SITE_URL || 'https://planetarycouncil.github.io/artbenchmark.org';
+// at the domain root or under a GitHub Pages project path.
+const SITE = process.env.SITE_URL || 'https://artbenchmark.org';
 const LABELS = { 0: 'Sloppy', 1: 'Sloppy', 2: 'Sloppy', 3: 'Sloppy', 4: 'Acceptable', 5: 'Acceptable',
   6: 'Nice', 7: 'Really good', 8: 'Great', 9: 'Wow', 10: 'Ultra', 11: 'Beyond' };
 
