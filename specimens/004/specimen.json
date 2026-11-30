@@ -1,0 +1,147 @@
+{
+  "id": "004",
+  "title": "The Right to Ambiguity",
+  "declared": "2026-11-30",
+  "declaration": "Specimen №4. Three faces of one woman, none of them looking at you, and a five-line litany that ends in a refusal: “I neither confirm nor deny which one.” The first specimen that works in silence rather than light.",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 1122,
+    "height": 1402,
+    "source_sha256": "677f5c4a919770553fe3a153b65d12b2dfa6431a78a2656c6fd70c67bfa10f89",
+    "source_format": "webp",
+    "alt": "A poster in black and gold. At the top, in gilded serif capitals: The right to ambiguity. Below, a woman with dark curly hair faces forward with her eyes lowered. On either side, behind vertical panes of glass, the same woman in profile: on the left facing left, in cold grey and glitching streaks; on the right facing right, lit gold against a pale moon, clouds and dark rocks over water. Over her dark clothes, in white serif: I may know. I may not know. I may tell you. I may not tell you. I may be performing. Under a thin gold rule, in bold gold: I neither confirm nor deny which one. Still water fills the bottom of the poster."
+  },
+  "provenance": "Supplied by the artist. Date of making and tools: to be recorded.",
+  "keywords_from_artist": ["energy fields", "symbolism", "full package", "3 heads", "perspectives", "multiple perspectives", "colour palette", "wording game"],
+
+  "symbols": [
+    { "id": "inscription", "name": "The headline", "family": "text",
+      "box": [8.9, 2.5, 82.0, 15.7],
+      "reads": "“THE RIGHT TO AMBIGUITY” in gilded serif capitals: “THE RIGHT TO” small, “AMBIGUITY” huge.",
+      "role": "The register is legal: a declaration of rights. It claims ambiguity as something owed, not a failure to be clear." },
+
+    { "id": "face-forward", "name": "The forward face", "family": "figure",
+      "box": [30.3, 16.8, 35.7, 30.0],
+      "reads": "The woman facing us, chin raised, eyes lowered or closed. Present, but not meeting your gaze.",
+      "role": "The one who is here. Of the three, the most likely to be performing." },
+
+    { "id": "face-shadow", "name": "The shadow profile", "family": "figure",
+      "box": [8.9, 23.5, 22.7, 28.5],
+      "reads": "The same woman in profile, facing left, in cold grey, half lost in glitch.",
+      "role": "The version that withholds: turned away, into the dark." },
+
+    { "id": "face-gold", "name": "The golden profile", "family": "figure",
+      "box": [67.7, 23.5, 28.5, 28.5],
+      "reads": "The same woman in profile, facing right, lit warm gold against the moon.",
+      "role": "The version that might tell: turned away too, but into the light." },
+
+    { "id": "golden-moon", "name": "The golden moon", "family": "energy",
+      "box": [77.5, 20.0, 20.5, 35.7],
+      "reads": "A pale gold disc behind the right-hand profile, traced by a thin circular line that arcs up over the figure.",
+      "role": "The only energy field in the image: a halo given to one version and withheld from the others." },
+
+    { "id": "glass-panes", "name": "The glass panes", "family": "structure",
+      "box": [66.0, 15.7, 23.2, 59.9],
+      "reads": "Tall vertical slabs of glass standing between the faces, slicing and doubling what is behind them.",
+      "role": "The mechanism of the doubling. Are the profiles other selves, or reflections? The glass won't say." },
+
+    { "id": "glitch-field", "name": "The glitch field", "family": "interface",
+      "box": [0.0, 23.5, 30.3, 48.5],
+      "reads": "Horizontal streaks of grey digital corruption tearing through the left side.",
+      "role": "The machine side of the split: a signal breaking up, information that can't be trusted." },
+
+    { "id": "golden-landscape", "name": "The golden landscape", "family": "cosmos",
+      "box": [75.8, 44.2, 24.2, 30.0],
+      "reads": "Clouds, dark rocky peaks and a glinting sea, painted in gold.",
+      "role": "The natural side of the split: the given world, warm and whole." },
+
+    { "id": "litany", "name": "The litany", "family": "text",
+      "box": [31.2, 52.1, 39.2, 25.7],
+      "reads": "“I may know. / I may not know. / I may tell you. / I may not tell you. / I may be performing.” In quiet white serif, set on the woman's dark clothes.",
+      "role": "The wording game. Two pairs that cancel out, then a fifth line that breaks the pattern and puts every line before it in doubt." },
+
+    { "id": "verdict", "name": "The verdict", "family": "text",
+      "box": [11.6, 80.2, 77.5, 8.9],
+      "reads": "Under a thin gold rule, in bold gold: “I neither confirm nor deny which one.”",
+      "role": "The punchline: a refusal formatted as an answer. “Neither confirm nor deny” is the language of official secrecy, here claimed by a person." },
+
+    { "id": "still-water", "name": "The still water", "family": "field",
+      "box": [0.0, 74.9, 100.0, 25.1],
+      "reads": "Dark, flat water across the bottom, holding blurred reflections.",
+      "role": "A third surface that doubles things, after the glass and the three faces. Nothing here is shown only once." }
+  ],
+
+  "palette": [
+    { "hex": "#101211", "name": "Ink black", "where": "the ground, and the woman's clothes: most of the poster" },
+    { "hex": "#433C31", "name": "Smoke umber", "where": "the haze between the figures" },
+    { "hex": "#7B8484", "name": "Glitch grey", "where": "the left side: the shadow profile and the static" },
+    { "hex": "#A9906D", "name": "Bronze", "where": "the transition from grey to gold" },
+    { "hex": "#CAA777", "name": "Gilt", "where": "the headline and the verdict" },
+    { "hex": "#EFD3A4", "name": "Moon cream", "where": "the moon, the lit face, the clouds" }
+  ],
+
+  "relations": [
+    { "type": "flanked-by", "from": "face-forward", "to": ["face-shadow", "face-gold"],
+      "note": "One woman, three versions. The two profiles look away from each other, one into the dark and one into the light. The centre looks at neither, and none of the three looks at you." },
+    { "type": "doubles", "from": "glass-panes", "to": ["face-shadow", "face-gold"],
+      "note": "The panes stand exactly where reflections would form. The image never settles whether the side faces are other selves or mirror images, which is the title made visible." },
+    { "type": "maps-onto", "from": "litany", "to": ["face-shadow", "face-gold", "face-forward"],
+      "note": "Two pairs and a fifth line. Know / not know and tell / not tell fit the two profiles, dark and light. “I may be performing” belongs to the centre: the one facing us, posed." },
+    { "type": "withholds", "from": "verdict", "to": "litany",
+      "note": "Five possibilities offered, then the choice between them refused. The wording game ends by declining to finish." },
+    { "type": "bookends", "from": "inscription", "to": "verdict",
+      "note": "Both in gold: a declaration of rights at the top, the language of official secrecy at the bottom. A legal frame around a private stance." },
+    { "type": "haloes", "from": "golden-moon", "to": "face-gold",
+      "note": "Only one version gets a halo. The poster has a favourite, and still won't say it is the true one." },
+    { "type": "repeats-the-split-of", "from": "glitch-field", "to": "001/code-rain",
+      "note": "Specimen №1 put the machine world on the left and the cosmos on the right. №4 does the same: glitch on the left, golden nature on the right, with a figure on the seam. A recurring grammar in this collection." },
+    { "type": "echoes", "from": "golden-moon", "to": "002/halo-rings",
+      "note": "№2 ringed the head in green orbits. Here the halo is a single gold circle, behind one version only." },
+    { "type": "reflects", "from": "still-water", "to": "golden-landscape",
+      "note": "The water doubles the world as the glass doubles the woman." }
+  ],
+
+  "reading": [
+    "A change of register. Specimens №1 to №3 are neon, cosmic and loud. This one is black and gold, serif, editorial: a book cover or a film poster. It shows the collection has range, and it reverses the energy. Where the others radiate, this one withholds.",
+    "Three heads, one woman. The two profiles turn away from each other, the left into cold grey and glitch, the right into gold and moonlight. The centre faces us with lowered eyes. None of the three meets your gaze. These are the multiple perspectives, but turned inside out: not three ways of seeing the world, three ways of not being seen.",
+    "Glass panes stand between the faces exactly where reflections would form. Are the profiles other selves, or mirror images? The water at the bottom doubles the landscape the same way. Nothing in the image is shown only once, so nothing can be pinned down. That is ambiguity, built rather than stated.",
+    "The wording game is the heart of it. “I may know. I may not know.” cancels itself. “I may tell you. I may not tell you.” cancels itself. Then the fifth line breaks the pattern, “I may be performing”, and throws doubt back over every line before it. The verdict closes the trap: “I neither confirm nor deny which one.” That phrase is the classic formula of official secrecy, the answer a government gives when it won't even admit a file exists. Here a person claims it. The headline has already framed it as a right.",
+    "The full package: title, image, poem and verdict in one disciplined palette of six colours, from ink black through bronze to moon cream. It is the most complete object of the four specimens, and the most quotable."
+  ],
+
+  "critique": [
+    "The text does most of the work. The poem would survive without the picture; the picture would not quite survive without the poem. In №3 the image and the sentence carry equal weight; here the image illustrates.",
+    "The serif capitals of the headline are the familiar film-poster look. Correct for the register, but it is the least personal element in the poster.",
+    "The left-hand glitch reads partly as texture rather than intent, and the glass panes are hard to read at small sizes, which weakens the reflection idea on a phone.",
+    "No render artefacts: the three faces are consistent with each other, and there are no hands to go wrong."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 7,
+        "why": "Gives a shape to the inner states we keep from others: three versions, behind glass." },
+      { "criterion": "Compress complexity", "score": 8,
+        "why": "A whole stance on privacy and performance in five short lines and a verdict." },
+      { "criterion": "Generate emotion", "score": 7,
+        "why": "Quiet, intimate, a little unsettling: it is about you not being let in." },
+      { "criterion": "Spark discussion", "score": 9,
+        "why": "Built to be quoted. “I neither confirm nor deny which one” is a reply people will reuse." },
+      { "criterion": "Force a reflection", "score": 9,
+        "why": "It turns the question on the viewer: are you owed an answer? Which of your own versions are you performing?" },
+      { "criterion": "Reprogram your brain", "score": 8,
+        "why": "Reframes ambiguity from evasion into a right, and borrows the state's own language to do it." },
+      { "criterion": "Fill the room with energy", "score": 5,
+        "why": "Deliberately low. It cools a room rather than filling it; that is a choice, but on this criterion it scores low." },
+      { "criterion": "Inspire you to do something", "score": 7,
+        "why": "To adopt the stance, and to send it to someone who keeps asking." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 8,
+        "why": "A restrained palette, a symmetrical triptych of faces, and a clean typographic hierarchy." }
+    ],
+    "overall": 8,
+    "overall_label": "Great",
+    "to_reach_next": "To reach 9 (Wow): let the image carry one of the lines the text now carries. Make the glass panes unmistakably the cause of the three faces, so the doubling reads even without the poem."
+  }
+}

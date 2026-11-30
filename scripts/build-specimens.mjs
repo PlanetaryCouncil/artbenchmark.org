@@ -204,6 +204,7 @@ ${pager}    </main>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="/">The benchmark</a>
+        <a href="/specimens/">All specimens</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
       </nav>
@@ -223,6 +224,84 @@ ${pager}    </main>
   await writeFile(join(base, 'index.html'), html);
   console.log(`specimens/${id}/index.html  (${s.symbols.length} blocks, ${s.relations.length} relations)`);
 }
+
+// The collection page: every specimen, newest first.
+const tiles = [...ids].reverse().map(id => {
+  const s = all[id];
+  return `
+        <li><a href="/specimens/${id}/">
+          <img src="/specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
+          <span class="block-meta">№${Number(id)} · ${esc(s.declared)} · ${s.symbols.length} blocks</span>
+          <strong>${esc(s.title)}</strong>
+          <span class="tile-score">${meter(s.benchmark.overall)}<b>${s.benchmark.overall}</b> ${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</span>
+        </a></li>`;
+}).join('');
+const recurring = Object.entries(lexicon).filter(([, v]) => v.seen_in.length > 1)
+  .sort((a, b) => b[1].seen_in.length - a[1].seen_in.length)
+  .map(([k, v]) => `<li><a href="/${v.seen_in[0].block.replace(/blocks\/.*$/, '')}#${esc(k)}"><img src="/${esc(v.seen_in.at(-1).block)}" alt="" loading="lazy"><span>${esc(v.name)}<em>${v.seen_in.map(o => '№' + Number(o.specimen)).join(' · ')}</em></span></a></li>`).join('\n          ');
+await writeFile(join(dir, 'index.html'), `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffbee">
+  <meta name="color-scheme" content="light">
+  <title>Specimens | Art Benchmark</title>
+  <meta name="description" content="Works from Marsita the Ultra and Planetary Council, declared artifacts and taken apart into their building blocks: ${ids.length} specimens, ${Object.keys(lexicon).length} symbols.">
+  <link rel="canonical" href="${SITE}/specimens/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Art Benchmark">
+  <meta property="og:url" content="${SITE}/specimens/">
+  <meta property="og:title" content="Specimens: art taken apart into its building blocks">
+  <meta property="og:image" content="${SITE}/specimens/${ids.at(-1)}/${all[ids.at(-1)].image.file}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/specimens/specimen.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Art Benchmark home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
+        <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
+      </a>
+      <span class="status"><span aria-hidden="true"></span> ${ids.length} specimens</span>
+    </header>
+    <main id="main" class="specimen">
+      <section class="specimen-head">
+        <p class="eyebrow">The collection · ${ids.length} specimens · ${Object.keys(lexicon).length} building blocks</p>
+        <h1>Specimens</h1>
+        <p class="description">Works declared artifacts and taken apart. Every symbol is cut out, named and read; the relations between symbols are recorded; each work is scored against the provisional benchmark. Symbols that recur become a vocabulary.</p>
+      </section>
+      <section aria-labelledby="all-title">
+        <div class="figure-heading"><h2 id="all-title">All specimens</h2><span>newest first</span></div>
+        <ol class="tiles">${tiles}
+        </ol>
+      </section>
+      <section aria-labelledby="recur-title">
+        <div class="figure-heading"><h2 id="recur-title">Recurring building blocks</h2><span>${Object.values(lexicon).filter(v => v.seen_in.length > 1).length}</span></div>
+        <p class="section-note">Symbols that appear in more than one specimen. The full list is in the <a href="/specimens/lexicon.json">lexicon</a>.</p>
+        <ul class="recurring">
+          ${recurring}
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
+      <nav aria-label="Find us elsewhere">
+        <a href="/">The benchmark</a>
+        <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
+        <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
+`);
+console.log(`specimens/index.html  (${ids.length} specimens)`);
 
 const sorted = Object.fromEntries(Object.entries(lexicon).sort(([a], [b]) => a.localeCompare(b)));
 await writeFile(join(dir, 'lexicon.json'), JSON.stringify({
