@@ -1,0 +1,174 @@
+{
+  "id": "006",
+  "title": "I Don't Understand Art",
+  "declared": "2026-12-01",
+  "declaration": "Specimen №6. A poster that tells you not to think, and a painter who, with his back to us, asks you to think anyway. The man seen from behind in №5 is back, no longer watching the heart but painting it.",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 1254,
+    "height": 1254,
+    "source_sha256": "8060f121b40c0f41905e6835f413ceec0cc4d2f48fd0ad0eb6f64fb042e29e3c",
+    "source_format": "webp",
+    "alt": "A poster on a cream gallery wall. At the top in huge black condensed serif capitals: I don't understand art. Below: And you don't need to understand either. My art is visceral. It tells you exactly what to think, so you don't need to think. Under the text, a man in a dark suit, seen from behind, paints a large double red heart on the wall with a brush; the paint drips down the wall, and a paint can stands on the grey floor. Fine red field lines radiate from the heart across the wall. A small eye sits above the heart, a faint white rabbit to its left and a red infinity sign to its right. A speech bubble beside the painter says: But if you think and find a new meaning, that's my favourite part of this experience: when other people tell me what my art means. Lower right, spaced capitals: Marsita the Ultra."
+  },
+  "provenance": "Signed in the image: “MARSITA THE ULTRA”. Date of making and tools: to be recorded.",
+  "keywords_from_artist": ["visceral"],
+
+  "symbols": [
+    { "id": "inscription", "name": "The headline", "family": "text",
+      "box": [2.0, 6.2, 96.1, 11.3],
+      "reads": "“I DON'T UNDERSTAND ART” in black condensed serif capitals across the full width, the size of a newspaper front page.",
+      "role": "A confession, shouted. On a site that scores art, the first line says the artist can't explain it." },
+
+    { "id": "permission-line", "name": "The permission", "family": "text",
+      "box": [15.5, 19.5, 68.6, 3.8],
+      "reads": "“And you don't need to understand either.” in smaller black serif.",
+      "role": "The confession turned into a gift: the viewer is let off the hook." },
+
+    { "id": "manifesto", "name": "The manifesto", "family": "text",
+      "box": [18.3, 24.3, 63.5, 6.6],
+      "reads": "“MY ART IS VISCERAL” in heavy capitals, the second loudest line.",
+      "role": "The claim the artist named this specimen by: art that works on the gut before the head." },
+
+    { "id": "the-instruction", "name": "The instruction", "family": "text",
+      "box": [25.9, 31.9, 49.5, 6.6],
+      "reads": "“It tells you exactly what to think, so you don't need to think.” in two lines of plain serif.",
+      "role": "The joke. It is the voice of propaganda, said straight-faced, and the bubble below will contradict it." },
+
+    { "id": "radiant-heart", "name": "The painted heart", "family": "energy",
+      "box": [33.5, 45.9, 32.7, 29.1],
+      "reads": "A big double outline of a heart in bright red paint, brushed straight onto the wall.",
+      "role": "The only image the text needs. The collection's most repeated block, here reduced to two strokes of paint." },
+
+    { "id": "paint-drips", "name": "The drips", "family": "energy",
+      "box": [39.5, 63.0, 18.5, 16.5],
+      "reads": "Red paint running from the bottom of the heart in long drips down the wall.",
+      "role": "Visceral made literal: the paint runs like blood." },
+
+    { "id": "the-witness", "name": "The painter", "family": "figure",
+      "box": [43.1, 59.8, 15.9, 35.5],
+      "reads": "A man in a dark, paint-flecked suit, seen from behind, one hand in his pocket, the other raising a brush to the heart.",
+      "role": "The maker, with his back to us. We watch him work, as we watched him watch in №5." },
+
+    { "id": "speech-bubble", "name": "The speech bubble", "family": "text",
+      "box": [6.8, 62.2, 39.5, 20.7],
+      "reads": "A comic-strip bubble: “But if you think and find a new meaning, that's my favourite part of this experience: when other people tell me what my art means.”",
+      "role": "The real message, spoken quietly, from behind. It undoes the instruction above it." },
+
+    { "id": "third-eye", "name": "The eye above the heart", "family": "energy",
+      "box": [46.6, 45.8, 6.4, 3.6],
+      "reads": "A small red-and-black eye at the dip of the heart.",
+      "role": "Something watching over the painting, or the heart's own sight." },
+
+    { "id": "white-rabbit", "name": "The white rabbit", "family": "guide",
+      "box": [12.8, 49.4, 5.2, 6.4],
+      "reads": "A faint white rabbit sitting on the wall at the left, almost lost in the cream.",
+      "role": "The guide again, small and at the edge, waiting for whoever goes looking for meaning." },
+
+    { "id": "infinity", "name": "The infinity sign", "family": "symbol",
+      "box": [78.1, 49.8, 10.4, 4.4],
+      "reads": "A thin red infinity sign floating to the right of the heart.",
+      "role": "No last meaning: the readings can go on forever." },
+
+    { "id": "energy-field", "name": "The field lines", "family": "field",
+      "box": [1.2, 31.1, 97.6, 48.6],
+      "reads": "Fine red lines curving out from the heart across the whole wall, like iron filings around a magnet.",
+      "role": "The heart's pull drawn as physics. The energy field of №2, here in thin red ink." },
+
+    { "id": "paint-can", "name": "The paint can", "family": "object",
+      "box": [32.7, 87.4, 6.0, 6.6],
+      "reads": "An open can of red paint on the floor, with splashes around it.",
+      "role": "The tool on the floor: this art is made by hand, on site." },
+
+    { "id": "signature", "name": "The signature", "family": "text",
+      "box": [77.0, 82.2, 19.9, 4.4],
+      "reads": "“MARSITA THE ULTRA” in small spaced capitals over a thin rule with an exclamation mark under it.",
+      "role": "Signed like a gallery label on the wall, the way a museum names the artist." },
+
+    { "id": "gallery-floor", "name": "The gallery", "family": "structure",
+      "box": [0.0, 89.5, 100.0, 10.5],
+      "reads": "A polished grey floor meeting the cream wall: an empty white-cube gallery.",
+      "role": "The institution. The question of who decides what is art is asked inside the place that decides it." }
+  ],
+
+  "palette": [
+    { "hex": "#F8F3EB", "name": "Gallery white", "where": "the lit wall behind the heart" },
+    { "hex": "#EFE5D9", "name": "Wall cream", "where": "most of the poster" },
+    { "hex": "#E9DACE", "name": "Blush", "where": "the wall where the field lines thicken" },
+    { "hex": "#DC3731", "name": "Paint red", "where": "the heart, the drips, the can, the eye, the infinity sign" },
+    { "hex": "#050504", "name": "Print black", "where": "every line of text and the painter's suit" },
+    { "hex": "#6B5F55", "name": "Floor taupe", "where": "the gallery floor" }
+  ],
+
+  "relations": [
+    { "type": "contradicts", "from": "speech-bubble", "to": "the-instruction",
+      "note": "The poster says you don't need to think. The painter says thinking is his favourite part. Printed text and spoken word disagree, and the spoken one is the one he means." },
+    { "type": "spoken-by", "from": "speech-bubble", "to": "the-witness",
+      "note": "He speaks with his back to us, mid-stroke, without turning round. The invitation is casual, almost an aside." },
+    { "type": "becomes", "from": "the-witness", "to": "005/the-witness",
+      "note": "In №5 a man in a dark suit, seen from behind, looked at a woman with a heart on her chest. Here the same figure paints the heart himself. The witness has become the maker." },
+    { "type": "recurs", "from": "radiant-heart", "to": ["001/radiant-heart", "005/radiant-heart"],
+      "note": "Now in four specimens. A heart of code light in №1, a pink heart on a body in №5, here two strokes of red paint on a wall: the block stripped to its sign." },
+    { "type": "makes-literal", "from": "paint-drips", "to": "manifesto",
+      "note": "The text says visceral; the paint runs like blood. The only place the image does what the headline claims." },
+    { "type": "radiates", "from": "radiant-heart", "to": "energy-field",
+      "note": "The field lines curve out from the heart to the edges of the wall: the heart is the magnet, the whole poster is its field." },
+    { "type": "echoes", "from": "energy-field", "to": "002/energy-field",
+      "note": "№2 drew the field in glowing colour. Here it is fine red ink on cream, closer to a diagram than a vision." },
+    { "type": "recurs", "from": "third-eye", "to": "005/third-eye",
+      "note": "In №5 the eye was a jewel on her forehead. Here it has left the body and sits over the heart." },
+    { "type": "returns-to-the-edge", "from": "white-rabbit", "to": "003/white-rabbit",
+      "note": "№3 made the rabbit the whole subject. Here it is small and faint at the margin again, as in №1: a guide waiting for those who look." },
+    { "type": "flanked-by", "from": "radiant-heart", "to": ["white-rabbit", "infinity"],
+      "note": "Rabbit on the left, infinity on the right, the heart between them: a way in and a way that doesn't end." },
+    { "type": "answers", "from": "inscription", "to": "the benchmark",
+      "note": "A site built to score art opens this specimen with “I don't understand art”. The benchmark and its subject disagree about whether art can be explained, and the poster wins the first line." },
+    { "type": "invites", "from": "speech-bubble", "to": "this page",
+      "note": "“When other people tell me what my art means” is what a specimen page is. This dissection is the poster's favourite part, happening." }
+  ],
+
+  "reading": [
+    "A poster that argues with itself. The top half speaks in the loudest register in the collection: newspaper capitals declaring “I don't understand art”, then permission, then a manifesto, then an instruction: “It tells you exactly what to think, so you don't need to think.” That last line is the voice of propaganda, and it is a joke. Below it a man with his back to us quietly says the opposite in a speech bubble: if you think and find a new meaning, that's his favourite part.",
+    "So there are two voices: the printed one, all caps and certain, and the spoken one, small, warm and handwritten in tone if not in type. The printed voice is the persona; the bubble is the person. The poster lets you choose which one to believe, and makes it clear which one the artist prefers.",
+    "The man is the figure from №5, the dark suit seen from behind. There he watched a woman with a heart on her chest. Here he is painting the heart himself, in two red strokes, with the paint can at his feet. The witness has become the maker, and he still keeps his face from us.",
+    "“Visceral” is the word the artist gave this specimen, and the image says it in one place only: the drips. The paint runs from the heart down the wall like blood. Everything else is cool and clear, cream and black and fine red lines, a diagram of a heart's pull drawn like iron filings around a magnet.",
+    "Then the small symbols, placed like a code for those who look: an eye over the heart, a faint white rabbit on the left, an infinity sign on the right. The rabbit and the eye are building blocks from earlier specimens. It is the collection's own vocabulary, written in the margin.",
+    "Finally the joke on us. The bubble says the best part is when other people tell the artist what the art means. That is exactly what this page does. Of all the specimens, this is the one that asked to be dissected."
+  ],
+
+  "critique": [
+    "Text-heavy. Five blocks of type, about sixty words, fill the top half. The headline and the bubble carry the whole argument; the permission line and the instruction could be cut or merged without loss.",
+    "It says visceral and shows cerebral. Apart from the drips, the image is calm, pale and typographic. That may be the irony, but it means the claim is told, not felt.",
+    "The small symbols are lost at feed size. The rabbit is almost the colour of the wall, and the eye and the infinity sign read as specks on a phone.",
+    "Render artefacts are minor: the headline's letters are slightly uneven in width and weight, as AI lettering tends to be. The figure, the brush and the paint are convincing."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 6,
+        "why": "The heart's pull is drawn as a field, and the making of meaning is shown as a conversation." },
+      { "criterion": "Compress complexity", "score": 7,
+        "why": "The whole relation between artist, work and audience fits in a headline and a speech bubble." },
+      { "criterion": "Generate emotion", "score": 6,
+        "why": "Amusement and warmth. Despite the claim, it is the least visceral specimen so far." },
+      { "criterion": "Spark discussion", "score": 9,
+        "why": "It literally asks you to reply. The contradiction between the two voices is built to be argued over." },
+      { "criterion": "Force a reflection", "score": 8,
+        "why": "Do you need to understand art? Who decides what it means: the maker or you?" },
+      { "criterion": "Reprogram your brain", "score": 7,
+        "why": "Moves the meaning from the artist to the audience, and does it with a smile instead of a theory." },
+      { "criterion": "Fill the room with energy", "score": 6,
+        "why": "The red heart and its field lines vibrate, but the page is pale and led by text." },
+      { "criterion": "Inspire you to do something", "score": 8,
+        "why": "A direct invitation: tell the artist what the work means." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 7,
+        "why": "A strong three-colour scheme of cream, black and red with a clear hierarchy, crowded at the top." }
+    ],
+    "overall": 7,
+    "overall_label": "Really good",
+    "to_reach_next": "To reach 8 (Great): halve the text. Keep the headline and the bubble, and let the drips say “visceral” instead of the manifesto. Make the rabbit, the eye and the infinity sign big enough to read on a phone, or drop them."
+  }
+}
