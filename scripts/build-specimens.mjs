@@ -230,7 +230,7 @@ ${pager}    </main>
 
 // The collection page: every specimen, newest first.
 const R = '../'; // from specimens/ back to the site root
-const tiles = [...ids].reverse().map(id => {
+const tile = (id, R) => {
   const s = all[id];
   return `
         <li><a href="${R}specimens/${id}/">
@@ -239,7 +239,8 @@ const tiles = [...ids].reverse().map(id => {
           <strong>${esc(s.title)}</strong>
           <span class="tile-score">${meter(s.benchmark.overall)}<b>${s.benchmark.overall}</b> ${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</span>
         </a></li>`;
-}).join('');
+};
+const tiles = [...ids].reverse().map(id => tile(id, R)).join('');
 const recurring = Object.entries(lexicon).filter(([, v]) => v.seen_in.length > 1)
   .sort((a, b) => b[1].seen_in.length - a[1].seen_in.length)
   .map(([k, v]) => `<li><a href="${R}${v.seen_in[0].block.replace(/blocks\/.*$/, '')}#${esc(k)}"><img src="${R}${esc(v.seen_in.at(-1).block)}" alt="" loading="lazy"><span>${esc(v.name)}<em>${v.seen_in.map(o => '№' + Number(o.specimen)).join(' · ')}</em></span></a></li>`).join('\n          ');
@@ -306,6 +307,14 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
 </html>
 `);
 console.log(`specimens/index.html  (${ids.length} specimens)`);
+
+// The homepage shows the specimens too, between the SPECIMENS markers in /index.html.
+const homePath = join(root, 'index.html');
+const home = await readFile(homePath, 'utf8');
+const marked = /(<!-- SPECIMENS:BEGIN -->)[\s\S]*?(\s*<!-- SPECIMENS:END -->)/;
+if (!marked.test(home)) throw new Error('index.html: SPECIMENS markers missing');
+await writeFile(homePath, home.replace(marked, (_, a, b) => a + [...ids].reverse().map(id => tile(id, '')).join('') + b));
+console.log(`index.html  (${ids.length} specimens on the homepage)`);
 
 const sorted = Object.fromEntries(Object.entries(lexicon).sort(([a], [b]) => a.localeCompare(b)));
 await writeFile(join(dir, 'lexicon.json'), JSON.stringify({

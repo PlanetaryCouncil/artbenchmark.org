@@ -69,6 +69,18 @@ summary > span { color: var(--violet); font-size: 19px; }
 .scale-text > div { display: flex; gap: 8px; }
 .scale-text dt { min-width: 28px; font-weight: 700; color: var(--violet); }
 .scale-text dd { margin: 0; }
+.home-section { padding: 48px 0 56px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+.home-section .figure-heading { margin-bottom: 24px; flex-wrap: wrap; }
+.home-section .figure-heading .text-link { font-size: 11px; color: var(--violet); }
+.more-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.more-links a { position: relative; display: grid; gap: 6px; height: 100%; padding: 22px 48px 24px 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; transition: background .15s; }
+.more-links a:hover { background: var(--yellow); }
+.more-links strong { font-size: 20px; line-height: 1.25; letter-spacing: -.4px; }
+.more-links a > span[aria-hidden] { position: absolute; top: 20px; right: 20px; color: var(--violet); font-size: 18px; }
+.artist-note { display: flex; gap: 13px; align-items: flex-start; padding: 28px 0 40px; border-top: 1px solid var(--line); }
+.artist-note svg { width: 27px; height: 27px; flex: none; color: var(--violet); fill: none; stroke: currentColor; stroke-width: 1.4; }
+.artist-note p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; max-width: 60ch; }
+.artist-note strong { color: var(--ink); }
 .site-footer { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding: 27px 0 34px; border-top: 1px solid var(--line); }
 .site-footer p { margin: 0; font-size: 11px; color: var(--muted); line-height: 1.7; }
 .site-footer strong { font-weight: 400; color: var(--ink); }
