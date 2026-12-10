@@ -1,0 +1,297 @@
+{
+ "id": "009",
+ "title": "We Take Fun Very Very Absolutely Seriously Here",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №9. An open-plan office where an octopus in a business suit runs the floor, a man dances down a waterfall and a rider fords the flood on horseback, while everyone else keeps working. Over it, in neon: “We take fun very very absolutly seriously here.” The artist's note: “How can you take fun seriously? It's a bit of a paradox. We have a bunch of things going on here. It's just ironic.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "3fb69bc67e36edf92cb84a545901f4ec9c7c975e1e05d78a86a785bba76fba33",
+  "source_format": "webp",
+  "alt": "A vast multi-level open-plan office under a starry ceiling, drawn in a hyper-detailed surreal style. On the left a giant red octopus wearing a suit jacket and tie stands with its tentacles across the desks. A man in a suit dances on top of a turquoise waterfall that pours off the floor into the sea below, where a person rides a white horse with a pink mane through the spray. A black-and-white checkered floor warps up like a wave on the right, with a striped cone and odd sculptures on it. Office workers sit at grey cubicles with glowing monitors, ignoring everything. At the top, neon sign lettering in pink and blue: We take fun very very absolutly seriously here."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "fun",
+  "seriously",
+  "paradox",
+  "ironic"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "The neon sign",
+   "family": "text",
+   "box": [
+    22.5,
+    1.0,
+    63.0,
+    15.6
+   ],
+   "reads": "“WE TAKE FUN VERY VERY ABSOLUTLY SERIOUSLY HERE” in pink, purple and blue neon tube lettering, with “absolutely” misspelt.",
+   "role": "The company slogan. Every word piles on more seriousness, “very very absolutely”, until seriousness itself becomes the joke. The misspelling, whether meant or not, proves nobody here proofreads fun."
+  },
+  {
+   "id": "octopus-executive",
+   "name": "The octopus in a suit",
+   "family": "figure",
+   "box": [
+    0.0,
+    5.9,
+    43.9,
+    50.8
+   ],
+   "reads": "A giant red octopus with a speckled head, wearing a dark suit jacket, shirt and tie, one tentacle raised like a manager addressing the floor, the others sprawled across desks and pillars.",
+   "role": "The boss. Many arms, many tasks, all reaching into everything: the corporation as a creature."
+  },
+  {
+   "id": "the-dancer",
+   "name": "The dancer on the waterfall",
+   "family": "figure",
+   "box": [
+    32.7,
+    47.9,
+    7.3,
+    10.7
+   ],
+   "reads": "A man in a dark suit, arms out, stepping lightly along the top edge of the waterfall.",
+   "role": "The employee who took the slogan literally: dancing at the exact point where the floor ends."
+  },
+  {
+   "id": "waterfall",
+   "name": "The waterfall",
+   "family": "element",
+   "box": [
+    12.7,
+    50.3,
+    41.5,
+    35.6
+   ],
+   "reads": "A turquoise torrent pouring off the office floor in an arc and crashing into the sea below.",
+   "role": "The office leaks into the ocean. The workspace has no edge; it spills into the wild."
+  },
+  {
+   "id": "horse-rider",
+   "name": "The rider",
+   "family": "figure",
+   "box": [
+    4.4,
+    78.1,
+    17.6,
+    14.2
+   ],
+   "reads": "A small figure on a white horse with a pink mane and tail, wading through the spray at the foot of the waterfall.",
+   "role": "A fairy-tale rider in a corporate flood: the quest is happening downstairs."
+  },
+  {
+   "id": "checker-floor",
+   "name": "The warped chessboard",
+   "family": "structure",
+   "box": [
+    77.1,
+    37.1,
+    22.9,
+    18.6
+   ],
+   "reads": "A black-and-white checkered floor bending up like a wave, with a striped rainbow cone and pink sculptures on it.",
+   "role": "Wonderland's chessboard, melting. The rules of the game are on the floor, and the floor is bending."
+  },
+  {
+   "id": "cubicles",
+   "name": "The cubicles",
+   "family": "structure",
+   "box": [
+    35.2,
+    59.6,
+    64.8,
+    40.4
+   ],
+   "reads": "Rows of grey desks with glowing monitors, keyboards and swivel chairs; workers in suits sit and type.",
+   "role": "The serious part. Everyone at a desk is working, not looking at the octopus, the waterfall or the horse."
+  },
+  {
+   "id": "upper-floor",
+   "name": "The upper floor",
+   "family": "structure",
+   "box": [
+    43.0,
+    16.6,
+    57.0,
+    19.5
+   ],
+   "reads": "A mezzanine of more desks, crowded with half-formed sculptures, odd figures and creatures mid-motion.",
+   "role": "The background chaos: too much happening to take in, like an inbox."
+  },
+  {
+   "id": "toy-props",
+   "name": "The toys",
+   "family": "object",
+   "box": [
+    29.8,
+    66.9,
+    7.3,
+    7.3
+   ],
+   "reads": "A glossy pink striped ball like a giant sweet, one of many toys and bean bags scattered among the desks.",
+   "role": "The office perks: the official, approved fun."
+  },
+  {
+   "id": "starfield",
+   "name": "The starry ceiling",
+   "family": "cosmos",
+   "box": [
+    0.0,
+    0.0,
+    100.0,
+    11.0
+   ],
+   "reads": "Where the ceiling should be, a dark sky full of stars.",
+   "role": "No roof. The office opens to the cosmos, and nobody looks up."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#B54768",
+   "name": "Octopus red",
+   "where": "the octopus and the rider's mane"
+  },
+  {
+   "hex": "#2782AB",
+   "name": "Waterfall turquoise",
+   "where": "the waterfall, the sea and the ceiling glow"
+  },
+  {
+   "hex": "#E04DA8",
+   "name": "Neon pink",
+   "where": "the sign's first words"
+  },
+  {
+   "hex": "#4AA8FF",
+   "name": "Neon blue",
+   "where": "“fun very very” and “here”"
+  },
+  {
+   "hex": "#A29988",
+   "name": "Office grey",
+   "where": "the desks, floors and pillars"
+  },
+  {
+   "hex": "#272736",
+   "name": "Ceiling night",
+   "where": "the starry ceiling and the monitors' frames"
+  }
+ ],
+ "relations": [
+  {
+   "type": "contradicts",
+   "from": "inscription",
+   "to": "the-dancer",
+   "note": "Fun is supposed to be light; the sign says it is taken seriously. The dancer is the only one actually having fun, and he does it at the edge of a drop."
+  },
+  {
+   "type": "ignored-by",
+   "from": "octopus-executive",
+   "to": "cubicles",
+   "note": "A giant octopus in a suit is towering over the floor, and the workers don't look up. The serious people are the ones missing the fun."
+  },
+  {
+   "type": "pours-into",
+   "from": "waterfall",
+   "to": "horse-rider",
+   "note": "The office spills over its edge into a sea where a fairy-tale rider rides. Work flows down into myth."
+  },
+  {
+   "type": "echoes",
+   "from": "checker-floor",
+   "to": "003/rabbit-hole",
+   "note": "The black-and-white board is Wonderland's. In №3 reality was a rabbit hole; here the floor of the office is turning into one."
+  },
+  {
+   "type": "recurs",
+   "from": "starfield",
+   "to": "002/starfield",
+   "note": "The starfield behind №2's offering is now a ceiling. The cosmos is right overhead, even at work."
+  },
+  {
+   "type": "overloads",
+   "from": "upper-floor",
+   "to": "inscription",
+   "note": "“Very very absolutely”: the slogan piles on words the way the image piles on things. Both are too much on purpose."
+  },
+  {
+   "type": "stands-in-for",
+   "from": "toy-props",
+   "to": "fun",
+   "note": "The scheduled, official fun of bean bags and toys. The real fun, the octopus and the waterfall, is not on the perk list."
+  }
+ ],
+ "reading": [
+  "A slogan you have seen on a startup wall, turned up until it breaks. “We take fun very very absolutely seriously here.” Each word adds weight: very, very, absolutely, seriously. By the end the sentence is so serious about fun that it has stopped being fun, which is exactly what happens to fun in offices.",
+  "The image takes the other side. It is a corporate floor where the impossible is happening: a red octopus in a suit and tie is running things, a man dances on the lip of a waterfall pouring out of the office into the sea, a rider on a white horse with a pink mane wades through the spray, and a chessboard floor warps upward like a wave.",
+  "And nobody notices. The workers at the grey cubicles keep typing. That is the joke inside the joke: the people taking things seriously are the ones missing the show. The fun is real and huge and right there, and the serious ones don't look up.",
+  "The artist calls it a paradox: how can you take fun seriously? The picture answers by making fun serious in scale. It is crowded, detailed, overwhelming, a world built with total commitment to nonsense. That is what taking fun seriously would actually look like.",
+  "The collection's symbols are here, sideways: the starry sky of №2 as a ceiling, the Wonderland chessboard from the world of the white rabbit. And the octopus, many-armed and suited, is a new block: the system as a creature, polite and in charge."
+ ],
+ "critique": [
+  "Too much to read. The image is packed edge to edge with figures, props and half-formed sculptures, and many of them dissolve into AI mush on a closer look, especially on the upper floor.",
+  "“ABSOLUTLY” is misspelt in the sign. On a poster about seriousness that can read as part of the joke, but it is more likely a generator error and will be read that way.",
+  "The style is the hyper-detailed glossy look typical of early image generators: plastic surfaces, uneven faces, warped hands. It dates the work.",
+  "The best moment, the dancer on the waterfall's edge, is small and in the middle. Make it bigger and the whole idea lands in one glance."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "Shows the gap between official fun and real fun as a whole office of absurdity nobody notices."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 5,
+    "why": "The slogan compresses well; the image does the opposite and spreads out in every direction."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Delight and bafflement. You laugh before you understand."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Everyone has worked under a slogan like this. Easy to share with a colleague."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 6,
+    "why": "Where is the fun in your work, and are you looking at it?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 5,
+    "why": "A familiar joke about corporate culture; it entertains more than it rewires."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Neon, colour, motion everywhere. The busiest specimen in the collection."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Look up from the desk. Dance on the waterfall."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 6,
+    "why": "Spectacular at a glance, messy and artefact-ridden up close."
+   }
+  ],
+  "overall": 6,
+  "overall_label": "Nice",
+  "to_reach_next": "To reach 7 (Really good): cut the cast. Keep the octopus in a suit, the dancer on the waterfall and the workers who don't look up, make the dancer the centre, and fix the spelling of “absolutely” unless the error is meant, in which case make it unmistakably deliberate."
+ }
+}
