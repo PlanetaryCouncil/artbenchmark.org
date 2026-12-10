@@ -1,0 +1,147 @@
+{
+  "id": "007",
+  "title": "You Are Not Merely in the Simulation, You Are Part of Its Source Code",
+  "declared": "2026-12-10",
+  "declaration": "Specimen №7. A neon sunflower growing out of a circuit board, over one sentence. The artist's note: “Simple message. Powerful meaning. Obtained from the source, I didn't figure it out myself.”",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 2000,
+    "height": 2000,
+    "source_sha256": "cd27587cb75df9195634e9f12207b246897a1ff9fd0b1bf73c1adf297c732388",
+    "source_format": "webp",
+    "alt": "A glowing orange-and-yellow sunflower with a green seed-head blooms against a dark teal circuit board of green traces and tiny columns of code. Two green leaves grow from its stem. Below, in large neon capitals, green: You are not merely in the simulation; then yellow: You are part of its source code. At the lower right a green wireframe grid tilts away into the dark and small seedlings sprout. Running vertically down the top right edge: Planetary Council .org."
+  },
+  "provenance": "Signed in the image: “PLANETARY COUNCIL .ORG”. The artist says the message was received, not invented: “Obtained from the source, I didn't figure it out myself.” Date of making and tools: to be recorded.",
+  "keywords_from_artist": ["simple message", "powerful meaning", "obtained from the source"],
+
+  "symbols": [
+    { "id": "inscription", "name": "The first line", "family": "text",
+      "box": [12.7, 65.0, 74.8, 15.7],
+      "reads": "“YOU ARE NOT MERELY IN THE SIMULATION” in heavy neon-green capitals, two lines across the width.",
+      "role": "Takes simulation theory as given and moves past it. The word that does the work is “merely”." },
+
+    { "id": "source-line", "name": "The second line", "family": "text",
+      "box": [17.6, 81.3, 60.0, 17.3],
+      "reads": "“YOU ARE PART OF ITS SOURCE CODE” in the same capitals, turned from green to yellow.",
+      "role": "The turn. The colour shifts from the circuit's green to the flower's yellow at the exact moment the sentence promotes you from inhabitant to author." },
+
+    { "id": "sunflower", "name": "The sunflower", "family": "living",
+      "box": [23.8, 3.4, 52.3, 50.9],
+      "reads": "A large, perfectly frontal sunflower, its petals glowing orange to yellow, each veined with fine lines like etched copper.",
+      "role": "The living thing at the centre of the machine. It stands where the heart stood in earlier specimens." },
+
+    { "id": "seed-spiral", "name": "The seed-head", "family": "pattern",
+      "box": [39.1, 16.6, 21.7, 21.7],
+      "reads": "The sunflower's centre: a ring of orange florets around a disc of green seeds packed in spiralling rows.",
+      "role": "The quiet proof of the sentence. Sunflower seeds are laid out by a rule, the golden-angle spiral: nature running an algorithm. And the disc is the same green as the circuit board." },
+
+    { "id": "stem-leaves", "name": "The stem and leaves", "family": "living",
+      "box": [27.4, 53.8, 43.0, 10.4],
+      "reads": "A thin green stem with two broad leaves drawn in luminous line, sinking into the text below.",
+      "role": "Connects the flower to the sentence: the words are its soil." },
+
+    { "id": "circuit-board", "name": "The circuit board", "family": "interface",
+      "box": [0.0, 0.0, 100.0, 64.0],
+      "reads": "Dark teal ground covered in green right-angled traces, pads and a few stray pink and blue lines, like a printed circuit seen up close.",
+      "role": "The simulation's hardware. The flower grows in it, not on top of it." },
+
+    { "id": "code-rain", "name": "The code columns", "family": "interface",
+      "box": [77.6, 17.0, 19.2, 35.0],
+      "reads": "Thin vertical strings of tiny green ones, zeros and glyphs at the right of the board.",
+      "role": "The source code itself, small and unreadable, running beside the flower." },
+
+    { "id": "sprout", "name": "The seedlings", "family": "living",
+      "box": [80.7, 52.3, 10.4, 11.9],
+      "reads": "Two small green leaves sprouting at the right, with more tiny shoots and grass near the bottom edge.",
+      "role": "The next flowers. The code is still growing." },
+
+    { "id": "perspective-grid", "name": "The grid", "family": "field",
+      "box": [71.4, 59.5, 28.6, 28.5],
+      "reads": "A green wireframe plane tilting away into the dark at the lower right, behind the text.",
+      "role": "The simulation's floor, the coordinate system everything is drawn on." },
+
+    { "id": "signature", "name": "The signature", "family": "text",
+      "box": [96.8, 1.5, 2.8, 18.2],
+      "reads": "“PLANETARY COUNCIL .ORG” in small green capitals running down the top right edge.",
+      "role": "The first specimen signed by Planetary Council alone, with a web address, like a broadcast." }
+  ],
+
+  "palette": [
+    { "hex": "#072929", "name": "Board teal", "where": "the dark ground of the whole image" },
+    { "hex": "#0E5532", "name": "Trace green", "where": "the circuit traces and the grid" },
+    { "hex": "#3F9D28", "name": "Leaf green", "where": "the leaves, the seed disc and the seedlings" },
+    { "hex": "#BDFF2C", "name": "Neon lime", "where": "the first line of text" },
+    { "hex": "#EADC17", "name": "Signal yellow", "where": "the second line of text and the petal tips" },
+    { "hex": "#F58809", "name": "Petal orange", "where": "the petals" },
+    { "hex": "#EB4A1E", "name": "Floret red", "where": "the ring of florets around the seed disc" }
+  ],
+
+  "relations": [
+    { "type": "proves", "from": "seed-spiral", "to": "source-line",
+      "note": "The text says you are code. The flower shows it: its seeds are placed by a mathematical rule. The image gives the evidence and the sentence the conclusion." },
+    { "type": "shares-colour-with", "from": "seed-spiral", "to": "circuit-board",
+      "note": "The heart of the flower is the green of the board. Living thing and machine are made of the same stuff." },
+    { "type": "grows-from", "from": "sunflower", "to": "circuit-board",
+      "note": "No soil, no pot. The flower is rooted in the circuit, so it is not an escape from the system but something the system grows." },
+    { "type": "turns", "from": "inscription", "to": "source-line",
+      "note": "Green to yellow: the text changes colour from the circuit to the flower at the moment “in the simulation” becomes “part of its source code”." },
+    { "type": "puns-on", "from": "source-line", "to": "the artist's note",
+      "note": "The artist says the message was “obtained from the source”. The message is about source code. Source as origin and source as code: the same word." },
+    { "type": "stands-in-for", "from": "sunflower", "to": "006/radiant-heart",
+      "note": "The radiant heart sat at the centre of №1, №2, №5 and №6. Here the centre is a flower with rays: the same radiating sign, now alive and growing." },
+    { "type": "recurs", "from": "code-rain", "to": ["001/code-rain", "003/code-rain"],
+      "note": "In №1 code rained around a hacker and in №3 down a rabbit hole. Here it is thin, quiet and off to the side: the code is no longer the spectacle." },
+    { "type": "recurs", "from": "perspective-grid", "to": "003/perspective-grid",
+      "note": "The receding wireframe floor of №3 returns, small and in a corner." },
+    { "type": "repeats-at-small-scale", "from": "sprout", "to": "sunflower",
+      "note": "The seedlings are what the big flower was. Growth is still running." },
+    { "type": "addresses", "from": "inscription", "to": "you",
+      "note": "The only figure in this image is the viewer. “You” is said twice and never shown; the flower stands in." }
+  ],
+
+  "reading": [
+    "One sentence, in two moves. “You are not merely in the simulation” grants the premise that everything is a simulation and then refuses to stop there. “You are part of its source code” turns the viewer from someone inside the program into someone the program is written with.",
+    "The image does not illustrate the simulation as a cage, a matrix or a screen. It grows a sunflower out of a circuit board. The flower is the most familiar picture of natural order there is, and its seed-head is laid out by a mathematical rule, the golden-angle spiral. Nature, here, is already code.",
+    "Look at the colours. The circuit is green, the flower is yellow and orange, and the green comes back in the middle of the flower. The text then does the same: its first line is the green of the board, its second the yellow of the petals. The sentence walks from the machine into the living thing.",
+    "There is no person in the picture. The poster says “you” twice and lets the flower take your place. You are the sunflower: something that grows in the system and is made of the same rules.",
+    "The artist's note matters. “Obtained from the source, I didn't figure it out myself.” The message is presented as received, not authored. And the message is about source code. The artist is passing on a line from the source, about being part of the source.",
+    "It is the gentlest specimen in the collection, and the most hopeful. №1 hacked the system; this one says you were never outside it, and that this is good news."
+  ],
+
+  "critique": [
+    "The imagery is familiar. Neon plants on circuit boards are a common AI-art motif, and the flower here is clean, symmetrical and generic. The sentence carries the work; the picture could belong to many posters.",
+    "Text takes a third of the frame and is set in two near-identical blocks. A larger gap or a weight change between the two lines would make the turn land harder.",
+    "The seed-spiral, the strongest idea in the image, is small and only visible on a large screen. It deserves to be the focus, not a detail.",
+    "Petal count and the spiral do not agree: a real sunflower's petals follow the same Fibonacci numbers as its seeds, and this one has about sixteen evenly spaced petals. A detail, but in a poster about source code, the code is slightly off.",
+    "Minor render texture in the letters (a dotted grain inside the strokes) reads as print noise; it is fine at feed size."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 7,
+        "why": "Shows the code inside nature by placing the flower's spiral in a circuit board." },
+      { "criterion": "Compress complexity", "score": 8,
+        "why": "Simulation theory and the question of agency, compressed into twelve words and one flower." },
+      { "criterion": "Generate emotion", "score": 6,
+        "why": "Warm and hopeful, but calm. It comforts more than it moves." },
+      { "criterion": "Spark discussion", "score": 7,
+        "why": "What would it mean to be part of the source code? Easy to share, easy to argue with." },
+      { "criterion": "Force a reflection", "score": 8,
+        "why": "Asks you to stop thinking of yourself as a user of reality and start thinking of yourself as part of its instructions." },
+      { "criterion": "Reprogram your brain", "score": 8,
+        "why": "One clean reframe, from passenger to author, delivered without jargon." },
+      { "criterion": "Fill the room with energy", "score": 8,
+        "why": "Saturated neon on a dark ground. It glows on a phone and on a wall." },
+      { "criterion": "Inspire you to do something", "score": 7,
+        "why": "If you are part of the code, what you do writes it. Implied, not spelled out." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 7,
+        "why": "Strong complementary colours and a clear hierarchy, held back by a generic flower." }
+    ],
+    "overall": 7,
+    "overall_label": "Really good",
+    "to_reach_next": "To reach 8 (Great): make the seed-spiral the image. Zoom into the flower's centre until the golden spiral fills the frame and turns into circuit traces at its edge, and keep the sentence as it is. Then picture and text say the same thing at the same size."
+  }
+}
