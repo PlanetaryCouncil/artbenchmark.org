@@ -1,0 +1,260 @@
+{
+ "id": "010",
+ "title": "Reality Became Meme, Meme Became Reality",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №10. A melting rainbow smiley face pours down onto a golden pyramid in a storm of code and neon clouds, between two lines that swap their words. The artist's note: it's about the “inadequate satire error”: a comedian writes a satire, and it fails because it is already official government policy. Reality became meme became reality.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "39268d5bedcace96cf7417e1924d6092a74cdedf265bbe7c68f71b094c904f18",
+  "source_format": "webp",
+  "alt": "At the top in bold white capitals: Reality became meme. Below, a huge glowing yellow smiley face with black oval eyes and a wide grin is melting, dripping streaks of rainbow paint straight down onto the apex of a golden stepped pyramid, which shines with a star of light at its base. Around them, a dense field of green code streams, neon green and pink clouds, and floating eyeballs. At the bottom in bold white capitals: Meme became reality."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "inadequate satire error",
+  "reality became meme became reality"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "Reality became meme",
+   "family": "text",
+   "box": [
+    6.3,
+    2.4,
+    85.4,
+    7.3
+   ],
+   "reads": "“REALITY BECAME MEME” in heavy white sans capitals across the top.",
+   "role": "The first half of the loop: the world turned into a joke."
+  },
+  {
+   "id": "the-reversal",
+   "name": "Meme became reality",
+   "family": "text",
+   "box": [
+    5.9,
+    88.4,
+    86.9,
+    7.8
+   ],
+   "reads": "“MEME BECAME REALITY”, the same three words in reverse order, across the bottom.",
+   "role": "The second half: the joke turned back into the world. Top and bottom mirror each other, and the picture is what happens between them."
+  },
+  {
+   "id": "melting-smiley",
+   "name": "The melting smiley",
+   "family": "symbol",
+   "box": [
+    29.3,
+    10.3,
+    40.5,
+    51.3
+   ],
+   "reads": "A giant yellow smiley face with black eyes and a toothy grin, glowing like a sun, its lower half dissolving into long drips of red, blue, purple and yellow.",
+   "role": "The meme itself: the most copied face on the internet. It is melting, its colours running down into the world below."
+  },
+  {
+   "id": "golden-pyramid",
+   "name": "The golden pyramid",
+   "family": "structure",
+   "box": [
+    29.3,
+    58.6,
+    41.5,
+    21.0
+   ],
+   "reads": "A stepped golden pyramid catching the drips at its apex, with a burst of white light at its base and a beam running up its centre.",
+   "role": "Power and permanence: the institution, the monument, the state. The meme drips onto its tip and the pyramid lights up."
+  },
+  {
+   "id": "floating-eyes",
+   "name": "The floating eyes",
+   "family": "energy",
+   "box": [
+    13.7,
+    47.9,
+    15.6,
+    9.8
+   ],
+   "reads": "Glowing eyeballs drifting in the field on both sides of the smiley.",
+   "role": "The audience, everywhere at once: everyone watching, everyone sharing."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code storm",
+   "family": "interface",
+   "box": [
+    0.0,
+    9.8,
+    29.3,
+    38.1
+   ],
+   "reads": "Dense vertical streams of green code and sparks filling the whole background.",
+   "role": "The network the meme travels through. The world in this picture runs on it."
+  },
+  {
+   "id": "neon-clouds",
+   "name": "The neon clouds",
+   "family": "element",
+   "box": [
+    0.0,
+    55.7,
+    32.2,
+    21.5
+   ],
+   "reads": "Billowing clouds of pink, blue and lime green smoke on both sides of the pyramid.",
+   "role": "The haze of the feed: colour without shape, noise around the signal."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#FBF920",
+   "name": "Smiley yellow",
+   "where": "the face and the pyramid's light"
+  },
+  {
+   "hex": "#F3313A",
+   "name": "Drip red",
+   "where": "the rainbow drips"
+  },
+  {
+   "hex": "#FDF979",
+   "name": "Pyramid gold",
+   "where": "the pyramid's lit faces"
+  },
+  {
+   "hex": "#120504",
+   "name": "Grin black",
+   "where": "the eyes, the mouth and the ground"
+  },
+  {
+   "hex": "#16280D",
+   "name": "Code green",
+   "where": "the code streams and the clouds"
+  },
+  {
+   "hex": "#F4F4F4",
+   "name": "Headline white",
+   "where": "both lines of text"
+  }
+ ],
+ "relations": [
+  {
+   "type": "mirrors",
+   "from": "inscription",
+   "to": "the-reversal",
+   "note": "Same three words, reversed. The poster is a palindrome of ideas: read it top to bottom or bottom to top and you get the same loop."
+  },
+  {
+   "type": "drips-onto",
+   "from": "melting-smiley",
+   "to": "golden-pyramid",
+   "note": "The meme melts and runs down onto the tip of the monument. The joke becomes the thing it was joking about: the inadequate satire error, drawn as paint."
+  },
+  {
+   "type": "lit-by",
+   "from": "golden-pyramid",
+   "to": "melting-smiley",
+   "note": "The pyramid glows where the drips touch it. Power is powered by the meme."
+  },
+  {
+   "type": "echoes",
+   "from": "melting-smiley",
+   "to": "006/paint-drips",
+   "note": "In №6 red paint ran from a heart like blood. Here a whole rainbow runs from a smiley. The collection's image for something real leaking out of a sign."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "001/code-rain",
+    "003/code-rain",
+    "007/code-rain"
+   ],
+   "note": "The code, quiet in №7, is a storm again here, as in №1."
+  },
+  {
+   "type": "multiplies",
+   "from": "floating-eyes",
+   "to": "005/third-eye",
+   "note": "The single third eye of №5 and №6 has become dozens of loose eyeballs. Not insight but surveillance and spectatorship."
+  },
+  {
+   "type": "echoes",
+   "from": "neon-clouds",
+   "to": "008/nebula",
+   "note": "The cosmic gas of №8, turned up to neon."
+  }
+ ],
+ "reading": [
+  "Two lines, the same words in opposite order: “Reality became meme” at the top, “Meme became reality” at the bottom. Between them, the picture shows how one turns into the other.",
+  "At the centre is the smiley, the yellow face that has meant “have a nice day”, acid house, and every emoji since. It is glowing like a sun and melting. Its colours run straight down in long drips onto the tip of a golden pyramid, and where they land, the pyramid lights up.",
+  "The pyramid is the oldest image of power: a monument built to last, with someone at the top. The meme drips onto it and the monument absorbs it. That is the artist's point, the “inadequate satire error”: a comedian writes a joke about the government, and the joke fails because it is already policy. Satire can't keep up when the absurd becomes official.",
+  "Everything around is the feed: storms of code, neon clouds, eyes floating in the air watching from every side. There is no ground left, only signal and spectators.",
+  "The smile's grin is wide and black and slightly sinister as it melts. It is still smiling while it falls apart. The joke is on everyone, including the ones laughing."
+ ],
+ "critique": [
+  "Maximal everything. The background is saturated with code, clouds, sparks and eyes to the point of noise; the smiley and the pyramid have to fight it to be seen.",
+  "The type is plain bold sans with a dark outline, the default meme font look. That fits the subject, but the poster gives up a chance to make the mirror visible, for example by flipping or inverting the bottom line.",
+  "The pyramid's link to power is clear only if you bring it; one more cue, an eye at the apex or a flag, would make the satire point land without the artist's note.",
+  "The melting smiley is the strongest image in the collection for “the meme breaks into reality”. It deserves more space and less competition."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Shows the meme flowing into power as paint dripping onto a monument."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "The whole loop between internet culture and politics in six words."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A laugh with an edge: the grin is cheerful and sinister at once."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Everyone has an example of satire overtaken by reality. It invites them."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Are you watching the news or a meme? Can you still tell?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Makes the loop between meme and reality hard to unsee."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "The loudest specimen in the collection: neon, gold and rainbow at full volume."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 5,
+    "why": "It diagnoses more than it prompts."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Spectacular and slightly unsettling; cluttered at the edges."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8 (Great): clear the background to near black so the smiley and the pyramid stand alone, give the pyramid one unmistakable sign of power, and make the bottom line a visual mirror of the top one, flipped or inverted, so the loop is seen as well as read."
+ }
+}
