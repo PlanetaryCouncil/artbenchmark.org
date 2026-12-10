@@ -1,0 +1,255 @@
+{
+ "id": "015",
+ "title": "The White Rabbit Realigning Timelines",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №15. A white rabbit leaps through a web of glowing teal threads that pinch together beneath it, over a grid, between two galaxies. No words. The artist's note: “The White Rabbit realigning different timelines, different possible timelines, different possible outcomes: a higher-dimensional version of reality.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1536,
+  "source_sha256": "c0d99a399b1145de5a1a82d5f7712c65ae11d8c48e8a8e4e327201013ad2fbe4",
+  "source_format": "webp",
+  "alt": "A tall painting of a soft, realistic white rabbit with pink-lit ears, mid-leap from left to right, its front paws reaching forward. Beneath and around it, hundreds of fine luminous teal lines sweep in from every side and twist together into a narrow waist below the rabbit's paws, then fan out again downward. A pale green grid lies under everything and rises like a wall at the right. Above, in a dark starry sky, a spiral galaxy glows orange at the top left and a bright orange light burns at the right."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded. Title given here from the artist's note; the work is untitled.",
+ "keywords_from_artist": [
+  "realigning timelines",
+  "possible outcomes",
+  "higher-dimensional reality"
+ ],
+ "symbols": [
+  {
+   "id": "white-rabbit",
+   "name": "The leaping rabbit",
+   "family": "guide",
+   "box": [
+    8.8,
+    22.8,
+    49.8,
+    49.5
+   ],
+   "reads": "A soft, lifelike white rabbit in mid-leap, ears up and lit pink, front paws stretched towards the knot of threads.",
+   "role": "The guide at work. It isn't leading or sitting: it is jumping, reaching into the threads as if to move them."
+  },
+  {
+   "id": "light-threads",
+   "name": "The timelines",
+   "family": "field",
+   "box": [
+    34.2,
+    35.8,
+    63.5,
+    55.3
+   ],
+   "reads": "Hundreds of thin glowing teal lines sweeping across the picture, bending, crossing and flowing together.",
+   "role": "The possible timelines: every line a different outcome, all running through the same space."
+  },
+  {
+   "id": "convergence",
+   "name": "The knot",
+   "family": "portal",
+   "box": [
+    39.1,
+    50.8,
+    29.3,
+    33.9
+   ],
+   "reads": "The point under the rabbit's paws where the threads twist together into a narrow waist, like an hourglass or a wormhole, before fanning out.",
+   "role": "The moment of choice. All the possibilities pass through one point, and the rabbit is right there."
+  },
+  {
+   "id": "perspective-grid",
+   "name": "The grid",
+   "family": "field",
+   "box": [
+    0.0,
+    65.1,
+    100.0,
+    34.9
+   ],
+   "reads": "A pale green square grid lying flat beneath the threads and rising into a wall on the right.",
+   "role": "Ordinary reality: flat, measured, three-dimensional. The threads pass through it from higher up."
+  },
+  {
+   "id": "spiral-galaxy",
+   "name": "The galaxy",
+   "family": "cosmos",
+   "box": [
+    2.9,
+    11.1,
+    23.4,
+    11.1
+   ],
+   "reads": "An orange spiral galaxy with a bright core at the top left.",
+   "role": "The far universe, calm and old, watching the jump."
+  },
+  {
+   "id": "bright-star",
+   "name": "The bright light",
+   "family": "energy",
+   "box": [
+    82.0,
+    20.2,
+    18.0,
+    13.7
+   ],
+   "reads": "A blazing orange point of light on the right, against the grid wall.",
+   "role": "A destination or a second sun: one possible outcome, already shining."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#010D19",
+   "name": "Deep night",
+   "where": "the sky"
+  },
+  {
+   "hex": "#011E2D",
+   "name": "Abyss teal",
+   "where": "the space between the threads"
+  },
+  {
+   "hex": "#32C3B8",
+   "name": "Thread teal",
+   "where": "the timelines"
+  },
+  {
+   "hex": "#569894",
+   "name": "Grid green",
+   "where": "the grid lines"
+  },
+  {
+   "hex": "#D8DAD1",
+   "name": "Rabbit white",
+   "where": "the rabbit's fur"
+  },
+  {
+   "hex": "#F3BB61",
+   "name": "Star amber",
+   "where": "the bright light and the galaxy"
+  },
+  {
+   "hex": "#C87638",
+   "name": "Galaxy copper",
+   "where": "the galaxy's arms"
+  }
+ ],
+ "relations": [
+  {
+   "type": "realigns",
+   "from": "white-rabbit",
+   "to": "light-threads",
+   "note": "The rabbit's paws reach into the threads just where they bend. It is not following the lines; it is moving them."
+  },
+  {
+   "type": "passes-through",
+   "from": "light-threads",
+   "to": "convergence",
+   "note": "All the threads narrow into one waist and open again. Many pasts, one point, many futures."
+  },
+  {
+   "type": "rises-above",
+   "from": "light-threads",
+   "to": "perspective-grid",
+   "note": "The grid is flat; the threads curve up out of it. The higher dimension is drawn literally, as lines leaving the plane."
+  },
+  {
+   "type": "echoes",
+   "from": "convergence",
+   "to": "012/wormhole",
+   "note": "№12's wormhole was a pinched hourglass in a green arc. Here the same shape is made of timelines, with the rabbit right on top of it."
+  },
+  {
+   "type": "recurs",
+   "from": "light-threads",
+   "to": "005/light-threads",
+   "note": "№5's threads were the fine light around a woman's body. Here they fill the world and are the world."
+  },
+  {
+   "type": "recurs",
+   "from": "perspective-grid",
+   "to": [
+    "003/perspective-grid",
+    "011/perspective-grid"
+   ],
+   "note": "The grid runs through the collection; here it is what the higher dimension rises out of."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "012/white-rabbit",
+    "014/white-rabbit"
+   ],
+   "note": "In №12 the rabbit sat by a wormhole; in №14 it looked at us; here it leaps. The guide in motion."
+  }
+ ],
+ "reading": [
+  "No words. A white rabbit in mid-leap, reaching its paws into a web of glowing teal threads. The threads come from everywhere, twist together into a narrow waist under the rabbit, and spread out again. The artist names them: timelines, possible outcomes. The rabbit is realigning them.",
+  "Under it all is a flat green grid that rises into a wall on the right: ordinary space, measured and squared. The threads don't lie on the grid. They curve up out of it and pass through it. That is what a higher dimension looks like from inside the lower one: lines that leave the plane.",
+  "The knot of threads under the rabbit has the shape of the wormhole in №12, an hourglass. Every possible past flows into one point and every possible future flows out. The rabbit is jumping right at that point. It is the moment of choice, and the guide is at the controls.",
+  "It is also the gentlest rabbit in the collection: soft fur, pink ears, a round dark eye, painted with care. A small animal doing the biggest job in the universe.",
+  "Two lights watch from above, a galaxy and a bright star, two outcomes far away, already burning."
+ ],
+ "critique": [
+  "The threads are so many and so even that the middle of the picture becomes a texture. A few brighter lines, the timelines that matter, would give the eye a path.",
+  "The rabbit is beautifully painted but floats: its leap has no launch point and no landing. Showing where it came from on the grid would make it a jump, not a hover.",
+  "The grid is faint and could be bolder to sharpen the contrast between flat space and the rising threads.",
+  "The palette of teal against deep blue with two orange accents is lovely and calm."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Draws timelines and a higher dimension as threads leaving a flat grid."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "Possible worlds in one image, though the idea needs the artist's note to be read precisely."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Tender and full of wonder."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Without words it invites quiet looking more than talk."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Are your outcomes fixed, or can they be realigned?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Makes choice feel like a physical act in a bigger space."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Glowing teal on night blue; calm energy."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "An image to look at more than to act on."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "One of the most beautiful paintings in the collection."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8 (Great): give the timelines a story. Brighten two or three of the threads so you can see which outcome the rabbit is pushing towards, and show the point on the grid it jumped from."
+ }
+}

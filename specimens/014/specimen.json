@@ -1,0 +1,251 @@
+{
+ "id": "014",
+ "title": "When You Go All the Way There Is No Such Thing as Too Much",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №14. A glowing green rabbit sits in a cracked tunnel of light, glyphs floating around its head, over a line of advice. The artist's note: “It is about being too much too soon. But when you go all the way, there is no such thing as too much. We have the rabbit with some symbols, and the powerful message.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1536,
+  "source_sha256": "02317e3e802bddd9ecd4f3e14e8f544cdb26ce62d8463f64cb25c04500eba368",
+  "source_format": "webp",
+  "alt": "A tall poster entirely in neon green. A realistic rabbit, glowing green with pinkish ears, sits facing the viewer in the middle of a tunnel whose walls and floor are covered in cracked green grid lines converging behind it. Its eyes are green discs with circuit-like patterns. A beam of light rises from the top of its head, and green glyphs, digits and alchemical-looking symbols float in the air around it. Below, in green capitals: When you go all the way there is no such thing as too much."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "too much too soon",
+  "go all the way",
+  "no such thing as too much"
+ ],
+ "symbols": [
+  {
+   "id": "white-rabbit",
+   "name": "The green rabbit",
+   "family": "guide",
+   "box": [
+    24.9,
+    15.6,
+    43.5,
+    55.3
+   ],
+   "reads": "A lifelike rabbit seen from the front, fur glowing neon green, ears lit pink from inside, sitting very still and looking straight at you.",
+   "role": "The guide, for once facing the viewer. It has gone all the way: it is made of the same light as the tunnel."
+  },
+  {
+   "id": "glyph-eyes",
+   "name": "The coded eyes",
+   "family": "energy",
+   "box": [
+    44.4,
+    34.5,
+    19.0,
+    4.6
+   ],
+   "reads": "Both eyes are flat green discs etched with circuit-like symbols instead of pupils.",
+   "role": "The rabbit sees in code. It has been through to the other side and its eyes show it."
+  },
+  {
+   "id": "glyphs",
+   "name": "The floating glyphs",
+   "family": "symbol",
+   "box": [
+    22.5,
+    1.3,
+    55.7,
+    35.2
+   ],
+   "reads": "Green signs float around the rabbit's head: digits, a figure-of-eight, crosses, triangles, a bird-like rune, half-letters from no alphabet.",
+   "role": "The symbols the artist mentions: a language just out of reach, the code seen as magic."
+  },
+  {
+   "id": "crown-beam",
+   "name": "The beam from the head",
+   "family": "energy",
+   "box": [
+    48.3,
+    0.0,
+    4.9,
+    19.5
+   ],
+   "reads": "A thin vertical shaft of light rising straight up from between the rabbit's ears into the glyphs.",
+   "role": "A crown chakra in a rabbit: the line between its mind and the code above."
+  },
+  {
+   "id": "cracked-grid",
+   "name": "The cracked tunnel",
+   "family": "field",
+   "box": [
+    0.0,
+    58.6,
+    100.0,
+    41.4
+   ],
+   "reads": "Walls and floor covered in a green grid that is splintering into cracks, all lines rushing to a point behind the rabbit.",
+   "role": "The structure under strain. Going all the way breaks the grid, and that is fine."
+  },
+  {
+   "id": "inscription",
+   "name": "The advice",
+   "family": "text",
+   "box": [
+    13.7,
+    73.2,
+    72.3,
+    16.0
+   ],
+   "reads": "“WHEN YOU GO ALL THE WAY THERE IS NO SUCH THING AS TOO MUCH” in bright green capitals, three lines.",
+   "role": "The message: excess judged half-way looks like too much; carried through, it becomes the thing itself."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#031002",
+   "name": "Black-green",
+   "where": "the edges and corners"
+  },
+  {
+   "hex": "#035A0E",
+   "name": "Tunnel green",
+   "where": "the grid and the dark floor"
+  },
+  {
+   "hex": "#14E328",
+   "name": "Neon green",
+   "where": "the rabbit's body"
+  },
+  {
+   "hex": "#24EB31",
+   "name": "Signal green",
+   "where": "the text and the glyphs"
+  },
+  {
+   "hex": "#E8A0A0",
+   "name": "Ear pink",
+   "where": "inside the rabbit's ears"
+  },
+  {
+   "hex": "#0BE143",
+   "name": "Eye green",
+   "where": "the coded eyes"
+  }
+ ],
+ "relations": [
+  {
+   "type": "embodies",
+   "from": "white-rabbit",
+   "to": "inscription",
+   "note": "Everything in the image is green, rabbit included. It has gone so far into the code that it is the same colour. That is what all the way looks like."
+  },
+  {
+   "type": "connects",
+   "from": "crown-beam",
+   "to": [
+    "white-rabbit",
+    "glyphs"
+   ],
+   "note": "The beam runs from the rabbit's head to the symbols above it: the rabbit is receiving, or transmitting."
+  },
+  {
+   "type": "breaks",
+   "from": "inscription",
+   "to": "cracked-grid",
+   "note": "“Too much” is exactly what cracks a grid. The poster shows the cracks and says they are not a problem if you keep going."
+  },
+  {
+   "type": "recurs",
+   "from": "crown-beam",
+   "to": "005/crown-beam",
+   "note": "№5's lady had a beam of light rising from the crown of her head. The rabbit has one now."
+  },
+  {
+   "type": "echoes",
+   "from": "glyph-eyes",
+   "to": "005/third-eye",
+   "note": "The third eye of №5 and №6 has become the rabbit's two eyes, both full of code."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "003/white-rabbit",
+    "008/white-rabbit",
+    "012/white-rabbit"
+   ],
+   "note": "The rabbit's sixth appearance and the first time it looks straight at us. Not white this time: green all the way through."
+  },
+  {
+   "type": "echoes",
+   "from": "cracked-grid",
+   "to": "011/perspective-grid",
+   "note": "№11's grid was a corridor of rules closing in. Here the same corridor is cracking."
+  }
+ ],
+ "reading": [
+  "A sentence for people who have been told they are too much. “When you go all the way there is no such thing as too much.” The artist adds the other half: it is about being too much too soon. Halfway, intensity looks like excess. All the way, it becomes the thing itself.",
+  "The image goes all the way with colour. Everything is green, the tunnel, the glyphs, the text and the rabbit. There is no other colour except a faint pink in its ears. It is too much green, and it works.",
+  "The rabbit, for the first time in the collection, looks straight at you. It is no longer leading you somewhere; it is already there. Its eyes are discs of circuitry, a beam of light rises from its head, and symbols float around it like thoughts in a language you almost know.",
+  "Behind it the grid is cracking. Lines that should be straight are splintering. That is the cost of too much: structures break. The poster's answer is to keep going until the break becomes a door.",
+  "Set beside №11, which said the system always wins, this is the other strategy: not leaving the game but playing it so hard the board cracks."
+ ],
+ "critique": [
+  "The single green floods everything, which is the point, but it also flattens depth: the rabbit and the tunnel merge in places, and at feed size the glyphs become texture.",
+  "The text is plain green capitals in the same colour as the image and loses contrast against the bright floor. A dark band or a different weight would help.",
+  "The rabbit itself is excellent: lifelike, still, with a gaze that holds you. It is the best-rendered animal in the collection.",
+  "The glyphs are AI pseudo-symbols, mixing real digits with invented runes; they could be designed to say something."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Shows going all the way as a creature that has become the same light as the code around it."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A whole attitude to life in one sentence and one colour."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "The rabbit's direct gaze and the green glow are hypnotic."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Is there such a thing as too much? Many will disagree, loudly."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Where in your life are you halfway?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "Reframes excess as commitment."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Pure neon green from edge to edge. It hums."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "A clear push: go all the way."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Striking, hypnotic, a little flat and hard to read."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: let one thing break the green. Make the text, or the rabbit's eyes, a second colour, so the eye has a place to land, and design the glyphs so they spell something for those who look."
+ }
+}

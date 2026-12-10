@@ -1,0 +1,236 @@
+{
+ "id": "013",
+ "title": "Make Truth Great Again",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №13. A golden phoenix rises from the curve of a planet in rings of resonating light, under a slogan borrowed from politics and changed by one word. The artist's note: it echoes Make America Great Again. Truth should be the default, and yet it is not. Telling the truth seems strange, which is why it is ironic.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "a6a58b79930824637bd245d3bd297bb3a0886746e533e80ab83024e0150d126d",
+  "source_format": "webp",
+  "alt": "A square poster in gold and amber. A luminous phoenix with spread wings and long trailing tail feathers rises from the glowing curved horizon of a planet. Faint concentric rings radiate around it. Above, in cream condensed capitals: Make truth great again. Below, on the planet: Reduces mental complexity."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "make truth great again",
+  "resonating energy",
+  "simplicity",
+  "powerful symbolism",
+  "ironic"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "The slogan",
+   "family": "text",
+   "box": [
+    22.0,
+    1.5,
+    56.2,
+    20.0
+   ],
+   "reads": "“MAKE TRUTH GREAT AGAIN” in cream condensed capitals at the top, in two lines.",
+   "role": "A campaign slogan with one word swapped: “America” becomes “truth”. The irony is that truth needs a campaign at all."
+  },
+  {
+   "id": "the-promise",
+   "name": "The promise",
+   "family": "text",
+   "box": [
+    21.0,
+    82.0,
+    58.1,
+    14.2
+   ],
+   "reads": "“REDUCES MENTAL COMPLEXITY” in the same capitals at the bottom, set on the planet's glow.",
+   "role": "The small print that reads like a medical claim: truth as a remedy. Lies are expensive to maintain; truth is simple."
+  },
+  {
+   "id": "phoenix",
+   "name": "The phoenix",
+   "family": "figure",
+   "box": [
+    4.9,
+    6.8,
+    89.8,
+    71.3
+   ],
+   "reads": "A glowing golden phoenix, wings fully spread in a symmetrical V, crested head turned to the right, tail feathers flowing down like flame.",
+   "role": "Rebirth from ashes: truth that was burned and comes back. Also an eagle shape, the bird of national seals, made gentle and golden."
+  },
+  {
+   "id": "resonance-rings",
+   "name": "The resonance",
+   "family": "field",
+   "box": [
+    0.0,
+    9.8,
+    100.0,
+    68.4
+   ],
+   "reads": "Thin amber rings radiating out from the phoenix's body across the whole background.",
+   "role": "The energy of the truth spreading out like sound: the resonance the artist names."
+  },
+  {
+   "id": "horizon",
+   "name": "The planet",
+   "family": "cosmos",
+   "box": [
+    0.0,
+    76.2,
+    100.0,
+    23.8
+   ],
+   "reads": "The curved edge of a planet at the bottom, lit gold where the phoenix's tail touches it, like a sunrise seen from orbit.",
+   "role": "The world the bird rises from: truth coming back to the whole planet, not one country."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#131313",
+   "name": "Ash black",
+   "where": "the corners"
+  },
+  {
+   "hex": "#3E2616",
+   "name": "Ember brown",
+   "where": "the background between the rings"
+  },
+  {
+   "hex": "#EDA72B",
+   "name": "Phoenix gold",
+   "where": "the glow and the horizon"
+  },
+  {
+   "hex": "#FAE290",
+   "name": "Feather light",
+   "where": "the phoenix's body and wings"
+  },
+  {
+   "hex": "#FAE599",
+   "name": "Cream",
+   "where": "the text"
+  },
+  {
+   "hex": "#7D4414",
+   "name": "Rust ring",
+   "where": "the resonance rings"
+  }
+ ],
+ "relations": [
+  {
+   "type": "rewrites",
+   "from": "inscription",
+   "to": "Make America Great Again",
+   "note": "The most famous political slogan of the age, with the nation replaced by truth. It keeps the rhythm and steals the force, and turns a demand for power into a demand for honesty."
+  },
+  {
+   "type": "rises-from",
+   "from": "phoenix",
+   "to": "horizon",
+   "note": "The phoenix comes up from the planet like the sun: a dawn, not a battle."
+  },
+  {
+   "type": "radiates",
+   "from": "phoenix",
+   "to": "resonance-rings",
+   "note": "The rings spread out from the bird's chest. The image of truth is sound as much as light: it resonates."
+  },
+  {
+   "type": "explains",
+   "from": "the-promise",
+   "to": "inscription",
+   "note": "Why make truth great again? Because it reduces mental complexity. The bottom line is the argument for the top one, written like a product benefit."
+  },
+  {
+   "type": "answers",
+   "from": "the-promise",
+   "to": "008/the-cogito",
+   "note": "In №8 thinking spun itself into a problem. Here the cure for complexity is not to stop thinking but to stop lying."
+  },
+  {
+   "type": "recurs",
+   "from": "resonance-rings",
+   "to": [
+    "002/halo-rings",
+    "011/halo-rings"
+   ],
+   "note": "The concentric rings run through the collection: a halo in №2, the system's target in №11, here the spreading resonance of truth."
+  },
+  {
+   "type": "counters",
+   "from": "phoenix",
+   "to": "011/triangle",
+   "note": "№11's emblem was a cold teal pyramid. This emblem is a warm living bird. Two seals for two kinds of power."
+  }
+ ],
+ "reading": [
+  "Four words everyone knows the shape of: Make … Great Again. The artist swaps the country for truth, and the slogan turns inside out. Instead of a promise of power, it is a plea for honesty, and the irony is in the plea itself. Truth should be the default. If it needs a campaign, something has gone very wrong.",
+  "The phoenix carries the idea: the bird that burns and is reborn from its ashes. Truth, here, has been burned and is coming back. It also has the pose of the eagle on a national seal, wings spread in a perfect V, but it is made of soft gold light instead of metal. It is the emblem of a different kind of state.",
+  "It rises from the curve of a planet, like a sunrise seen from space, and its light spreads in rings across the whole picture. The artist calls it resonating energy. Truth is shown as something that spreads by vibration, one true sentence making the next one easier.",
+  "And then the bottom line, set like a claim on a medicine bottle: “Reduces mental complexity.” That is the practical argument. Lies need maintenance: who was told what, which story to keep straight. Truth is simple. It frees up the mind.",
+  "In a collection full of noise, code and paradox, this is the calmest and most direct poster: one bird, one colour, one swap of a word."
+ ],
+ "critique": [
+  "The joke depends on knowing the original slogan. For most of the world that is safe; for a few readers the irony will be missed and the poster will read as earnest.",
+  "The phoenix is beautifully lit but very symmetrical and smooth, close to a logo or a stock emblem. A little roughness, an ash or an ember, would make the rebirth felt.",
+  "The bottom line is a great idea in plain type. It could be set smaller and more clinical, like a label, to land the medicine joke.",
+  "The monochrome gold palette is the most unified in the collection."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Shows truth as light and resonance spreading across a planet."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "A whole political argument in a single swapped word, plus its justification in three more."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Warm, uplifting, with a knowing smile."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "A political slogan rewritten: it will be shared, argued with and misread, all of which is discussion."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Why does the truth need a campaign? When did it stop being the default?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "Makes honesty feel like a relief, not a duty: it reduces complexity."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "One glowing colour filling the frame. It lights up a room."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "A quiet nudge to say the simple true thing."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Elegant, unified and symmetrical; a touch too smooth."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make the phoenix feel reborn. Let ash or embers fall from it, or show the dark it rises from, so the rebirth has a cost. And set “Reduces mental complexity” like a label on a bottle, so the wit lands without the explanation."
+ }
+}

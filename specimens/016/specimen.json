@@ -1,0 +1,263 @@
+{
+ "id": "016",
+ "title": "Memetic Virus",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №16. A human eye in close-up, its iris turned into a glowing grid with a biohazard sign made of hearts at its centre. The artist's note: “Images you cannot unsee. It just stays with you. It's like a virus. It is a virus. You see an image and it stays with you. You cannot unthink it.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "a02dc8e3c478c99e0d3510c21a42f69348a1f94aa49cefbdc55e5980a588558e",
+  "source_format": "webp",
+  "alt": "A square close-up of a human eye with dark lashes, in warm olive and green light. The iris is replaced by a teal sphere covered in a fine geodesic grid, and at its centre glows an orange biohazard symbol whose three lower lobes end in heart shapes. Above, in yellow neon tube lettering: Memetic virus. Below, in bright yellow capitals: Images so powerful you cannot unsee. Faint columns of code run down the left and right edges, and two small biohazard signs float at the right."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "memetic virus",
+  "cannot unsee",
+  "cannot unthink"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "The name",
+   "family": "text",
+   "box": [
+    9.8,
+    5.9,
+    81.5,
+    14.6
+   ],
+   "reads": "“MEMETIC VIRUS” in yellow neon outline capitals, like a sign in a lab or a bar.",
+   "role": "Names the concept: an idea that spreads and infects like a virus."
+  },
+  {
+   "id": "cannot-unsee",
+   "name": "The warning",
+   "family": "text",
+   "box": [
+    12.7,
+    75.7,
+    75.2,
+    16.6
+   ],
+   "reads": "“IMAGES SO POWERFUL YOU CANNOT UNSEE” in solid glowing yellow capitals across the bottom.",
+   "role": "The claim, which is also the poster's ambition for itself."
+  },
+  {
+   "id": "human-eye",
+   "name": "The eye",
+   "family": "figure",
+   "box": [
+    5.9,
+    17.6,
+    91.8,
+    56.6
+   ],
+   "reads": "A realistic human eye in extreme close-up, lashes, skin and moist rim all sharp, lit green and amber.",
+   "role": "The point of entry. The virus doesn't go in through the mouth or the blood; it goes in through looking."
+  },
+  {
+   "id": "biohazard-hearts",
+   "name": "The biohazard of hearts",
+   "family": "symbol",
+   "box": [
+    34.7,
+    30.3,
+    30.3,
+    27.8
+   ],
+   "reads": "An orange glowing biohazard symbol in the pupil's place, its three lobes ending in small hearts.",
+   "role": "The infection is love, or at least feeling. The image that gets in is the one that touches the heart."
+  },
+  {
+   "id": "iris-grid",
+   "name": "The iris grid",
+   "family": "structure",
+   "box": [
+    24.4,
+    28.3,
+    52.7,
+    35.2
+   ],
+   "reads": "The iris is a teal sphere wrapped in a fine geodesic grid, like a globe or a scan.",
+   "role": "The eye as a screen or a planet: the image is projected onto it and the world is seen through it."
+  },
+  {
+   "id": "biohazard-echoes",
+   "name": "The spreading signs",
+   "family": "symbol",
+   "box": [
+    88.4,
+    79.6,
+    7.8,
+    7.3
+   ],
+   "reads": "Two small faint biohazard signs floating at the right edge, one green near the top, one red near the bottom.",
+   "role": "Copies. The virus has already spread beyond the eye."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code",
+   "family": "interface",
+   "box": [
+    2.9,
+    28.3,
+    7.8,
+    22.5
+   ],
+   "reads": "Faint columns of green digits running down the left and right edges.",
+   "role": "The medium: images spread through the network."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#192310",
+   "name": "Olive dark",
+   "where": "the shadowed skin"
+  },
+  {
+   "hex": "#6D4C19",
+   "name": "Skin amber",
+   "where": "the lit skin around the eye"
+  },
+  {
+   "hex": "#1E6A5C",
+   "name": "Iris teal",
+   "where": "the iris sphere and grid"
+  },
+  {
+   "hex": "#ED8213",
+   "name": "Hazard orange",
+   "where": "the biohazard of hearts"
+  },
+  {
+   "hex": "#F2D21A",
+   "name": "Neon yellow",
+   "where": "both lines of text"
+  },
+  {
+   "hex": "#B0950F",
+   "name": "Gold glow",
+   "where": "the light under the text"
+  }
+ ],
+ "relations": [
+  {
+   "type": "replaces",
+   "from": "biohazard-hearts",
+   "to": "human-eye",
+   "note": "Where the pupil should be, the sign. The eye is no longer looking out; something is looking back from inside it."
+  },
+  {
+   "type": "made-of",
+   "from": "biohazard-hearts",
+   "to": "006/radiant-heart",
+   "note": "The hazard's lobes end in hearts. The virus is not a lie or fear but feeling: images that move you are the ones that stay."
+  },
+  {
+   "type": "spreads-to",
+   "from": "biohazard-hearts",
+   "to": "biohazard-echoes",
+   "note": "Small copies drift at the edge of the frame. The infection is already leaving the eye."
+  },
+  {
+   "type": "describes",
+   "from": "cannot-unsee",
+   "to": "this poster",
+   "note": "The poster claims there are images you cannot unsee, and is trying to be one. The eye with a biohazard in it is built to stick."
+  },
+  {
+   "type": "names",
+   "from": "inscription",
+   "to": "001/inscription",
+   "note": "№1 called its figure a memetic hacker. №16 names the weapon: the memetic virus."
+  },
+  {
+   "type": "echoes",
+   "from": "human-eye",
+   "to": [
+    "005/third-eye",
+    "010/floating-eyes"
+   ],
+   "note": "The collection's eyes: the third eye of №5, the watching eyeballs of №10. Here one human eye fills the frame and is the target."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "012/code-rain",
+    "010/code-rain"
+   ],
+   "note": "The code again, faint at the edges: the carrier."
+  }
+ ],
+ "reading": [
+  "An eye so close you can count the lashes. In place of the pupil, glowing orange, a biohazard sign. And the sign's three lobes end in hearts. Above: “Memetic virus.” Below: “Images so powerful you cannot unsee.”",
+  "A meme, in the original sense, is an idea that copies itself from mind to mind, like a gene or a virus. The artist puts it bluntly: you see an image and it stays with you; you cannot unthink it. The eye is the way in. The poster shows the moment of infection: the image is already inside, in the pupil, glowing.",
+  "Then the hearts. The biohazard is made of love. The images that stay with us are not the ones that are clever but the ones that move us. It is the heart of №1, №5 and №6 turned into a contagion, and it is the collection's theory of itself.",
+  "The iris has become a globe wrapped in a grid. The eye is a planet, or a screen, or a scan. Two small biohazard signs float at the edge: the virus is already spreading.",
+  "And the poster knows what it is doing. A huge eye with a glowing hazard sign in it is exactly the kind of image you cannot unsee. It names the weapon and fires it in the same frame."
+ ],
+ "critique": [
+  "Two type styles, the neon outline at the top and solid glow at the bottom, in the same yellow, compete with each other and with the orange sign. One style would be cleaner.",
+  "The small biohazard echoes at the right are faint and nearly invisible; either make the spread visible or cut them.",
+  "The hearts in the biohazard are small. They carry the twist of the whole poster and deserve to be read at feed size.",
+  "The eye itself is superb: sharp, real, slightly uncomfortable. It does the job the text describes."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Shows the invisible moment of an idea getting into a mind: a hazard sign inside the pupil."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Meme theory and the collection's purpose in one image and seven words."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Unsettling and magnetic. Hard to look away."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "What is the image you can't unsee? Everyone has one."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What images live in your head, and who put them there?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "Makes you aware that images are infecting you, including this one."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Orange, yellow and teal glowing out of a close-up eye."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Implicitly: make images that stick, or guard your eyes."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Striking, sharp and disturbing in the right way."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make the hearts unmissable, larger lobes, so the twist (the virus is love) lands at first glance, and unify the type in one style so the eye and the sign have the stage."
+ }
+}

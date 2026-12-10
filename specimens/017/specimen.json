@@ -1,0 +1,287 @@
+{
+ "id": "017",
+ "title": "We Are Temporary, Soul Is Forever",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №17. A human figure made of light and stars, a red heart at its chest, stands in rings of energy among floating cubes and code. The artist's note: “We have a cosmic figure, energy fields, loads of things going on. It's about: we are temporary, soul is forever. It's nice. I like it.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "94e01009ff0f9ba651806448f43aea44fc5430a9b165c4d0cedf4712570e546e",
+  "source_format": "webp",
+  "alt": "A square, intensely colourful image. A glowing orange-red human figure, made of threads of light and specks like stars, stands facing us with arms slightly away from the body. A bright red heart glows in its chest. Around it are concentric rings of light and a band of purple and blue nebula; a bright green horizontal line crosses behind it at chest height. Green wireframe cubes float around the edges against falling green code. Above, in white capitals: We are temporary. Below: Soul is forever."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "cosmic figure",
+  "energy fields",
+  "we are temporary",
+  "soul is forever"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "We are temporary",
+   "family": "text",
+   "box": [
+    15.1,
+    7.3,
+    70.8,
+    6.8
+   ],
+   "reads": "“WE ARE TEMPORARY” in plain white bold capitals across the top.",
+   "role": "The first half: the body, the person, the life, all passing."
+  },
+  {
+   "id": "soul-line",
+   "name": "Soul is forever",
+   "family": "text",
+   "box": [
+    22.0,
+    85.9,
+    57.1,
+    6.3
+   ],
+   "reads": "“SOUL IS FOREVER” in the same white capitals at the bottom.",
+   "role": "The second half: the part that stays. Top and bottom frame the figure like birth and death."
+  },
+  {
+   "id": "cosmic-body",
+   "name": "The figure of light",
+   "family": "figure",
+   "box": [
+    27.8,
+    18.6,
+    44.9,
+    58.6
+   ],
+   "reads": "A standing human figure with no features, made of glowing orange threads and star-like points, arms open at its sides.",
+   "role": "The soul shown, or the body shown as what it is: energy and stars, temporarily in human shape."
+  },
+  {
+   "id": "radiant-heart",
+   "name": "The heart",
+   "family": "energy",
+   "box": [
+    45.4,
+    39.1,
+    9.3,
+    8.8
+   ],
+   "reads": "A bright red-orange heart glowing at the centre of the chest, ringed with lines of light.",
+   "role": "The centre of the figure and of the poster: the part that is forever."
+  },
+  {
+   "id": "halo-rings",
+   "name": "The rings",
+   "family": "field",
+   "box": [
+    17.6,
+    16.1,
+    65.4,
+    65.9
+   ],
+   "reads": "Concentric circles of light round the figure, with a band of purple and blue nebula between them.",
+   "role": "The soul's field: the energy body around the physical one."
+  },
+  {
+   "id": "wire-cubes",
+   "name": "The floating cubes",
+   "family": "structure",
+   "box": [
+    3.9,
+    12.7,
+    19.5,
+    16.6
+   ],
+   "reads": "Green wireframe cubes drifting at the edges, some lit from inside.",
+   "role": "The temporary world: the boxes of matter, of data, of things. Containers the soul passes through."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code",
+   "family": "interface",
+   "box": [
+    0.0,
+    0.0,
+    11.7,
+    58.6
+   ],
+   "reads": "Dense falling green code behind everything at the edges.",
+   "role": "The simulation layer: the temporary is made of it."
+  },
+  {
+   "id": "horizon-beam",
+   "name": "The line",
+   "family": "energy",
+   "box": [
+    0.0,
+    45.9,
+    100.0,
+    2.9
+   ],
+   "reads": "A bright green horizontal line crossing behind the figure at chest height, from edge to edge.",
+   "role": "A horizon or a flatline. It crosses exactly at the heart."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0B1A14",
+   "name": "Code black",
+   "where": "the background"
+  },
+  {
+   "hex": "#7BCC8A",
+   "name": "Cube green",
+   "where": "the cubes, the code and the horizon line"
+  },
+  {
+   "hex": "#FC5339",
+   "name": "Heart red",
+   "where": "the heart"
+  },
+  {
+   "hex": "#F9BD71",
+   "name": "Body gold",
+   "where": "the figure's threads"
+  },
+  {
+   "hex": "#854866",
+   "name": "Nebula violet",
+   "where": "the band around the rings"
+  },
+  {
+   "hex": "#F4F4F4",
+   "name": "White",
+   "where": "both lines of text"
+  }
+ ],
+ "relations": [
+  {
+   "type": "frames",
+   "from": "inscription",
+   "to": "soul-line",
+   "note": "Temporary above, forever below: the figure stands between the two halves of the sentence, between the passing and the permanent."
+  },
+  {
+   "type": "centres",
+   "from": "radiant-heart",
+   "to": "cosmic-body",
+   "note": "The heart is the brightest point, dead centre. Everything temporary orbits the one thing that lasts."
+  },
+  {
+   "type": "crosses-at",
+   "from": "horizon-beam",
+   "to": "radiant-heart",
+   "note": "The green line runs edge to edge at chest height. A horizon, or the line on a heart monitor, passing through the heart."
+  },
+  {
+   "type": "surrounds",
+   "from": "wire-cubes",
+   "to": "cosmic-body",
+   "note": "Empty boxes float around the figure but don't touch it. The temporary world is near, and separate."
+  },
+  {
+   "type": "recurs",
+   "from": "radiant-heart",
+   "to": [
+    "001/radiant-heart",
+    "005/radiant-heart",
+    "006/radiant-heart"
+   ],
+   "note": "The collection's most repeated block, back where it began: glowing in a chest of light, as in №1 and №5."
+  },
+  {
+   "type": "echoes",
+   "from": "cosmic-body",
+   "to": "005/luminous-lady",
+   "note": "№5's lady was a body of light with a heart and a third eye. This figure is her made universal: no face, no gender, anyone."
+  },
+  {
+   "type": "recurs",
+   "from": "halo-rings",
+   "to": [
+    "002/halo-rings",
+    "013/resonance-rings"
+   ],
+   "note": "The rings again, now around a whole person: the soul's field."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "001/code-rain",
+    "016/code-rain"
+   ],
+   "note": "The code is the background of the temporary world."
+  }
+ ],
+ "reading": [
+  "Five words split in two. “We are temporary” at the top, “Soul is forever” at the bottom, and between them a person made of light, standing with open arms, a red heart burning in the chest.",
+  "The figure has no face. It is made of threads and specks like stars, a human outline filled with the universe. It is everyone. The body is the temporary shape; what fills it is older and lasts longer.",
+  "Around it, the busy temporary world. Rings of energy, a band of nebula, green wireframe cubes drifting at the edges, code falling behind. The artist says it plainly: there are loads of things going on. But none of it touches the figure. The boxes are empty, the code is background. The heart is the only fixed point.",
+  "A bright green line crosses the whole picture at chest height, exactly through the heart. It can be read as a horizon, or as the line on a heart monitor. Either way it marks the place where the temporary meets the forever.",
+  "In the collection this closes a loop. The heart that glowed in №1, №2 and №5, that was painted on a wall in №6 and turned into a virus in №16, is back in a chest, where it started. The artist's verdict: it's nice, I like it."
+ ],
+ "critique": [
+  "Busy. Cubes, code, sparks, rings and nebula all at full saturation crowd the figure, which is the one thing that matters.",
+  "The type is plain white bold sans, default meme style, and does not match the cosmic image.",
+  "The figure is generic, close to stock “energy body” imagery. The heart and the line through it are the original part.",
+  "The two-part sentence is strong, simple and memorable."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Shows the soul as a figure of light inside a temporary world of boxes and code."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Mortality and the eternal in five words and one figure."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Warm and consoling."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Agreeable more than arguable."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "What in you is temporary, and what isn't?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "A gentle reframe of death and identity."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Glowing colour edge to edge."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Comfort more than action."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 6,
+    "why": "Vivid but crowded and generic in its details."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8 (Great): empty the world. Remove most of the cubes and sparks so the figure stands in darkness, and keep only the heart and the line crossing it: the temporary will read as absence and the forever as the light."
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "id": "011",
+ "title": "System Is a Game, System Is Toxic, System Always Wins",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №11. Four statements about the system stacked under a glowing triangle, alternating teal and orange, each one taking away a little more hope, until the last one opens a door. The artist's note: “The art here is the text. Stacking statements. Educating about the system. System always wins.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1179,
+  "height": 1782,
+  "source_sha256": "7a00aad4e1d5b5071d461473a56075b1172bbec6ed3b5cc2d42346c679620f0e",
+  "source_format": "webp",
+  "alt": "A tall dark poster. At the top a glowing teal triangle with a smaller triangle inside it, set in faint orange concentric rings, with a receding grid of thin lines behind. Below, stacked condensed capitals alternating colour: in teal, System is a game; in orange, System is toxic; in teal, System always wins; in orange, The most successful players are outside of the system."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "stacking statements",
+  "educating about the system",
+  "system always wins"
+ ],
+ "symbols": [
+  {
+   "id": "triangle",
+   "name": "The triangle",
+   "family": "symbol",
+   "box": [
+    37.7,
+    7.9,
+    24.2,
+    14.6
+   ],
+   "reads": "A teal outline triangle with a second, smaller triangle nested inside it, glowing at the top of the poster like a sign over a door.",
+   "role": "The system's emblem: a pyramid seen flat. Hierarchy, the eye-less version of the one on the dollar bill."
+  },
+  {
+   "id": "inscription",
+   "name": "System is a game",
+   "family": "text",
+   "box": [
+    25.4,
+    22.2,
+    50.0,
+    14.3
+   ],
+   "reads": "“SYSTEM IS A GAME” in heavy teal condensed capitals, the largest words on the poster.",
+   "role": "The first lesson: the rules are made up, and you can learn them."
+  },
+  {
+   "id": "system-toxic",
+   "name": "System is toxic",
+   "family": "text",
+   "box": [
+    25.4,
+    38.7,
+    42.8,
+    13.7
+   ],
+   "reads": "“SYSTEM IS TOXIC” in orange, the same size.",
+   "role": "The second lesson, in the warning colour: the game hurts the players."
+  },
+  {
+   "id": "system-wins",
+   "name": "System always wins",
+   "family": "text",
+   "box": [
+    25.0,
+    55.6,
+    50.5,
+    10.7
+   ],
+   "reads": "“SYSTEM ALWAYS WINS” in teal, smaller.",
+   "role": "The house edge. As in a casino, the game is built so the house comes out ahead."
+  },
+  {
+   "id": "outside-players",
+   "name": "The way out",
+   "family": "text",
+   "box": [
+    21.6,
+    67.9,
+    58.9,
+    16.6
+   ],
+   "reads": "“THE MOST SUCCESSFUL PLAYERS ARE OUTSIDE OF THE SYSTEM” in orange, the smallest and longest line.",
+   "role": "The twist at the bottom: the only winning move is not to be inside the game."
+  },
+  {
+   "id": "halo-rings",
+   "name": "The rings",
+   "family": "field",
+   "box": [
+    11.0,
+    12.9,
+    78.9,
+    46.0
+   ],
+   "reads": "Faint orange concentric circles behind the triangle and the first lines, like a target or a radar.",
+   "role": "The system's field of influence: you are inside its circles."
+  },
+  {
+   "id": "perspective-grid",
+   "name": "The grid",
+   "family": "field",
+   "box": [
+    0.0,
+    58.9,
+    100.0,
+    41.1
+   ],
+   "reads": "Thin teal and orange lines receding to a vanishing point behind the text, like the walls of a corridor.",
+   "role": "The board the game is played on, closing in towards the centre."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#010606",
+   "name": "Void",
+   "where": "the background"
+  },
+  {
+   "hex": "#2FD8B0",
+   "name": "System teal",
+   "where": "the triangle and the teal lines of text"
+  },
+  {
+   "hex": "#F07A1E",
+   "name": "Warning orange",
+   "where": "the orange lines of text"
+  },
+  {
+   "hex": "#A55021",
+   "name": "Rust",
+   "where": "the rings and the orange grid lines"
+  },
+  {
+   "hex": "#06443C",
+   "name": "Deep teal",
+   "where": "the glow behind the text"
+  }
+ ],
+ "relations": [
+  {
+   "type": "stacks-on",
+   "from": "system-toxic",
+   "to": "inscription",
+   "note": "Each line begins with the same word, “System”, and adds a verdict. Game, then toxic, then always wins: a lesson in three steps, each darker."
+  },
+  {
+   "type": "alternates-with",
+   "from": "system-wins",
+   "to": "system-toxic",
+   "note": "Teal, orange, teal, orange. The colours switch like the turns of a game, or like a signal flashing between calm and alarm."
+  },
+  {
+   "type": "escapes",
+   "from": "outside-players",
+   "to": "system-wins",
+   "note": "After “always wins” comes the only exit: the players who do best are not playing. The bottom line undoes the three above it."
+  },
+  {
+   "type": "crowns",
+   "from": "triangle",
+   "to": "inscription",
+   "note": "The triangle sits above the whole stack like a logo above a rulebook."
+  },
+  {
+   "type": "echoes",
+   "from": "triangle",
+   "to": "010/golden-pyramid",
+   "note": "№10's golden pyramid was power lit up by a meme. Here the pyramid is flattened to a sign, cold and teal: the system as a brand."
+  },
+  {
+   "type": "recurs",
+   "from": "perspective-grid",
+   "to": [
+    "003/perspective-grid",
+    "007/perspective-grid"
+   ],
+   "note": "The receding grid of №3 and №7 again, here as walls rather than a floor: the board has become a corridor."
+  },
+  {
+   "type": "recurs",
+   "from": "halo-rings",
+   "to": [
+    "002/halo-rings",
+    "005/halo-rings"
+   ],
+   "note": "In №2 and №5 the rings were halos round a figure. Here they surround a triangle: the system has taken the saint's place."
+  }
+ ],
+ "reading": [
+  "A lesson in four lines. System is a game. System is toxic. System always wins. Then, smaller and at the bottom: the most successful players are outside of the system. The artist says the art here is the text, the stacking, and the poster is built like a lecture that gets more serious as it goes down.",
+  "The colours do half the teaching. Teal for the cool facts, orange for the warnings, switching every line. You read it like a traffic light flicking between go and stop.",
+  "The first three lines are a trap closing. If it's a game, you can play. If it's toxic, playing hurts. If it always wins, you can't beat it. Then the fourth line steps sideways. You don't beat the system; you leave it. The best players aren't at the table.",
+  "Above it all is a triangle inside a triangle, in rings, with a grid of lines running to a point behind the text. The pyramid, the target, the corridor: every shape in the image is a shape of control. Only the last sentence points outside the frame.",
+  "In the collection it is the sober counterpart to №7, which said you are part of the source code. Here the code is the house, and the house wins. Both can be true: you are made of the system and you can still step out of its game."
+ ],
+ "critique": [
+  "Four blocks of type of nearly equal weight. The last line, the twist, is the smallest and comes last; the eye stops at “always wins” and may never reach the way out.",
+  "Some letters are uneven, in the way of AI lettering (the S's and the W in “always” wobble), visible at full size.",
+  "The triangle and the grid are faint and generic; the poster is really a text piece with a background.",
+  "The teal-and-orange scheme is strong and readable at feed size."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "Shows the system's structure as type: a stack of verdicts under a pyramid sign."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A whole theory of how to deal with power in four short lines."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "Grim, then a flicker of relief at the bottom."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Is it possible to be outside the system? Everyone will have an answer."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Which game are you playing, and do you need to?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "Turns “beat the system” into “leave the game”, which is a real shift."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Bright colours on black, but static and text-led."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Points to a way out without saying how."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 6,
+    "why": "Clean and bold, but mostly type on a dim background."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8 (Great): flip the hierarchy. Make “The most successful players are outside of the system” the biggest line, or place it literally outside the frame of the grid and rings, so the image does what the sentence says."
+ }
+}

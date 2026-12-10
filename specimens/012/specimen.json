@@ -1,0 +1,272 @@
+{
+ "id": "012",
+ "title": "The White Rabbit Between Worlds",
+ "declared": "2026-12-10",
+ "declaration": "Specimen №12. A white rabbit sits in a column of green code at the edge of a field of galaxies, beside a chain of black holes linked by green light. No words. The artist's note: “Powerful symbolism and composition: the White Rabbit, the Matrix symbols, the wormholes, the galaxies in a certain axis of symmetry. Simplicity. It's like a massive simplicity.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "e1b8fa76463a10cad1793075a76eaf5326034f74cb0d096f037683cae682810a",
+  "source_format": "webp",
+  "alt": "A square image of deep space. On the left, galaxies glow orange and blue on a dark starfield. A great arc of green luminous filaments curves from the top right to the bottom left, linking three black holes: one at the top right, one pinched in the centre like an hourglass, one at the bottom left. On the right, columns of green digits fall like code, and in front of them sits a flat white silhouette of a rabbit in profile, slightly pixelated, facing right. Thin green glitch lines streak the left and right edges."
+ },
+ "provenance": "Unsigned. Date of making and tools: to be recorded. Title given here for reference; the work is untitled.",
+ "keywords_from_artist": [
+  "symbolism",
+  "composition",
+  "axis of symmetry",
+  "massive simplicity"
+ ],
+ "symbols": [
+  {
+   "id": "white-rabbit",
+   "name": "The white rabbit",
+   "family": "guide",
+   "box": [
+    56.6,
+    43.0,
+    24.4,
+    35.2
+   ],
+   "reads": "A flat white rabbit in profile, sitting upright, its edges slightly pixelated like a sprite, one green eye.",
+   "role": "The guide at the border. It sits on the code side, looking further right, out of the frame."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code wall",
+   "family": "interface",
+   "box": [
+    55.7,
+    23.4,
+    37.1,
+    72.3
+   ],
+   "reads": "Columns of green digits, mostly 1s and 3s, falling behind the rabbit.",
+   "role": "The Matrix side of the picture: reality as numbers."
+  },
+  {
+   "id": "wormhole",
+   "name": "The central wormhole",
+   "family": "portal",
+   "box": [
+    26.4,
+    41.0,
+    28.3,
+    27.3
+   ],
+   "reads": "A black hole pinched in the middle like an hourglass, two dark mouths meeting at a point of white light where the green filaments cross.",
+   "role": "The way through: two openings joined at one point, the classic picture of a wormhole."
+  },
+  {
+   "id": "black-holes",
+   "name": "The other black holes",
+   "family": "portal",
+   "box": [
+    58.6,
+    4.9,
+    25.4,
+    19.5
+   ],
+   "reads": "Two more dark holes, at the top right and the bottom left, each wrapped in green light.",
+   "role": "The ends of the chain. Three holes on one curve: a route, not a single door."
+  },
+  {
+   "id": "light-streams",
+   "name": "The green arc",
+   "family": "field",
+   "box": [
+    17.6,
+    2.9,
+    50.8,
+    85.0
+   ],
+   "reads": "A sweeping curve of fine green filaments running from the top right hole through the centre to the bottom left one.",
+   "role": "The line of symmetry the artist mentions: a diagonal axis that splits the image into the cosmic side and the code side, and connects the holes along it."
+  },
+  {
+   "id": "spiral-galaxy",
+   "name": "The galaxies",
+   "family": "cosmos",
+   "box": [
+    5.9,
+    5.9,
+    26.4,
+    64.5
+   ],
+   "reads": "Spiral galaxies with orange cores scattered down the left half on a field of stars.",
+   "role": "The natural universe, on the side away from the code."
+  },
+  {
+   "id": "glitch-field",
+   "name": "The glitch lines",
+   "family": "interface",
+   "box": [
+    0.0,
+    2.0,
+    11.7,
+    91.8
+   ],
+   "reads": "Thin horizontal green streaks at the far left and right edges, like a screen losing sync.",
+   "role": "The frame giving away that this is a display: the cosmos is rendered."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#03070A",
+   "name": "Deep space",
+   "where": "the background and the black holes"
+  },
+  {
+   "hex": "#0F703A",
+   "name": "Code green",
+   "where": "the code columns and the glitch lines"
+  },
+  {
+   "hex": "#2FD39A",
+   "name": "Filament green",
+   "where": "the arc of light linking the holes"
+  },
+  {
+   "hex": "#F1E5C9",
+   "name": "Rabbit white",
+   "where": "the rabbit and the galaxy cores"
+  },
+  {
+   "hex": "#E3893C",
+   "name": "Galaxy amber",
+   "where": "the galaxies' glow"
+  },
+  {
+   "hex": "#0A1517",
+   "name": "Night blue",
+   "where": "the starfield"
+  }
+ ],
+ "relations": [
+  {
+   "type": "divides",
+   "from": "light-streams",
+   "to": [
+    "spiral-galaxy",
+    "code-rain"
+   ],
+   "note": "The green arc is the axis: galaxies on one side, code on the other. Nature and program, mirrored across a line of light."
+  },
+  {
+   "type": "guards",
+   "from": "white-rabbit",
+   "to": "wormhole",
+   "note": "The rabbit sits just right of the central hole, on the code side, like a guide waiting at the entrance."
+  },
+  {
+   "type": "links",
+   "from": "light-streams",
+   "to": [
+    "wormhole",
+    "black-holes"
+   ],
+   "note": "The filaments run from hole to hole. It is a map of shortcuts through space."
+  },
+  {
+   "type": "contrasts",
+   "from": "white-rabbit",
+   "to": "spiral-galaxy",
+   "note": "Everything else is painted with depth and glow; the rabbit is a flat, almost pixelated cut-out. It looks pasted in from another layer of reality, which is the point of a guide."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "001/white-rabbit",
+    "003/white-rabbit",
+    "008/white-rabbit"
+   ],
+   "note": "The rabbit's fifth appearance, now centre-right and in front of the code: the most iconic version so far."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "001/code-rain",
+    "007/code-rain",
+    "010/code-rain"
+   ],
+   "note": "The code, which in №1 rained around a hacker, here is a wall the rabbit sits in front of."
+  },
+  {
+   "type": "echoes",
+   "from": "wormhole",
+   "to": "003/rabbit-hole",
+   "note": "№3's rabbit hole was a tunnel down. Here it is a wormhole across: the same idea at the scale of the universe."
+  }
+ ],
+ "reading": [
+  "Almost no elements, all of them heavy with meaning: a white rabbit, a wall of green code, a chain of black holes, a field of galaxies. Anyone who has seen The Matrix reads it at once: follow the white rabbit. The artist calls it massive simplicity.",
+  "The composition is split along a diagonal. A great arc of green light runs from the top right to the bottom left, and the image falls into two halves on either side of it. On the left, galaxies: the universe as nature, warm and old. On the right, code: the universe as program. The arc is the seam where they meet.",
+  "Along that seam, three black holes. The middle one is pinched into an hourglass, two dark mouths meeting at a single point of light: the textbook drawing of a wormhole. The arc links all three, like a route of shortcuts.",
+  "The rabbit sits on the code side, just past the wormhole, flat and white and slightly pixelated, as if it belongs to another layer of the image. It faces out of the frame, to the right. It doesn't look at the cosmos. It has been there; it is going on.",
+  "Across the collection the rabbit keeps changing scale: a speck at the edge in №1, the whole subject in №3, faint on a gallery wall in №6, made of stars in №8. Here it is an icon: the clearest statement of the collection's guide."
+ ],
+ "critique": [
+  "The rabbit is a flat silhouette with jagged pixel edges, while everything around it is painted. It can read as intentional (a sprite from another layer) or as a paste-in. Making it clearly deliberate, sharper pixels or a visible glitch, would settle it.",
+  "The code is mostly the same few digits repeated, 1s and 3s, which looks generated rather than designed.",
+  "The galaxies on the left are generic and evenly spread; they fill space more than they build the symmetry the artist describes.",
+  "The composition itself is excellent: one diagonal, one figure, one wall. Nothing to remove."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Draws the seam between the natural universe and the coded one as a single arc of light."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "The collection's whole cosmology, rabbit, code, portal, cosmos, in four elements and no words."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Wonder and a pull to follow, quietly."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Readers bring their own Matrix and Alice references."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Which side of the arc are you on?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Joins physics and simulation in one picture."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Deep and glowing rather than loud."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Follow the rabbit: the oldest invitation in the collection."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Strong composition and palette; the flat rabbit is the one jarring note."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8 (Great): decide what the rabbit is. Either paint it with the same depth as the galaxies, or make its flatness a deliberate glitch, a sprite with crisp pixels and a scanline, so the contrast reads as meaning, not as a paste-in."
+ }
+}
