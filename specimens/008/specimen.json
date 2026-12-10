@@ -1,0 +1,127 @@
+{
+  "id": "008",
+  "title": "I Think, Therefore I'm a Problem",
+  "declared": "2026-12-10",
+  "declaration": "Specimen №8. Four short statements about a problem, stacked over a white rabbit made of stars inside a ring of fire. The artist's note: “It's about self-awareness. I think about the problems, and then because of the problems, I'm doing the thinking. It's ironic. It's problematic, and this is a strange conclusion. We need to stop thinking. It is just fun. It is cool.”",
+  "collection": "Marsita the Ultra & Planetary Council",
+  "image": {
+    "file": "specimen.jpg",
+    "width": 1024,
+    "height": 1536,
+    "source_sha256": "6cb3f27c67d0f4863617d0547b7d88f942b932ddabce8d3a7967fcd7d918b628",
+    "source_format": "webp",
+    "alt": "A tall poster on a deep blue nebula streaked with orange fire. Cream text, left-aligned: There is a problem that I don't see the problem. So maybe I am the problem for not seeing the problem. I think, therefore I'm a problem. Below, a rabbit sits in profile, its body made of pale blue stars and outlined in light, inside a glowing orange ring like a portal. Under it: To stop problems, you have to stop thinking."
+  },
+  "provenance": "Unsigned. Date of making and tools: to be recorded.",
+  "keywords_from_artist": ["self-awareness", "ironic", "problematic", "fun"],
+
+  "symbols": [
+    { "id": "inscription", "name": "The first statement", "family": "text",
+      "box": [11.7, 16.6, 63.5, 8.5],
+      "reads": "“There is a problem that I don't see the problem.”",
+      "role": "Opens the loop. The problem is not a thing in the world, it is a gap in seeing." },
+
+    { "id": "the-suspicion", "name": "The second statement", "family": "text",
+      "box": [11.7, 27.3, 71.8, 8.1],
+      "reads": "“So maybe I am the problem for not seeing the problem.”",
+      "role": "The turn inward. The speaker moves from the problem to themselves." },
+
+    { "id": "the-cogito", "name": "The cogito", "family": "text",
+      "box": [11.7, 37.1, 44.9, 8.1],
+      "reads": "“I think, therefore I'm a problem.”",
+      "role": "Descartes' “I think, therefore I am”, broken by one word. The punchline, and the title." },
+
+    { "id": "the-conclusion", "name": "The conclusion", "family": "text",
+      "box": [11.7, 70.0, 67.9, 8.5],
+      "reads": "“To stop problems, you have to stop thinking.”, set apart below the rabbit.",
+      "role": "The strange conclusion the artist mentions: a logical way out that cancels the thinker. It sits on the far side of the rabbit, as if you have to pass through it to get there." },
+
+    { "id": "white-rabbit", "name": "The white rabbit", "family": "guide",
+      "box": [41.0, 45.2, 22.5, 24.1],
+      "reads": "A rabbit sitting in profile, its body full of pale blue stars and outlined in light, one bright eye.",
+      "role": "The guide in the middle of the argument. It doesn't think; it just sits. It is the answer the text arrives at." },
+
+    { "id": "rabbit-hole", "name": "The ring of fire", "family": "portal",
+      "box": [24.9, 41.0, 49.3, 29.3],
+      "reads": "A glowing orange ring around the rabbit, its lower edge bursting into flame where the rabbit sits.",
+      "role": "The rabbit hole seen head-on: the way out of the loop of thought." },
+
+    { "id": "nebula", "name": "The nebula", "family": "cosmos",
+      "box": [0.0, 0.0, 100.0, 100.0],
+      "reads": "Deep blue space with tangled filaments of orange gas and faint horizontal glitch lines at the edges.",
+      "role": "The mind as weather: turbulent, beautiful and too large to see whole." }
+  ],
+
+  "palette": [
+    { "hex": "#161826", "name": "Night", "where": "most of the ground" },
+    { "hex": "#262E4A", "name": "Nebula blue", "where": "the clouds of gas" },
+    { "hex": "#53597C", "name": "Star blue", "where": "the rabbit's body" },
+    { "hex": "#A8C9C2", "name": "Starlight", "where": "the rabbit's outline and eye" },
+    { "hex": "#A34135", "name": "Ember", "where": "the ring of fire and the filaments" },
+    { "hex": "#EADBC6", "name": "Bone", "where": "every line of text" }
+  ],
+
+  "relations": [
+    { "type": "breaks", "from": "the-cogito", "to": "Descartes",
+      "note": "“I think, therefore I am” founded modern philosophy on thinking. Here thinking founds a problem. One word changed, and certainty becomes self-suspicion." },
+    { "type": "follows-from", "from": "the-suspicion", "to": "inscription",
+      "note": "Each statement takes the word “problem” from the one before and turns it on the speaker. The poster is a loop written as a list." },
+    { "type": "follows-from", "from": "the-cogito", "to": "the-suspicion",
+      "note": "From “maybe I am the problem” to “therefore I'm a problem”: the maybe is dropped and the suspicion becomes proof." },
+    { "type": "separated-by", "from": "the-conclusion", "to": "white-rabbit",
+      "note": "Three statements above the rabbit, one below. The way to the conclusion runs through the rabbit and the ring: you go down the hole to stop thinking." },
+    { "type": "answers", "from": "white-rabbit", "to": "the-conclusion",
+      "note": "The rabbit doesn't think. It is what “stop thinking” looks like: still, lit, in the middle of the storm." },
+    { "type": "echoes", "from": "the-conclusion", "to": "006/the-instruction",
+      "note": "In №6 the poster said art “tells you exactly what to think, so you don't need to think”. Here the same exit is reached by reasoning instead of by order. Both are jokes, and both are half meant." },
+    { "type": "recurs", "from": "white-rabbit", "to": ["001/white-rabbit", "003/white-rabbit", "006/white-rabbit"],
+      "note": "The guide's fourth appearance and its first at the centre since №3. Here it is made of the same stars as the background, part of the universe it sits in." },
+    { "type": "recurs", "from": "rabbit-hole", "to": "003/rabbit-hole",
+      "note": "In №3 the hole was a tunnel you fall into. Here it is a ring seen head-on, a halo of fire round the rabbit." },
+    { "type": "contains", "from": "nebula", "to": "white-rabbit",
+      "note": "The rabbit's body is filled with the same stars as the sky. The guide is not visiting the cosmos; it is a piece of it." }
+  ],
+
+  "reading": [
+    "A comedy routine in four lines. “There is a problem that I don't see the problem.” Then: “So maybe I am the problem for not seeing the problem.” Then the punchline: “I think, therefore I'm a problem.” Each line picks up the word “problem” and turns it a little more towards the speaker, until the speaker is the problem.",
+    "The third line is Descartes with one word swapped. “I think, therefore I am” is the most famous proof of a self in philosophy. Here the same proof produces a problem. Self-awareness, the artist says, is the subject: the more you look at the problem, the more you find yourself in it.",
+    "Then the poster stops. Space, and a rabbit made of stars sitting quietly inside a ring of fire. Only below it comes the conclusion: “To stop problems, you have to stop thinking.” The layout makes you pass the rabbit to reach it. The rabbit is the bridge between thinking and not thinking.",
+    "The conclusion is absurd and also old wisdom. Stopping thought is the aim of meditation, and the rabbit, still in the storm, is an image of it. The poster says it as a logical joke, and the artist says the same: it is ironic, it is problematic, and it is fun.",
+    "It continues a thread. In №6 the poster joked that art “tells you exactly what to think, so you don't need to think”. Here the same exit, no thinking, is reached from inside a head instead of from a propaganda poster. The white rabbit, the collection's guide, is the one who knows the way."
+  ],
+
+  "critique": [
+    "Typography is plain. The text is set in a generic sans, left-aligned, like a phone note pasted on a nebula. It reads well but has none of the presence of the rabbit.",
+    "The three upper statements sit in one block and crowd the rabbit's ears; the cogito line nearly touches the ring. More air would let the punchline land.",
+    "The nebula is a familiar AI background. It sets the mood but adds no idea of its own.",
+    "The rabbit and its ring are the strongest part and they are well made: star-filled, softly lit, calm. It is the best rabbit in the collection so far."
+  ],
+
+  "benchmark": {
+    "scale": "provisional v.01",
+    "assessor": "AI, single pass",
+    "criteria": [
+      { "criterion": "Make the invisible visible", "score": 7,
+        "why": "Shows a thought loop as text and the way out of it as a still, glowing rabbit." },
+      { "criterion": "Compress complexity", "score": 8,
+        "why": "Self-awareness, Descartes and meditation in four sentences." },
+      { "criterion": "Generate emotion", "score": 7,
+        "why": "Laughter of recognition, then calm. Everyone has been stuck in that loop." },
+      { "criterion": "Spark discussion", "score": 8,
+        "why": "Is stopping thinking a solution or a surrender? The joke invites both answers." },
+      { "criterion": "Force a reflection", "score": 8,
+        "why": "Makes you ask whether the problem you are thinking about is made by the thinking." },
+      { "criterion": "Reprogram your brain", "score": 7,
+        "why": "A neat rewrite of the cogito that sticks in the head." },
+      { "criterion": "Fill the room with energy", "score": 6,
+        "why": "Dark and quiet; the fire ring glows but the page is mostly night." },
+      { "criterion": "Inspire you to do something", "score": 6,
+        "why": "Suggests a pause, not an action. Which may be the point." },
+      { "criterion": "Be visually pleasing (or disturbing)", "score": 7,
+        "why": "A beautiful rabbit and a lovely blue-and-ember palette, let down by plain type." }
+    ],
+    "overall": 7,
+    "overall_label": "Really good",
+    "to_reach_next": "To reach 8 (Great): give the type a voice. Set the cogito line larger, on its own, as the title, and let the other lines be quieter. Move the conclusion further down so the rabbit has silence around it: the gap itself would be the stopping of thought."
+  }
+}
