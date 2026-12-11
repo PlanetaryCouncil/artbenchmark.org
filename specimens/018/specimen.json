@@ -1,0 +1,324 @@
+{
+ "id": "018",
+ "title": "Marsita the Ultra",
+ "declared": "2026-12-11",
+ "declaration": "Specimen №18. Marsita the Ultra, a violet star-skinned being with antlers of light and white eyes, sits in meditation with a red heart burning in its chest, inside rings of fire. The artist's note: “Marsita the Ultra. High energy image.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1000,
+  "height": 1000,
+  "source_sha256": "edddb67c1dfefe46072fa75ec3eebed1446d3823898dc9075a6d039e12a6c305",
+  "source_format": "webp",
+  "alt": "A square, blazing image in violet, orange and gold. A slender violet being with a dark mask-like face, glowing white eyes and long branching antlers of light sits cross-legged in meditation, facing us, perfectly symmetrical. Its body is full of stars and orange threads of light; a red heart glows at the centre of its chest. Each hand, held in a mudra on the knee, holds a small yellow sun. A thin white beam runs down the middle through a golden hexagonal cube above its head. Concentric rings of orange and violet light fill the background and spread as ellipses on the ground. At the bottom, in thin violet capitals: Marsita the Ultra."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Marsita the Ultra",
+  "high energy"
+ ],
+ "symbols": [
+  {
+   "id": "marsita",
+   "name": "Marsita",
+   "family": "figure",
+   "box": [
+    11.0,
+    19.0,
+    78.0,
+    74.0
+   ],
+   "reads": "A slender violet being seated cross-legged in meditation, its skin full of stars and threaded with orange lines of light, hands resting on the knees.",
+   "role": "The artist's own figure, Marsita the Ultra, shown at rest and at full power at once."
+  },
+  {
+   "id": "glowing-eyes",
+   "name": "The white eyes",
+   "family": "eye",
+   "box": [
+    41.5,
+    28.5,
+    17.0,
+    6.0
+   ],
+   "reads": "Two narrow almond eyes glowing pure white in a dark, mask-like face with a sharp chin.",
+   "role": "Not human eyes: the look of something that sees from outside the frame. Calm, but not to be fooled."
+  },
+  {
+   "id": "the-antlers",
+   "name": "The antlers",
+   "family": "energy",
+   "box": [
+    11.0,
+    9.0,
+    78.0,
+    24.0
+   ],
+   "reads": "Two long branching horns of violet light rising from the head and sweeping out to the sides like smoke or roots.",
+   "role": "Antennae for receiving. The figure is tuned to a higher signal."
+  },
+  {
+   "id": "sacred-cube",
+   "name": "The cube of light",
+   "family": "symbol",
+   "box": [
+    40.0,
+    2.0,
+    20.0,
+    18.0
+   ],
+   "reads": "A golden hexagon with a star and lines drawn through it, floating above the head on the vertical beam: a cube seen corner-on, like Metatron's cube.",
+   "role": "Sacred geometry: the blueprint of the world, held overhead like a crown."
+  },
+  {
+   "id": "radiant-heart",
+   "name": "The heart",
+   "family": "energy",
+   "box": [
+    43.0,
+    47.0,
+    14.0,
+    12.0
+   ],
+   "reads": "A bright red heart at the centre of the chest, haloed in gold, with lines of light streaming down from it.",
+   "role": "The centre of the figure and of the picture, again."
+  },
+  {
+   "id": "hand-suns",
+   "name": "The suns in the hands",
+   "family": "energy",
+   "box": [
+    8.0,
+    48.0,
+    24.0,
+    18.0
+   ],
+   "reads": "Two small yellow suns glowing at the hands, which hold the meditation mudra, thumb and finger touching.",
+   "role": "Power held lightly, at the fingertips. Each hand holds a star."
+  },
+  {
+   "id": "crown-beam",
+   "name": "The beam",
+   "family": "energy",
+   "box": [
+    47.0,
+    0.0,
+    6.0,
+    96.0
+   ],
+   "reads": "A thin vertical line of white light running from the top of the picture through the cube, the head and the heart down to the ground.",
+   "role": "The axis: heaven to earth through the crown and the heart."
+  },
+  {
+   "id": "halo-rings",
+   "name": "The rings",
+   "family": "field",
+   "box": [
+    4.0,
+    6.0,
+    92.0,
+    82.0
+   ],
+   "reads": "Concentric circles of orange and violet light filling the whole background, overlapping like ripples or orbits, with sparks where they cross.",
+   "role": "The figure's field, its sound made visible."
+  },
+  {
+   "id": "ripple-pools",
+   "name": "The ground rings",
+   "family": "field",
+   "box": [
+    6.0,
+    80.0,
+    88.0,
+    16.0
+   ],
+   "reads": "Bright concentric ellipses spreading on the floor around the seated figure.",
+   "role": "The meditation landing on the world, like a stone in water."
+  },
+  {
+   "id": "signature",
+   "name": "Marsita the Ultra",
+   "family": "text",
+   "box": [
+    32.0,
+    92.0,
+    36.0,
+    5.5
+   ],
+   "reads": "“MARSITA THE ULTRA” in thin, spaced pale violet capitals at the bottom centre.",
+   "role": "The name, quiet against the noise. The only text: this is a portrait."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#14072E",
+   "name": "Deep indigo",
+   "where": "the background"
+  },
+  {
+   "hex": "#7A2CE0",
+   "name": "Marsita violet",
+   "where": "the body and the antlers"
+  },
+  {
+   "hex": "#FF8A1F",
+   "name": "Fire orange",
+   "where": "the rings and the threads in the body"
+  },
+  {
+   "hex": "#FFD23F",
+   "name": "Sun gold",
+   "where": "the cube, the suns in the hands and the beam"
+  },
+  {
+   "hex": "#E8162E",
+   "name": "Heart red",
+   "where": "the heart"
+  },
+  {
+   "hex": "#F7F1FF",
+   "name": "White light",
+   "where": "the eyes and the beam's core"
+  }
+ ],
+ "relations": [
+  {
+   "type": "aligns",
+   "from": "crown-beam",
+   "to": [
+    "sacred-cube",
+    "glowing-eyes",
+    "radiant-heart",
+    "ripple-pools"
+   ],
+   "note": "One vertical line threads cube, eyes, heart and the centre of the ground rings. The whole figure hangs on it like beads on a string: geometry above, love in the middle, the world below."
+  },
+  {
+   "type": "balances",
+   "from": "hand-suns",
+   "to": "the-antlers",
+   "note": "Two suns low, two antlers high, all four mirrored. The symmetry is so strict it reads as a mandala more than a person."
+  },
+  {
+   "type": "radiates",
+   "from": "marsita",
+   "to": "halo-rings",
+   "note": "The rings start at the body and fill the frame: the stillness of the figure is what makes the whole picture move."
+  },
+  {
+   "type": "contrasts",
+   "from": "glowing-eyes",
+   "to": "radiant-heart",
+   "note": "Above, cold white eyes in a dark mask; below, a warm red heart. The alien and the loving in one body."
+  },
+  {
+   "type": "recurs",
+   "from": "radiant-heart",
+   "to": [
+    "005/radiant-heart",
+    "017/radiant-heart"
+   ],
+   "note": "The heart's sixth appearance, again in a chest of light. №17's universal figure now has a name and a face."
+  },
+  {
+   "type": "recurs",
+   "from": "crown-beam",
+   "to": [
+    "005/crown-beam",
+    "014/crown-beam"
+   ],
+   "note": "The beam from the crown of №5 and the rabbit of №14, now running all the way from sky to ground."
+  },
+  {
+   "type": "recurs",
+   "from": "ripple-pools",
+   "to": [
+    "002/ripple-pools",
+    "005/ripple-pools"
+   ],
+   "note": "The ripples of №2 and №5 spread under a seated figure again."
+  },
+  {
+   "type": "echoes",
+   "from": "sacred-cube",
+   "to": "017/wire-cubes",
+   "note": "№17's empty cubes floated around a figure; here one cube, made of light, is held above the head: the box turned into a crown."
+  },
+  {
+   "type": "recurs",
+   "from": "signature",
+   "to": [
+    "003/signature",
+    "006/signature"
+   ],
+   "note": "Signed in the image, like №3 and №6. Here the signature is also the title."
+  }
+ ],
+ "reading": [
+  "Marsita the Ultra, in person. A being with violet skin full of stars, antlers of light and white eyes sits cross-legged and perfectly still, and everything around it is on fire.",
+  "The picture is built on one line. A beam of white light drops from the top edge through a golden cube, through the face, through a red heart, to the centre of the rings on the ground. Everything else is mirrored left and right of it: the antlers, the arms, the suns held in each hand, the crossed legs. It is less a portrait than a mandala with a face.",
+  "The artist calls it a high energy image, and it is, but the energy comes from the stillest thing in it. The figure doesn't move; the rings move. Meditation is shown as a power source, the quietest posture making the loudest picture.",
+  "The face keeps it from being a yoga poster. The eyes are white slits in a dark mask, alien and unreadable, while the heart below is warm and red. Marsita is not a human saint but something from outside, and still it leads with the heart.",
+  "In the collection it gathers the threads: the heart of №1, №5 and №17, the crown beam of №5 and №14, the ripples of №2 and №5, the cube of №17 turned into a crown. It is the collection's patron, signed with its own name."
+ ],
+ "critique": [
+  "Saturation is at the maximum everywhere; the eye has no place to rest and the heart, the main point, competes with the suns and the rings.",
+  "The face and hands are the strongest invention; the rings and sparks are generic glow effects.",
+  "The signature is small and faint at the bottom and disappears at feed size.",
+  "The strict symmetry is a real strength: it reads instantly, even as a thumbnail."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Energy, attention and the field around a body, drawn as light you can see."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A whole practice, meditation as power, in one pose."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Awe, with a little fear from the eyes."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Who or what is Marsita? It invites the question more than a debate."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Stillness as the source of all this light: when did you last sit still?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "A familiar image of meditation, made strange by the alien face."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 10,
+    "why": "Maximum brightness and saturation edge to edge; the image almost hums."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Makes you want to sit down and breathe, or to turn the music up."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Dazzling, symmetrical and immediate."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8 (Great): darken everything except the beam and the heart, so the energy reads as coming from them, and give the face one more beat of character, a tilt or a half-smile, so Marsita is a someone and not only a symbol."
+ }
+}
