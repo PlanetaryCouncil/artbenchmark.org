@@ -1,0 +1,379 @@
+{
+ "id": "019",
+ "title": "AI Artist Career Guide",
+ "declared": "2026-12-17",
+ "declaration": "Specimen №19. A vintage career poster: an artist in a hoodie shrugs under a sunburst, saying “doing what I can with what I have”, above eight jobs that technology ended, from horseshoe maker to fax machine specialist, offered as employment advice for people who tell him to ‘learn art’. Certified by the Joke Regulation Authority, Inspectorate of Satire. The artist's note: “AI artist career guide. Spot on.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1295,
+  "height": 1215,
+  "source_sha256": "f936fed74cf3865c754be6fe0931835c05d76b80b39487da90848baa701225f1",
+  "source_format": "webp",
+  "alt": "A satirical vintage-style poster on aged cream paper. Headline in navy capitals: AI ARTIST CAREER GUIDE; below in red: EMPLOYMENT ADVICE FOR PEOPLE WHO TELL ME TO ‘LEARN ART’. In the centre a long-haired bearded man in a navy hoodie shrugs with both palms up in front of a gold sunburst; his speech bubble says: doing what I can with what I have. Below, a grid of eight illustrated cards with coloured title bars and captions: Horseshoe maker (Horses still need shoes.), Ice importer (Cool business. Literally.), Red flag car walker (One step ahead. Always.), Fax machine specialist (Because some things never change.), Barrel maker (Build strong things. Hold value.), Whale oil merchant (Light the world. The old way.), Monk copying books (Slow work. Eternal impact.), Plowing fields with oxes (Low tech. High yield. Back to the roots.). At the bottom, a framed plaque with two blue stars reads JOKE REGULATION AUTHORITY, INSPECTORATE OF SATIRE, with a pink flamingo in a graduation cap peeking in from the left."
+ },
+ "provenance": "Shared by the artist on 2026-12-17. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "AI artist career guide",
+  "spot on"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "The headline",
+   "family": "inscription",
+   "box": [
+    1.5,
+    0.0,
+    97.3,
+    14.2
+   ],
+   "reads": "AI ARTIST CAREER GUIDE in heavy navy capitals; under it, in red: EMPLOYMENT ADVICE FOR PEOPLE WHO TELL ME TO ‘LEARN ART’.",
+   "role": "Turns the insult around. The guide is not for AI artists; it is for the people who tell them to learn a 'real' craft."
+  },
+  {
+   "id": "the-artist",
+   "name": "The shrugging artist",
+   "family": "figure",
+   "box": [
+    18.5,
+    14.4,
+    62.5,
+    21.8
+   ],
+   "reads": "A long-haired, bearded man in a navy hoodie, eyebrows raised, a half-smile, both palms up in a shrug, haloed by a pale blue sunburst.",
+   "role": "The artist's stand-in, the only modern person in the picture. Unbothered, a little mischievous, presenting the guide like a host."
+  },
+  {
+   "id": "speech-bubble",
+   "name": "The speech bubble",
+   "family": "speech",
+   "box": [
+    60.2,
+    15.2,
+    35.5,
+    11.9
+   ],
+   "reads": "A white speech bubble: doing what I can with what I have.",
+   "role": "The quiet defence under the joke. Not 'AI is better', just: these are the tools I have."
+  },
+  {
+   "id": "sunburst",
+   "name": "The sunburst",
+   "family": "radiance",
+   "box": [
+    0.0,
+    14.0,
+    100.0,
+    22.2
+   ],
+   "reads": "Gold and cream rays from behind the figure, a blue glow at the centre, in the style of an old poster.",
+   "role": "The figure gets the saint's halo of a propaganda poster, half sincere, half mock."
+  },
+  {
+   "id": "horseshoe-maker",
+   "name": "Horseshoe maker",
+   "family": "obsolete-job",
+   "box": [
+    1.9,
+    36.6,
+    23.2,
+    24.1
+   ],
+   "reads": "A blacksmith hammering a horseshoe, a horse waiting. Caption: Horses still need shoes.",
+   "role": "The trade the car ended."
+  },
+  {
+   "id": "ice-importer",
+   "name": "Ice importer",
+   "family": "obsolete-job",
+   "box": [
+    26.1,
+    36.6,
+    23.3,
+    24.1
+   ],
+   "reads": "A man in a top hat beside a cart of ice blocks marked FRESH ICE IMPORTED. Caption: Cool business. Literally.",
+   "role": "The trade the refrigerator ended."
+  },
+  {
+   "id": "red-flag-walker",
+   "name": "Red flag car walker",
+   "family": "obsolete-job",
+   "box": [
+    50.6,
+    36.6,
+    23.2,
+    24.1
+   ],
+   "reads": "A smiling man walking ahead of an early motor car waving a red flag. Caption: One step ahead. Always.",
+   "role": "The sharpest card: the man whose job was to slow the new machine down, by law. The 'learn art' crowd, drawn as history."
+  },
+  {
+   "id": "fax-specialist",
+   "name": "Fax machine specialist",
+   "family": "obsolete-job",
+   "box": [
+    74.7,
+    36.6,
+    23.7,
+    24.1
+   ],
+   "reads": "A man in a tie feeding paper into a fax machine. Caption: Because some things never change.",
+   "role": "The one obsolete job within living memory, so the joke lands closest to home."
+  },
+  {
+   "id": "barrel-maker",
+   "name": "Barrel maker",
+   "family": "obsolete-job",
+   "box": [
+    1.9,
+    61.9,
+    23.2,
+    23.7
+   ],
+   "reads": "A cooper hammering a barrel in a workshop. Caption: Build strong things. Hold value.",
+   "role": "Craft as virtue; the caption almost means it."
+  },
+  {
+   "id": "whale-oil-merchant",
+   "name": "Whale oil merchant",
+   "family": "obsolete-job",
+   "box": [
+    26.1,
+    61.9,
+    23.3,
+    23.7
+   ],
+   "reads": "A man in a top hat with lamps and bottles, a whale leaping behind him. Caption: Light the world. The old way.",
+   "role": "The trade electricity ended, with a whale as the casualty of the old way."
+  },
+  {
+   "id": "monk-copyist",
+   "name": "Monk copying books",
+   "family": "obsolete-job",
+   "box": [
+    50.6,
+    61.9,
+    23.2,
+    23.7
+   ],
+   "reads": "A hooded monk writing with a quill by candlelight. Caption: Slow work. Eternal impact.",
+   "role": "The printing press, the closest parallel to the AI argument: a new machine that copied what hands made."
+  },
+  {
+   "id": "ox-plough",
+   "name": "Plowing fields with oxes",
+   "family": "obsolete-job",
+   "box": [
+    74.7,
+    61.9,
+    23.7,
+    23.7
+   ],
+   "reads": "A farmer behind two oxen pulling a plough. Caption: Low tech. High yield. Back to the roots.",
+   "role": "The tractor's victim, and the most cheerful card."
+  },
+  {
+   "id": "inspectorate-seal",
+   "name": "The Inspectorate of Satire",
+   "family": "stamp",
+   "box": [
+    16.2,
+    87.4,
+    67.6,
+    12.2
+   ],
+   "reads": "A framed plaque with two stars: JOKE REGULATION AUTHORITY, INSPECTORATE OF SATIRE.",
+   "role": "A fake official seal that licenses the joke: the picture stamps its own permission."
+  },
+  {
+   "id": "flamingo",
+   "name": "The flamingo in a mortarboard",
+   "family": "animal",
+   "box": [
+    16.2,
+    88.1,
+    10.0,
+    11.9
+   ],
+   "reads": "A pink flamingo wearing a black graduation cap, peeking into the plaque from the left.",
+   "role": "The Inspectorate's mascot: a graduate, so the satire is certified, and a flamingo, so it is not to be taken seriously."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#F3E3B8",
+   "name": "Aged cream",
+   "where": "the paper and the card frames"
+  },
+  {
+   "hex": "#1B2F5E",
+   "name": "Poster navy",
+   "where": "the headline, the hoodie and the plaque text"
+  },
+  {
+   "hex": "#C8302A",
+   "name": "Warning red",
+   "where": "the subtitle and the red flag"
+  },
+  {
+   "hex": "#F2B33D",
+   "name": "Sunburst gold",
+   "where": "the rays behind the figure"
+  },
+  {
+   "hex": "#7EC3E8",
+   "name": "Halo blue",
+   "where": "the glow behind the head"
+  },
+  {
+   "hex": "#8A5A2E",
+   "name": "Workshop brown",
+   "where": "the forge, the barrels, the monk and the oxen"
+  },
+  {
+   "hex": "#F08BA8",
+   "name": "Flamingo pink",
+   "where": "the flamingo"
+  }
+ ],
+ "relations": [
+  {
+   "type": "contrasts",
+   "from": "the-artist",
+   "to": [
+    "horseshoe-maker",
+    "ice-importer",
+    "red-flag-walker",
+    "fax-specialist",
+    "barrel-maker",
+    "whale-oil-merchant",
+    "monk-copyist",
+    "ox-plough"
+   ],
+   "note": "One modern man in a hoodie above eight men in aprons and top hats. He is the only one in the picture who is not out of date."
+  },
+  {
+   "type": "mirrors",
+   "from": "red-flag-walker",
+   "to": "inscription",
+   "note": "The headline's 'people who tell me to learn art' are the man with the flag: paid to walk ahead of the new machine and slow it down."
+  },
+  {
+   "type": "parallels",
+   "from": "monk-copyist",
+   "to": "the-artist",
+   "note": "The printing press and the monk: the oldest version of this exact argument, and the caption admits the slow work had eternal impact."
+  },
+  {
+   "type": "answers",
+   "from": "speech-bubble",
+   "to": "inscription",
+   "note": "The headline is a jab; the bubble is the reply underneath it, modest and disarming."
+  },
+  {
+   "type": "frames",
+   "from": "sunburst",
+   "to": "the-artist",
+   "note": "The rays of a propaganda poster give the shrug a halo, so the man looks both saintly and amused by it."
+  },
+  {
+   "type": "licenses",
+   "from": "inspectorate-seal",
+   "to": "inscription",
+   "note": "The fake authority certifies the joke, so the poster cannot be taken as an attack, only as satire. The flamingo makes sure."
+  },
+  {
+   "type": "echoes",
+   "from": "inspectorate-seal",
+   "to": [
+    "001/inscription",
+    "006/permission-line"
+   ],
+   "note": "№1 said Permission Not Required, №6 gave permission to not understand art; here the permission comes with a mock-official stamp."
+  },
+  {
+   "type": "echoes",
+   "from": "speech-bubble",
+   "to": "006/speech-bubble",
+   "note": "№6 had someone saying they don't understand art; here the artist answers back in the same kind of bubble."
+  },
+  {
+   "type": "echoes",
+   "from": "sunburst",
+   "to": [
+    "018/halo-rings",
+    "005/halo-rings"
+   ],
+   "note": "The rings of light around Marsita and the Heart Lady, here turned into a cheerful poster sunburst around a man in a hoodie."
+  }
+ ],
+ "reading": [
+  "A career poster from another century, aimed at the present. The headline promises an AI artist career guide; the subtitle reveals who it is really for: the people who tell the artist to 'learn art'.",
+  "The advice is eight jobs, each one a trade a new technology ended: the blacksmith (the car), the ice importer (the fridge), the red flag walker (the motor car again, literally), the fax specialist (email), the cooper, the whale oil merchant (electricity), the monk copyist (the printing press) and the ox plough (the tractor). Every card has a cheerful caption, written like a recruitment ad.",
+  "The best card is the red flag walker. In the 1860s British law required a man to walk ahead of a motor car with a red flag. That is the role the poster assigns to its critics: not wrong to care, just walking in front of something that is going to pass them.",
+  "Above the grid, the artist does not argue. He shrugs, palms up, and says: doing what I can with what I have. The tone is not triumph but a grin, and the Inspectorate of Satire with its flamingo graduate stamps it all as a joke, officially.",
+  "In the collection it is the most direct statement about the artist's own method. №6 said I don't understand art; №19 answers the people who say the artist doesn't make it."
+ ],
+ "critique": [
+  "The analogy cuts both ways, and the poster half knows it. 'Slow work. Eternal impact.' and 'Build strong things. Hold value.' are sincere praise of hand craft. That ambiguity is its strength: it mocks the critics while admitting what they are defending.",
+  "The eight cards are interchangeable in style, polished and close to stock illustration. Only the red flag walker carries a real idea in its picture; the others carry it in the caption.",
+  "The man in the centre is the one face with character. More of him, and less of the grid's evenness, would make it a portrait with an argument rather than a list.",
+  "'Oxes' is a deliberate or happy mistake; either way it adds to the mock-official voice."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The repeated 'learn a real skill' argument made visible as what it is: a job listing from the past."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Two centuries of technology replacing trades, and the whole AI-art debate, in eight tiles and one shrug."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Mostly laughter, with a sting for anyone who has said 'learn art'."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "It picks the fight directly, and the fight is live. Nobody reads it without an opinion."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Which side of the grid are you on? The captions half-praise the old crafts, so it also asks what is lost."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "After it, 'learn art' sounds like 'learn to walk in front of cars with a flag'."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Sunburst, bold type, eight busy cards: a loud poster, cheerful rather than intense."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Use the tools you have and stop asking permission."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "A clean, readable vintage-poster layout; the card illustrations are generic and close to stock."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make one card the punchline instead of eight equal ones, for example the red flag walker drawn large walking in front of a glowing AI, so the eye lands on the argument, not on the list."
+ }
+}
