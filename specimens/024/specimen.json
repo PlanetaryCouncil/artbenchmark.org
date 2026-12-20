@@ -1,0 +1,274 @@
+{
+ "id": "024",
+ "title": "Department of Public Information and Inadequate Satire",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №24. A mock government crest: a crowned shield, split in navy, holding a pink flamingo on the left and a white rabbit on the right, between laurel branches, over a ribbon reading INFORMATION · AWARENESS · SATIRE. Beside it, in heavy serif capitals: DEPARTMENT OF PUBLIC INFORMATION AND INADEQUATE SATIRE. The artist's note: “Okay, actually, it's funny… a beautiful artwork.” He also notes the department's initials, P.I.I.S., and that it may yet be renamed accordingly.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1586,
+  "height": 430,
+  "source_sha256": "9872a6d0e13a02ff24e14bcdd5d0594183b8a559a973330fe64e4853722a988d",
+  "source_format": "webp",
+  "alt": "A wide, clean logo on a white background. On the left, a heraldic crest in black and navy: a shield split down the middle, with a pink flamingo standing on one leg on the left half and a white seated rabbit on the right half, topped by a black royal crown and framed by two laurel branches. A white ribbon under the shield reads INFORMATION - AWARENESS - SATIRE. A thin vertical navy bar separates the crest from the name, set in three lines of heavy black serif capitals: DEPARTMENT OF / PUBLIC INFORMATION / AND INADEQUATE SATIRE."
+ },
+ "provenance": "Shared by the artist on 2026-12-20. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Department of Public Information and Inadequate Satire",
+  "meta satire"
+ ],
+ "symbols": [
+  {
+   "id": "the-crest",
+   "name": "The crest",
+   "family": "heraldry",
+   "box": [
+    1.9,
+    2.3,
+    26.2,
+    95.3
+   ],
+   "reads": "A crowned, split shield between laurel branches over a ribbon.",
+   "role": "The whole coat of arms: satire as a state institution."
+  },
+  {
+   "id": "the-flamingo",
+   "name": "The flamingo",
+   "family": "animal",
+   "box": [
+    8.2,
+    32.6,
+    5.7,
+    38.4
+   ],
+   "reads": "A pink flamingo standing on one leg on the navy left half of the shield.",
+   "role": "The mascot of satire; balance on one leg."
+  },
+  {
+   "id": "the-rabbit",
+   "name": "The white rabbit",
+   "family": "animal",
+   "box": [
+    15.1,
+    34.9,
+    6.0,
+    36.0
+   ],
+   "reads": "A white rabbit seated upright on the navy right half of the shield.",
+   "role": "The guide down the rabbit hole, the collection's constant."
+  },
+  {
+   "id": "the-shield",
+   "name": "The shield",
+   "family": "heraldry",
+   "box": [
+    7.3,
+    22.1,
+    14.8,
+    57.0
+   ],
+   "reads": "A navy shield split down the middle by a white line.",
+   "role": "Two halves of one method: joke and truth."
+  },
+  {
+   "id": "the-crown",
+   "name": "The crown",
+   "family": "crown",
+   "box": [
+    10.4,
+    1.2,
+    8.5,
+    24.4
+   ],
+   "reads": "A black royal crown with a cross on top.",
+   "role": "The royal warrant."
+  },
+  {
+   "id": "the-laurels",
+   "name": "The laurels",
+   "family": "plant",
+   "box": [
+    1.9,
+    17.4,
+    26.2,
+    59.3
+   ],
+   "reads": "Two black laurel branches curving up around the shield.",
+   "role": "Victory and honour, awarded to a joke."
+  },
+  {
+   "id": "the-motto",
+   "name": "The motto",
+   "family": "inscription",
+   "box": [
+    2.5,
+    69.8,
+    24.6,
+    25.6
+   ],
+   "reads": "A white ribbon: INFORMATION - AWARENESS - SATIRE.",
+   "role": "The method in three words."
+  },
+  {
+   "id": "the-name",
+   "name": "The name",
+   "family": "inscription",
+   "box": [
+    34.0,
+    20.9,
+    64.6,
+    60.5
+   ],
+   "reads": "DEPARTMENT OF / PUBLIC INFORMATION / AND INADEQUATE SATIRE in heavy black serif capitals.",
+   "role": "The department admits that satire is inadequate to the times; its initials spell P.I.I.S."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#FFFFFF",
+   "name": "Official white",
+   "where": "the ground"
+  },
+  {
+   "hex": "#111111",
+   "name": "Ministry black",
+   "where": "the lettering, the crown and the laurels"
+  },
+  {
+   "hex": "#16213A",
+   "name": "Crest navy",
+   "where": "the shield and the divider"
+  },
+  {
+   "hex": "#F28AB8",
+   "name": "Flamingo pink",
+   "where": "the flamingo"
+  },
+  {
+   "hex": "#F4F4F2",
+   "name": "Rabbit white",
+   "where": "the rabbit and the ribbon"
+  }
+ ],
+ "relations": [
+  {
+   "type": "pairs",
+   "from": "the-flamingo",
+   "to": "the-rabbit",
+   "note": "The flamingo, the mascot of satire, and the white rabbit, the guide down the rabbit hole: joke and revelation, sharing one shield as equal halves."
+  },
+  {
+   "type": "crowns",
+   "from": "the-crown",
+   "to": "the-shield",
+   "note": "The crown makes it a state institution: satire with a royal warrant."
+  },
+  {
+   "type": "declares",
+   "from": "the-motto",
+   "to": "the-name",
+   "note": "Information, awareness, satire: the department's whole method, and the collection's."
+  },
+  {
+   "type": "undercuts",
+   "from": "the-name",
+   "to": "the-motto",
+   "note": "The motto says satire; the name says inadequate satire. The institution admits it cannot keep up with reality."
+  },
+  {
+   "type": "promotes",
+   "from": "the-flamingo",
+   "to": "019/flamingo",
+   "note": "№19's flamingo in a mortarboard, the mascot of the Joke Regulation Authority, now on a coat of arms. The satirical bureaucracy has a department."
+  },
+  {
+   "type": "succeeds",
+   "from": "the-name",
+   "to": "019/inspectorate-seal",
+   "note": "The Inspectorate of Satire was №19's stamp; this is the ministry it reports to."
+  },
+  {
+   "type": "recurs",
+   "from": "the-rabbit",
+   "to": [
+    "001/white-rabbit",
+    "012/white-rabbit",
+    "015/white-rabbit",
+    "008/white-rabbit"
+   ],
+   "note": "The white rabbit, the collection's most frequent symbol, enters heraldry."
+  },
+  {
+   "type": "labels",
+   "from": "the-name",
+   "to": "023/headline",
+   "note": "№23 needed a caption saying SATIRE; here is the department that issues it."
+  }
+ ],
+ "reading": [
+  "The collection's satirical bureaucracy gets its letterhead. №19 had the Joke Regulation Authority and its Inspectorate of Satire; now there is a whole Department of Public Information and Inadequate Satire, with a crown, laurels and a motto.",
+  "The heraldry is exact and earnest, which is why it is funny. A shield split in two: on one side the flamingo, pink, standing on one leg, the mascot of not taking things seriously; on the other the white rabbit, the collection's guide down every rabbit hole. Joke and revelation hold the coat of arms together.",
+  "The key word is 'inadequate'. The department admits up front that satire is no longer adequate to the reality it describes. It is the same thought the artist gave with №23: reality has become so absurd that an artist has to label his own art as satire, and here the label has its own ministry.",
+  "Its initials spell P.I.I.S., which the artist has noticed. The department is, officially, taking the piss."
+ ],
+ "critique": [
+  "As a logo it is clean, balanced and readable at any size, a well-made piece of mock-official design.",
+  "The black serif wordmark is plain to the point of being generic government; that is the joke, but a single pink letter would tie it to the crest.",
+  "Without the collection around it, it reads as a good gag; inside the collection it becomes an institution, so its strength depends on context.",
+  "It has almost no energy by design; it is the stamp, not the picture."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The absurdity of having to label satire, given an institution."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A whole stance on media and reality in one name and one crest."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A slow laugh that arrives at 'inadequate'."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "What happens to satire when reality outruns it?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "It makes you wonder why the label is needed at all."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "After it, every official seal looks slightly ridiculous."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 4,
+    "why": "A logo, quiet by design."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Mostly to smile and keep going."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clean, balanced, convincingly official heraldry."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: use it, stamping it on the other satirical pieces, so the department becomes a recurring character, and give the wordmark one touch of flamingo pink."
+ }
+}

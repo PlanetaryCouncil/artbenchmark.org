@@ -1,0 +1,356 @@
+{
+ "id": "023",
+ "title": "Banana Republic Estates",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №23. Satire. A parody of a luxury offshore real-estate advert in the style of a crime video game poster: a man in aviators and an open floral shirt smokes a cigar in a leather chair, with a whisky, a laptop reading CRYPTO IN. KEYS. YOURS., and a Banana Republic passport on a pile of cash, before a villa flying a banana flag, two supercars and a helicopter. The slogans: NO RULES. NO QUESTIONS. JUST FREEDOM. EXOTIC CARS. OCEANVIEW PROPERTIES. ZERO PAPER TRAIL. WE ACCEPT CRYPTO, NO SOURCE OF FUNDS, NO EXTRADITION TREATIES. SOME PLACES AREN'T ON THE MAP. FOR A REASON. Mischief, trickster and mindfuck are the medium. The artist's note on the label: reality has become so absurd that even an artist describing his own portfolio now has to say, explicitly, that the art is satire.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1402,
+  "height": 1122,
+  "source_sha256": "695e397929413c7948ca02c4f8d58530cc6cabfe282a47c55e1f0374581951b9",
+  "source_format": "webp",
+  "alt": "A wide, sun-drenched parody poster. Top left, in huge white block capitals: BANANA REPUBLIC, with Estates in pink neon script, and the line NO RULES. NO QUESTIONS. JUST FREEDOM. A tanned man with slicked-back hair, aviator sunglasses, gold chains and an open black-and-gold floral shirt lounges in a leather armchair smoking a cigar. Beside him on a table: a glass of whisky, a laptop whose lid reads CRYPTO IN. KEYS. YOURS. with a banana, stacks of dollar bills and a dark passport stamped BANANA REPUBLIC. Behind him: a tropical bay with high-rises and a mountain, a yellow and a red supercar, a police-style helicopter, palm trees and a Mediterranean villa flying a yellow BANANA REPUBLIC flag. A stamp top right: OUTSIDE THE SYSTEM. Left column: EXOTIC CARS. OCEANVIEW PROPERTIES. ZERO PAPER TRAIL., three icons for WE ACCEPT CRYPTO, NO SOURCE OF FUNDS and NO EXTRADITION TREATIES, and BUY FREELY. LIVE LEGENDARY. in pink. A pink-framed footer: a banana logo, BANANA REPUBLIC, SOME PLACES AREN'T ON THE MAP. FOR A REASON., INQUIRE PRIVATELY with a Telegram handle and DISCRETION IS OUR CURRENCY. Bottom right, a parody game logo: grand theft auto VI, the VI in pink neon."
+ },
+ "provenance": "Shared by the artist on 2026-12-20. Satire; a parody advert, not an offer. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Banana Republic Estates",
+  "satire",
+  "mischief",
+  "trickster",
+  "mindfuck"
+ ],
+ "symbols": [
+  {
+   "id": "the-tycoon",
+   "name": "The tycoon",
+   "family": "figure",
+   "box": [
+    42.8,
+    19.2,
+    47.8,
+    50.4
+   ],
+   "reads": "A tanned man in aviators, gold chains and an open black-and-gold floral shirt, smoking a cigar in a leather armchair.",
+   "role": "The buyer and the brand at once: the man nobody asks."
+  },
+  {
+   "id": "headline",
+   "name": "The headline",
+   "family": "inscription",
+   "box": [
+    4.3,
+    2.7,
+    33.5,
+    33.9
+   ],
+   "reads": "BANANA REPUBLIC in white block capitals, Estates in pink neon script, NO RULES. NO QUESTIONS. JUST FREEDOM.",
+   "role": "The pitch, in a crime game's typography."
+  },
+  {
+   "id": "supercars",
+   "name": "The supercars",
+   "family": "vehicle",
+   "box": [
+    0.0,
+    38.8,
+    47.1,
+    18.3
+   ],
+   "reads": "A yellow and a red supercar parked by the water.",
+   "role": "Status as scenery."
+  },
+  {
+   "id": "the-helicopter",
+   "name": "The helicopter",
+   "family": "vehicle",
+   "box": [
+    42.8,
+    0.4,
+    12.5,
+    8.9
+   ],
+   "reads": "A helicopter crossing the sky.",
+   "role": "Either the commute or the police; the poster leaves it open."
+  },
+  {
+   "id": "the-villa",
+   "name": "The villa",
+   "family": "architecture",
+   "box": [
+    72.8,
+    15.2,
+    27.2,
+    17.8
+   ],
+   "reads": "A Mediterranean villa with arches and terracotta roofs among palms.",
+   "role": "The property, the least important thing for sale."
+  },
+  {
+   "id": "banana-flag",
+   "name": "The banana flag",
+   "family": "flag",
+   "box": [
+    76.7,
+    6.7,
+    9.6,
+    26.3
+   ],
+   "reads": "A yellow flag with a banana and the words BANANA REPUBLIC on a tall pole.",
+   "role": "The captured state, as a brand."
+  },
+  {
+   "id": "outside-the-system",
+   "name": "Outside the system",
+   "family": "stamp",
+   "box": [
+    83.5,
+    1.3,
+    13.6,
+    8.5
+   ],
+   "reads": "A grey stamp: OUTSIDE THE SYSTEM.",
+   "role": "A seal of quality that is a confession."
+  },
+  {
+   "id": "the-promises",
+   "name": "The promises",
+   "family": "list",
+   "box": [
+    4.3,
+    55.3,
+    48.5,
+    29.0
+   ],
+   "reads": "EXOTIC CARS. OCEANVIEW PROPERTIES. ZERO PAPER TRAIL., icons for WE ACCEPT CRYPTO, NO SOURCE OF FUNDS, NO EXTRADITION TREATIES, and BUY FREELY. LIVE LEGENDARY.",
+   "role": "The brochure's benefits list, with the subtext read out loud."
+  },
+  {
+   "id": "the-passport",
+   "name": "The passport on the cash",
+   "family": "object",
+   "box": [
+    54.6,
+    68.6,
+    26.0,
+    16.9
+   ],
+   "reads": "A dark passport stamped BANANA REPUBLIC lying on stacks of dollar bills.",
+   "role": "The real product: a new name."
+  },
+  {
+   "id": "crypto-laptop",
+   "name": "The crypto laptop",
+   "family": "object",
+   "box": [
+    82.7,
+    45.9,
+    17.3,
+    30.3
+   ],
+   "reads": "A laptop whose lid reads CRYPTO IN. KEYS. YOURS. with a banana.",
+   "role": "Money without a bank, in the tycoon's hand's reach."
+  },
+  {
+   "id": "the-whisky",
+   "name": "The whisky",
+   "family": "object",
+   "box": [
+    69.5,
+    60.6,
+    8.9,
+    10.7
+   ],
+   "reads": "A tumbler of whisky on the table.",
+   "role": "The stillness of someone with nothing to worry about."
+  },
+  {
+   "id": "map-tagline",
+   "name": "Not on the map",
+   "family": "inscription",
+   "box": [
+    2.9,
+    86.0,
+    47.4,
+    11.6
+   ],
+   "reads": "A banana logo, BANANA REPUBLIC, and SOME PLACES AREN'T ON THE MAP. FOR A REASON.",
+   "role": "The best line, hidden in the footer like the place it describes."
+  },
+  {
+   "id": "game-logo",
+   "name": "The game logo",
+   "family": "logo",
+   "box": [
+    85.2,
+    82.4,
+    12.1,
+    15.6
+   ],
+   "reads": "A parody crime-game logo: grand theft auto, with VI in pink neon.",
+   "role": "The frame: everything above is a game."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0E0B09",
+   "name": "Night black",
+   "where": "the panels and the shadows"
+  },
+  {
+   "hex": "#E8458F",
+   "name": "Vice pink",
+   "where": "Estates, the slogans and the frame"
+  },
+  {
+   "hex": "#E3B23C",
+   "name": "Banana gold",
+   "where": "the flag, the supercar, the logo and the icons"
+  },
+  {
+   "hex": "#F2EEE6",
+   "name": "Billboard white",
+   "where": "the headline"
+  },
+  {
+   "hex": "#C9772E",
+   "name": "Sunset copper",
+   "where": "the sky, the skin and the light"
+  },
+  {
+   "hex": "#3A2A1C",
+   "name": "Cigar brown",
+   "where": "the chair, the shirt and the table"
+  }
+ ],
+ "relations": [
+  {
+   "type": "sells",
+   "from": "the-tycoon",
+   "to": [
+    "supercars",
+    "the-villa",
+    "the-helicopter"
+   ],
+   "note": "Every object around him is for sale and none of them is the product. The product is the expression on his face: nobody is going to ask."
+  },
+  {
+   "type": "promises",
+   "from": "the-promises",
+   "to": "the-passport",
+   "note": "No source of funds, no extradition: the whole offer condenses into the passport lying on the cash."
+  },
+  {
+   "type": "brands",
+   "from": "banana-flag",
+   "to": "the-villa",
+   "note": "A banana on a flag: the old insult for a captured state, flown proudly over the house."
+  },
+  {
+   "type": "parodies",
+   "from": "game-logo",
+   "to": "headline",
+   "note": "The headline font, the pink script and the corner logo borrow the look of a crime game, so the whole advert announces that it is a game."
+  },
+  {
+   "type": "winks",
+   "from": "outside-the-system",
+   "to": "the-promises",
+   "note": "OUTSIDE THE SYSTEM, stamped like a seal of quality."
+  },
+  {
+   "type": "echoes",
+   "from": "outside-the-system",
+   "to": [
+    "011/outside-players",
+    "022/override-protocol"
+   ],
+   "note": "№11 drew the players who stay outside the system; №22 granted permission to override it. Here outside the system is the sales pitch."
+  },
+  {
+   "type": "echoes",
+   "from": "headline",
+   "to": "019/inscription",
+   "note": "№19 was a career guide that mocked its critics in poster form; №23 is a property ad that mocks its own buyers."
+  },
+  {
+   "type": "anticipates",
+   "from": "the-promises",
+   "to": "024/the-name",
+   "note": "The next specimen is the department that has to stamp all this as satire."
+  },
+  {
+   "type": "echoes",
+   "from": "the-promises",
+   "to": "013/inscription",
+   "note": "Make Truth Great Again, and here: buy freely, live legendary. Slogans as the material."
+  }
+ ],
+ "reading": [
+  "An advert for the fantasy of escape, sold in the visual language of a crime video game. A man who looks like every movie smuggler lounges with a cigar while the copy promises everything a law-abiding agency could never print: no questions, no source of funds, no extradition, zero paper trail.",
+  "The joke is in how normal it looks. The layout is a real estate brochure: hero image, three bullet benefits with icons, a tagline, a contact box. Only the content is outrageous. Luxury marketing has always sold 'freedom' and 'discretion'; this poster just reads the subtext out loud.",
+  "The banana is doing a lot. A banana republic is the old phrase for a state run for the few; here it is a brand, a flag, a passport and a logo on a laptop. The poster treats the captured state as a lifestyle product.",
+  "The game logo in the corner is the key. It frames everything as play: the tycoon is a character, the villa a level, the slogans mission text. The medium, in the artist's words, is mischief, trickster and mindfuck.",
+  "And then the meta joke, which the artist named himself: in 2026 an artist publishing his own portfolio has to write SATIRE in the caption, because the real offshore world has become harder to parody than ever. The label is part of the piece."
+ ],
+ "critique": [
+  "It is a convincing pastiche, which is both its power and its limit: it looks so much like the real thing that only the extremity of the copy signals the joke.",
+  "The tycoon is a stock type; one odd detail, a banana in his breast pocket or a rubber duck by the whisky, would make him the artist's own character instead of a genre figure.",
+  "The copy is dense. 'Some places aren't on the map. For a reason.' is the best line and sits in the small footer.",
+  "The game-logo parody borrows a real brand's look; as satire it is fair game, but it makes the piece lean on someone else's iconography."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The unspoken promise of offshore luxury, printed as copy."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Tax havens, crypto, status and impunity in one brochure."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A grin, and then a slight chill at how familiar it looks."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "Is it a joke, a critique, an ad? People will argue, which is the point, and why the artist now has to label it."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Makes you notice what real luxury ads imply."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "It confirms a suspicion rather than overturning one."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Hot colours, sun, smoke and swagger."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Mischief as a medium: an invitation to play, not to act."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "A slick, coherent pastiche, well lit and well laid out."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: add one absurd detail that only this artist would put there, a flamingo by the pool or a white rabbit on the passport, so the satire is signed by its world and not only by its copy."
+ }
+}
