@@ -1,0 +1,345 @@
+{
+ "id": "020",
+ "title": "This Meme Is a Trojan Horse",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №20. A wooden horse covered in labels (JUST A MEME, HUMOR, VIRAL, FUNNY, PICTURE) is hauled through a city gate marked WELCOME, spilling app icons from its belly, while a side panel lists the hidden payload: new belief, identity shift, status boost, deeper truth. Below, a young man's brain lights up red among his phones: You shared it… now it's inside your mind. You didn't just laugh. You were programmed. The artist's note, on №20 to №22 together: “memetic Trojan horse, memetic signal, hacking the planet… every single nuance… each of them is kind of cool.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "da01bed8b02d17b27b4514088c9f2dff09aeac608f26eef927d6cd5eefdadf30",
+  "source_format": "webp",
+  "alt": "A dark, cinematic poster. Headline: THIS MEME, and in a red banner, IS A TROJAN HORSE, with red hand-drawn arrows. At dusk, men haul a huge, ornate wooden horse on a wheeled platform towards the walls of a city where a blue banner says WELCOME. The horse is covered in black tags: JUST A MEME, HUMOR, VIRAL, FUNNY, PICTURE; colourful app icons spill out of its belly in a burst of light. A red-framed panel on the right, THE PAYLOAD (HIDDEN), lists NEW BELIEF, IDENTITY SHIFT, STATUS BOOST and DEEPER TRUTH with small icons. Two young men at the edges film the scene on their phones. Below, a torn panel reads YOU SHARED IT… NOW IT'S INSIDE YOUR MIND; in it a young man in a hoodie holds two phones while his brain glows red, surrounded by flying likes, hearts and social icons. At the bottom: YOU DIDN'T JUST LAUGH. YOU WERE PROGRAMMED."
+ },
+ "provenance": "Shared by the artist on 2026-12-20, with №21 and №22. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "memetic Trojan horse"
+ ],
+ "symbols": [
+  {
+   "id": "trojan-horse",
+   "name": "The Trojan horse",
+   "family": "creature",
+   "box": [
+    20.0,
+    16.6,
+    51.3,
+    41.5
+   ],
+   "reads": "A towering, ornate wooden horse, its body studded with metal and light, on a wheeled platform.",
+   "role": "The meme itself: a gift too big and too beautiful to refuse."
+  },
+  {
+   "id": "inscription",
+   "name": "The headline",
+   "family": "inscription",
+   "box": [
+    10.7,
+    0.0,
+    75.2,
+    16.6
+   ],
+   "reads": "THIS MEME, in white, then IS A TROJAN HORSE in a red banner; red arrows curve down into the scene.",
+   "role": "Names the trick before showing it."
+  },
+  {
+   "id": "meme-labels",
+   "name": "The disguise labels",
+   "family": "label",
+   "box": [
+    33.2,
+    24.9,
+    33.2,
+    16.6
+   ],
+   "reads": "Black tags hung on the horse: JUST A MEME, HUMOR, VIRAL, FUNNY, PICTURE.",
+   "role": "The wooden skin: what the meme says it is."
+  },
+  {
+   "id": "icon-burst",
+   "name": "The spilling icons",
+   "family": "icon",
+   "box": [
+    43.5,
+    35.2,
+    15.6,
+    11.7
+   ],
+   "reads": "App and emoji icons pouring out of a bright gash in the horse's belly.",
+   "role": "The soldiers leaving the horse."
+  },
+  {
+   "id": "the-haulers",
+   "name": "The haulers",
+   "family": "figure",
+   "box": [
+    19.5,
+    43.0,
+    55.7,
+    14.6
+   ],
+   "reads": "Men leaning into ropes, dragging the horse's cart towards the gate.",
+   "role": "The sharers: the audience doing the invader's work."
+  },
+  {
+   "id": "city-gate",
+   "name": "The welcoming gate",
+   "family": "architecture",
+   "box": [
+    3.9,
+    18.6,
+    23.9,
+    28.3
+   ],
+   "reads": "Stone walls and a domed tower with a blue banner reading WELCOME.",
+   "role": "The mind, or the culture, opening its doors."
+  },
+  {
+   "id": "payload-list",
+   "name": "The hidden payload",
+   "family": "list",
+   "box": [
+    71.8,
+    19.0,
+    27.3,
+    34.2
+   ],
+   "reads": "THE PAYLOAD (HIDDEN): new belief, identity shift, status boost, deeper truth, each with a small icon.",
+   "role": "What the meme actually carries; the spec sheet of influence."
+  },
+  {
+   "id": "first-sharer",
+   "name": "The first sharer",
+   "family": "figure",
+   "box": [
+    0.0,
+    43.9,
+    17.6,
+    24.4
+   ],
+   "reads": "A young man in a hood photographs the horse on his phone.",
+   "role": "Spreading begins before anyone understands what they are spreading."
+  },
+  {
+   "id": "second-sharer",
+   "name": "The second sharer",
+   "family": "figure",
+   "box": [
+    85.4,
+    54.7,
+    14.6,
+    22.5
+   ],
+   "reads": "Another young man films the scene from the right edge.",
+   "role": "The chain continues."
+  },
+  {
+   "id": "inside-your-mind",
+   "name": "You shared it",
+   "family": "inscription",
+   "box": [
+    21.0,
+    58.6,
+    64.0,
+    10.7
+   ],
+   "reads": "YOU SHARED IT… NOW IT'S INSIDE YOUR MIND, in white and red.",
+   "role": "The turn of the story: from the city to the head."
+  },
+  {
+   "id": "glowing-brain",
+   "name": "The programmed mind",
+   "family": "brain",
+   "box": [
+    20.0,
+    67.9,
+    64.9,
+    21.5
+   ],
+   "reads": "A young man in a hoodie holds two phones; his brain glows red through his skull amid likes, hearts and social icons.",
+   "role": "The payload delivered."
+  },
+  {
+   "id": "the-verdict",
+   "name": "The verdict",
+   "family": "inscription",
+   "box": [
+    16.6,
+    89.4,
+    70.3,
+    5.9
+   ],
+   "reads": "YOU DIDN'T JUST LAUGH. YOU WERE PROGRAMMED.",
+   "role": "The punchline, and the moral."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#120E0C",
+   "name": "Siege black",
+   "where": "the sky, the ground and the panels"
+  },
+  {
+   "hex": "#E0362C",
+   "name": "Alarm red",
+   "where": "the banner, the arrows, the payload frame and the brain"
+  },
+  {
+   "hex": "#F2A340",
+   "name": "Torch amber",
+   "where": "the dusk light and the burst from the horse"
+  },
+  {
+   "hex": "#5A3A22",
+   "name": "Horse wood",
+   "where": "the Trojan horse and the cart"
+  },
+  {
+   "hex": "#2A3F6B",
+   "name": "Gate blue",
+   "where": "the WELCOME banner"
+  },
+  {
+   "hex": "#F4EFE6",
+   "name": "Bone white",
+   "where": "the headline and the tags"
+  }
+ ],
+ "relations": [
+  {
+   "type": "disguises",
+   "from": "meme-labels",
+   "to": "payload-list",
+   "note": "Outside: just a meme, humor, funny. Inside: new belief, identity shift. The labels are the wooden skin; the list is the soldiers."
+  },
+  {
+   "type": "welcomes",
+   "from": "city-gate",
+   "to": "trojan-horse",
+   "note": "The city puts up a WELCOME banner for its own invader, as Troy did. Nobody forces a meme in; we pull it in ourselves."
+  },
+  {
+   "type": "labours",
+   "from": "the-haulers",
+   "to": "trojan-horse",
+   "note": "The men dragging the horse are the sharers: the work of spreading is done by the audience, for free."
+  },
+  {
+   "type": "spills",
+   "from": "icon-burst",
+   "to": "glowing-brain",
+   "note": "The icons leaking from the horse's belly reappear swarming around the boy's head. The payload has been delivered."
+  },
+  {
+   "type": "records",
+   "from": "first-sharer",
+   "to": [
+    "second-sharer",
+    "trojan-horse"
+   ],
+   "note": "Even at the gate, people are filming. Sharing is how the horse moves."
+  },
+  {
+   "type": "concludes",
+   "from": "the-verdict",
+   "to": "inscription",
+   "note": "Top line: this meme is a Trojan horse. Bottom line: you were programmed. The poster opens with the trick and closes with the result."
+  },
+  {
+   "type": "recurs",
+   "from": "inscription",
+   "to": [
+    "016/inscription",
+    "010/inscription",
+    "001/inscription"
+   ],
+   "note": "The memetic thread of the collection: №1's hacker, №10 meme becoming reality, №16 the virus you cannot unsee. Here the mechanism is drawn as a siege."
+  },
+  {
+   "type": "echoes",
+   "from": "icon-burst",
+   "to": "001/social-icons",
+   "note": "№1's social icons orbiting the hacker are here the soldiers inside the horse."
+  },
+  {
+   "type": "echoes",
+   "from": "glowing-brain",
+   "to": "021/neural-brain",
+   "note": "The red brain lit by phones, and in №21 a whole brain lit by a sound wave: same infection, different carrier."
+  },
+  {
+   "type": "echoes",
+   "from": "payload-list",
+   "to": "016/cannot-unsee",
+   "note": "№16 warned you cannot unsee it; №20 lists what stays behind once you have seen it."
+  }
+ ],
+ "reading": [
+  "The oldest trick in war, redrawn as the newest trick in media. A meme is a wooden horse: harmless on the outside, labelled JUST A MEME, HUMOR, FUNNY, and full of something else.",
+  "The poster is a three-act story. Top: the horse at the gate, the city waving it in with a WELCOME banner. Right: the hidden payload, listed like a spec sheet: new belief, identity shift, status boost, deeper truth. Bottom: the delivery, a young man with a brain glowing red between two phones. The red arrows walk the eye through it.",
+  "The haulers are the key detail. In the myth the Trojans pulled the horse in themselves. Here too: the meme moves only because people drag it, and the two figures filming at the edges are already pulling.",
+  "The payload list is not all sinister. 'Deeper truth' sits on it next to 'identity shift'. The poster admits that the same machine that spreads manipulation also spreads ideas worth having, which is exactly the artist's own method across the collection.",
+  "And it is itself a meme, with a headline, a twist and a punchline. A Trojan horse that announces its own payload: a meme built as a vaccine."
+ ],
+ "critique": [
+  "It explains itself completely. The payload is labelled HIDDEN and then printed in large type, and the last line spells out the moral. A Trojan horse with its soldiers on the outside is clearer but less unsettling.",
+  "Three panels and two scenes compete; the horse, the strongest image, is squeezed between the headline and the lower panel.",
+  "The siege scene is atmospheric and well lit; the lower panel, with its flat icons, looks like a different, cheaper picture pasted in.",
+  "The best idea is underplayed: the haulers. The audience pulling the horse deserves to be the centre, not the background."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The hidden mechanics of virality, drawn as a siege you can watch."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Myth, media theory and a user journey in one poster."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Unease, mainly, and the small sting of recognising yourself filming at the gate."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Are memes manipulation or communication? The poster asks while being one."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Hard not to think of the last thing you shared."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "It names the trick so plainly that it tells more than it rewires."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Fire light, red alarms, a crowd in motion."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Mostly a warning; the action it suggests is to be careful."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "A strong central horse, crowded by panels."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let the horse fill the frame and hide the payload for real, for example soldiers visible only as shadows inside, and let the haulers be us, seen from behind, pulling."
+ }
+}

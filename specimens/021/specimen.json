@@ -1,0 +1,394 @@
+{
+ "id": "021",
+ "title": "Memetic Signal: Seeding Thoughtware",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №21. A woman in profile, eyes closed, receives a stream of glowing sound waves into her ear; inside her translucent head a brain of blue and violet light holds a red light bulb with a heartbeat for a filament, surrounded by small hearts. Interface panels read SOUND VECTORS, AUDIO PAYLOAD, VIBRATIONAL ENTRY, MEME IMPRINT ACCEPTED and SYSTEM STATUS: DEFENSES LOW, SUGGESTIBILITY HIGH. Titled MEMETIC SIGNAL, INFILTRATE. IMPRINT. INFLUENCE., and SEEDING THOUGHTWARE, PROGRAMMING CONSCIOUSNESS VIA FREQUENCY. The artist adds that it is about emotional engineering: music as a frequency. The artist's note, on №20 to №22 together: “memetic Trojan horse, memetic signal, hacking the planet… every single nuance… each of them is kind of cool.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "a437af434e79bf81c1012d2b7602144e506612b706a45f41e08acd633b295d8e",
+  "source_format": "webp",
+  "alt": "A square, dark image glowing in neon orange, pink, violet and blue. A young woman in left-facing profile with eyes closed and a serene face; her head and neck are transparent and full of stars and threads of light. Waves of orange and violet light run in from the left and enter her ear. Inside her head a large brain made of blue and violet neural networks holds a glowing red-orange light bulb whose filament is a heartbeat line, with small pink hearts scattered around it. Thin interface panels float around her: SOUND VECTORS (frequency, rhythm, harmonics, modulation, intent), AUDIO PAYLOAD >> ENCODED MEME, VIBRATIONAL ENTRY >> EAR CANAL, MEME IMPRINT >> ACCEPTED with bars for emotion, association, repetition, validation and belief formation, and SYSTEM STATUS: DEFENSES: LOW, SUGGESTIBILITY: HIGH. Title at the top: MEMETIC SIGNAL, INFILTRATE. IMPRINT. INFLUENCE. At the bottom: SEEDING THOUGHTWARE, PROGRAMMING CONSCIOUSNESS VIA FREQUENCY, and small: MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-20, with №20 and №22. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "memetic signal",
+  "emotional engineering",
+  "music",
+  "frequency"
+ ],
+ "symbols": [
+  {
+   "id": "the-listener",
+   "name": "The listener",
+   "family": "figure",
+   "box": [
+    23.9,
+    21.5,
+    39.9,
+    66.2
+   ],
+   "reads": "A young woman in profile, eyes closed, calm, her head and neck transparent and full of stars.",
+   "role": "The receiver: anyone listening to a song they love."
+  },
+  {
+   "id": "sound-wave",
+   "name": "The sound wave",
+   "family": "wave",
+   "box": [
+    0.0,
+    30.3,
+    55.8,
+    43.1
+   ],
+   "reads": "Glowing orange and violet waveforms and spectrum bars pouring in from the left edge towards her ear.",
+   "role": "The signal: music as carrier."
+  },
+  {
+   "id": "the-ear",
+   "name": "The ear",
+   "family": "organ",
+   "box": [
+    48.6,
+    43.1,
+    12.8,
+    19.9
+   ],
+   "reads": "A warm orange ear at the centre of the picture, where the wave converges.",
+   "role": "The gate. The only entry point drawn."
+  },
+  {
+   "id": "neural-brain",
+   "name": "The neural brain",
+   "family": "brain",
+   "box": [
+    39.1,
+    13.6,
+    58.2,
+    43.1
+   ],
+   "reads": "A large brain of blue and violet neural networks glowing through the skull.",
+   "role": "The mind as a network, ready to be written to."
+  },
+  {
+   "id": "idea-bulb",
+   "name": "The heartbeat bulb",
+   "family": "idea",
+   "box": [
+    59.0,
+    23.1,
+    17.5,
+    22.3
+   ],
+   "reads": "A glowing red-orange light bulb whose filament is a heartbeat line.",
+   "role": "The idea, powered by a pulse: thought born as feeling."
+  },
+  {
+   "id": "brain-hearts",
+   "name": "The seeded hearts",
+   "family": "heart",
+   "box": [
+    46.3,
+    15.9,
+    47.0,
+    28.7
+   ],
+   "reads": "Small pink hearts scattered through the brain around the bulb.",
+   "role": "Emotion as the soil ideas grow in."
+  },
+  {
+   "id": "nerve-threads",
+   "name": "The nerve threads",
+   "family": "light",
+   "box": [
+    51.0,
+    60.6,
+    29.5,
+    27.9
+   ],
+   "reads": "Strands of orange and violet light running down from the brain through the neck.",
+   "role": "The imprint spreading into the body."
+  },
+  {
+   "id": "inscription",
+   "name": "Memetic signal",
+   "family": "inscription",
+   "box": [
+    12.8,
+    2.4,
+    75.0,
+    10.4
+   ],
+   "reads": "MEMETIC SIGNAL in neon cyan and pink; below, INFILTRATE. IMPRINT. INFLUENCE.",
+   "role": "The title, read as an operation."
+  },
+  {
+   "id": "sound-vectors",
+   "name": "Sound vectors",
+   "family": "panel",
+   "box": [
+    3.2,
+    19.1,
+    13.6,
+    12.0
+   ],
+   "reads": "A panel: SOUND VECTORS, frequency, rhythm, harmonics, modulation, intent.",
+   "role": "The ingredients of a song, with intent listed last."
+  },
+  {
+   "id": "audio-payload",
+   "name": "Audio payload",
+   "family": "panel",
+   "box": [
+    8.8,
+    58.6,
+    13.6,
+    5.2
+   ],
+   "reads": "AUDIO PAYLOAD >> ENCODED MEME.",
+   "role": "The song carries something."
+  },
+  {
+   "id": "vibrational-entry",
+   "name": "Vibrational entry",
+   "family": "panel",
+   "box": [
+    8.8,
+    73.4,
+    14.4,
+    5.2
+   ],
+   "reads": "VIBRATIONAL ENTRY >> EAR CANAL.",
+   "role": "The route in."
+  },
+  {
+   "id": "imprint-panel",
+   "name": "Meme imprint accepted",
+   "family": "panel",
+   "box": [
+    81.7,
+    57.4,
+    17.5,
+    14.8
+   ],
+   "reads": "MEME IMPRINT >> ACCEPTED, with bars for emotion, association, repetition, validation and belief formation.",
+   "role": "How a song becomes a belief, as a progress bar."
+  },
+  {
+   "id": "system-status",
+   "name": "System status",
+   "family": "panel",
+   "box": [
+    81.3,
+    73.4,
+    17.9,
+    11.2
+   ],
+   "reads": "SYSTEM STATUS: DEFENSES: LOW (in red), SUGGESTIBILITY: HIGH (in cyan), a small heartbeat line.",
+   "role": "The listener's state: open."
+  },
+  {
+   "id": "seeding-thoughtware",
+   "name": "Seeding thoughtware",
+   "family": "inscription",
+   "box": [
+    11.2,
+    87.7,
+    82.1,
+    8.4
+   ],
+   "reads": "SEEDING THOUGHTWARE in orange; below, PROGRAMMING CONSCIOUSNESS VIA FREQUENCY.",
+   "role": "The second title: the method named."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    36.7,
+    96.5,
+    27.1,
+    2.8
+   ],
+   "reads": "MARSITA THE ULTRA in thin spaced capitals.",
+   "role": "The musician signs the method."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#05060F",
+   "name": "Void black",
+   "where": "the background"
+  },
+  {
+   "hex": "#FF8A2B",
+   "name": "Signal orange",
+   "where": "the sound wave and the bulb"
+  },
+  {
+   "hex": "#E0389A",
+   "name": "Hot pink",
+   "where": "the hearts and the title's SIGNAL"
+  },
+  {
+   "hex": "#5B3BFF",
+   "name": "Neural violet",
+   "where": "the brain and the threads in the neck"
+  },
+  {
+   "hex": "#2E8BFF",
+   "name": "Cortex blue",
+   "where": "the brain's network"
+  },
+  {
+   "hex": "#8FF0F0",
+   "name": "Terminal cyan",
+   "where": "the panels and the title's MEMETIC"
+  }
+ ],
+ "relations": [
+  {
+   "type": "enters",
+   "from": "sound-wave",
+   "to": "the-ear",
+   "note": "The whole picture is one line: a wave travels left to right and goes in through the ear. Everything else is commentary on that line."
+  },
+  {
+   "type": "ignites",
+   "from": "the-ear",
+   "to": "idea-bulb",
+   "note": "Sound in, idea on. The bulb's filament is a heartbeat: the thought is born as a feeling."
+  },
+  {
+   "type": "surrounds",
+   "from": "brain-hearts",
+   "to": "idea-bulb",
+   "note": "Small hearts cluster around the bulb: emotion is the medium the idea grows in."
+  },
+  {
+   "type": "contrasts",
+   "from": "the-listener",
+   "to": "system-status",
+   "note": "Her face is calm, eyes closed, almost blissful, while the panel reports DEFENSES: LOW. The pleasure and the vulnerability are the same moment."
+  },
+  {
+   "type": "sequences",
+   "from": "sound-vectors",
+   "to": [
+    "audio-payload",
+    "vibrational-entry",
+    "imprint-panel",
+    "system-status"
+   ],
+   "note": "Read the panels in order and they make a pipeline: what the signal is made of, what it carries, how it enters, what it writes, and the state it leaves."
+  },
+  {
+   "type": "brackets",
+   "from": "inscription",
+   "to": "seeding-thoughtware",
+   "note": "Top: infiltrate, imprint, influence. Bottom: programming consciousness. A threat read from the top, a craft read from the bottom."
+  },
+  {
+   "type": "signs",
+   "from": "signature",
+   "to": "seeding-thoughtware",
+   "note": "Marsita the Ultra signs under 'programming consciousness via frequency': a musician claiming the method as their own."
+  },
+  {
+   "type": "parallels",
+   "from": "idea-bulb",
+   "to": "020/glowing-brain",
+   "note": "№20's brain glows red with what was shared; here a red bulb lights inside a brain from what was heard."
+  },
+  {
+   "type": "recurs",
+   "from": "brain-hearts",
+   "to": [
+    "016/biohazard-hearts",
+    "001/radiant-heart"
+   ],
+   "note": "Hearts again. In №16 they were a biohazard; here they are seeds."
+  },
+  {
+   "type": "echoes",
+   "from": "neural-brain",
+   "to": "022/consciousness-net",
+   "note": "One mind lit up here; in №22 the CONSCIOUSNESS NET is online for the whole planet."
+  },
+  {
+   "type": "signs",
+   "from": "signature",
+   "to": "018/signature",
+   "note": "Signed like №18, Marsita the Ultra."
+  }
+ ],
+ "reading": [
+  "The artist's other art is music, and this is the theory behind it. A song is a signal; it goes in through the ear; it lands as a feeling; the feeling becomes an idea. Memetic Signal draws that path as a single beam of light.",
+  "The composition is very clean: a wave from the left, a face in profile, an ear at the exact centre, a brain on the right. The ear is the gate, the same gate the Trojan horse rolled through in №20, but here nobody is tricked into opening it. She has her eyes closed because she is enjoying it.",
+  "The bulb is the best symbol in the picture. An idea, the oldest cliché, but its filament is a heartbeat line. The thought is literally powered by a pulse, and pink hearts float around it like the emotion the thought grows in.",
+  "The panels give it a darker double reading. DEFENSES: LOW. SUGGESTIBILITY: HIGH. BELIEF FORMATION. Seen one way it is a diagram of manipulation; seen another, a description of what any song you love does to you. The picture does not choose, and that is honest.",
+  "Signed Marsita the Ultra, it reads as a manifesto for the music: not to entertain but to seed thoughtware."
+ ],
+ "critique": [
+  "Visually the strongest of the three: one clear path, a beautiful profile, a palette that glows without turning to mush.",
+  "The interface panels are small and generic sci-fi; their text carries the idea, but their design adds little. Fewer, larger panels would land harder.",
+  "The two titles (MEMETIC SIGNAL and SEEDING THOUGHTWARE) compete; one would do.",
+  "'Defenses low' is the most provocative line, and it is the smallest text in the image."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "The invisible path from sound to feeling to belief, drawn as one beam."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A theory of music and persuasion in a single profile."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Calm and seductive, with a cold edge from the panels."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Is music manipulation? The panels raise it; the face answers gently."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Makes you think about what the songs you love put in you."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "After it, a chorus stuck in your head reads as an installed program."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Neon against black, a wave that almost sounds."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "For a musician, a manifesto: make the signal carry something."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "A clean, beautiful composition with one clear path."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: cut the panels to one, SYSTEM STATUS: DEFENSES LOW, set large beside her calm face, so the beauty and the warning hit at the same moment."
+ }
+}

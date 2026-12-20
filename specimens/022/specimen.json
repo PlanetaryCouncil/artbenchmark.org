@@ -1,0 +1,330 @@
+{
+ "id": "022",
+ "title": "Planet: Hacked",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №22. The Earth seen as a glowing wireframe globe, covered with sacred-geometry nodes and lit cities, inside a storm of neon code and floating cubes. A green terminal at its centre reads PLANET: HACKED, access root, firewall bypassed, system Earth v∞.0, status full control, WELCOME, CREATOR. In the corners: OVERRIDE PROTOCOL (permission: granted), CONSCIOUSNESS NET online, ELEMENTS: SYNCHED, and REALITY ENGINE, status unrestricted, mode creative, output infinite. The artist's note, on №20 to №22 together: “memetic Trojan horse, memetic signal, hacking the planet… every single nuance… each of them is kind of cool.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "f3e4e76c598aacffab4e269a3a4c185b81f60fbfe38405b114bb40353c623a58",
+  "source_format": "webp",
+  "alt": "A square, extremely dense neon image. The Earth fills the frame as a glowing globe, the Americas and Africa visible, its surface a web of green, gold, violet and blue lines with clusters of city lights and radiating mandala-like nodes in orange, cyan and violet. A bright rim of light circles the globe. Around it, rays of code, small wireframe cubes, crystals and floating screens fill the dark background. At the centre a green terminal window reads: PLANET: HACKED, > ACCESS: ROOT, > FIREWALL: BYPASSED, > SYSTEM: EARTH v∞.0, > STATUS: FULL CONTROL, and in a box, WELCOME, CREATOR. Four green panels in the corners: OVERRIDE PROTOCOL (geo unlocked, climate modified, resources unlimited, population observed, permission granted); CONSCIOUSNESS NET with a brain icon, ONLINE; ELEMENTS: SYNCHED (earth, water, fire, air, aether, all aligned) with a flower-of-life symbol; REALITY ENGINE with a spiral galaxy (status unrestricted, mode creative, output infinite)."
+ },
+ "provenance": "Shared by the artist on 2026-12-20, with №20 and №21. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "planet hacked",
+  "hacking the planet",
+  "high energy"
+ ],
+ "symbols": [
+  {
+   "id": "the-globe",
+   "name": "The hacked Earth",
+   "family": "planet",
+   "box": [
+    10.4,
+    11.2,
+    79.7,
+    80.5
+   ],
+   "reads": "The Earth as a glowing wireframe globe, the Americas and Africa visible, cities in gold, a ring of light at the rim.",
+   "role": "The system being accessed: the whole world."
+  },
+  {
+   "id": "hacked-terminal",
+   "name": "PLANET: HACKED",
+   "family": "terminal",
+   "box": [
+    39.9,
+    41.9,
+    22.3,
+    17.5
+   ],
+   "reads": "A green terminal: PLANET: HACKED, access root, firewall bypassed, system Earth v∞.0, status full control.",
+   "role": "The breach, at the exact centre."
+  },
+  {
+   "id": "welcome-creator",
+   "name": "Welcome, creator",
+   "family": "inscription",
+   "box": [
+    41.1,
+    54.2,
+    20.3,
+    4.8
+   ],
+   "reads": "WELCOME, CREATOR. in a green box.",
+   "role": "The twist: the intruder is the maker."
+  },
+  {
+   "id": "override-protocol",
+   "name": "Override protocol",
+   "family": "panel",
+   "box": [
+    2.0,
+    2.4,
+    15.2,
+    14.8
+   ],
+   "reads": "OVERRIDE PROTOCOL: geo unlocked, climate modified, resources unlimited, population observed, permission granted.",
+   "role": "The rules of the world, rewritten."
+  },
+  {
+   "id": "consciousness-net",
+   "name": "Consciousness net",
+   "family": "panel",
+   "box": [
+    82.9,
+    2.0,
+    15.2,
+    15.9
+   ],
+   "reads": "CONSCIOUSNESS NET with a brain icon, ONLINE.",
+   "role": "All minds on one network."
+  },
+  {
+   "id": "elements-synched",
+   "name": "Elements synched",
+   "family": "panel",
+   "box": [
+    2.0,
+    77.4,
+    15.6,
+    18.7
+   ],
+   "reads": "ELEMENTS: SYNCHED: earth, water, fire, air, aether, all aligned, with a flower-of-life symbol.",
+   "role": "The old elements under the new admin."
+  },
+  {
+   "id": "reality-engine",
+   "name": "Reality engine",
+   "family": "panel",
+   "box": [
+    81.7,
+    77.0,
+    16.3,
+    19.9
+   ],
+   "reads": "REALITY ENGINE with a spiral galaxy: status unrestricted, mode creative, output infinite.",
+   "role": "Creation itself as software."
+  },
+  {
+   "id": "sacred-nodes",
+   "name": "The sacred nodes",
+   "family": "geometry",
+   "box": [
+    68.6,
+    30.3,
+    20.7,
+    20.7
+   ],
+   "reads": "Radiating mandala-like nodes in orange, cyan and violet on the continents; here the largest, on Eurasia.",
+   "role": "Sacred geometry as the planet's network ports."
+  },
+  {
+   "id": "floating-cubes",
+   "name": "The floating cubes",
+   "family": "geometry",
+   "box": [
+    28.7,
+    2.4,
+    36.7,
+    9.6
+   ],
+   "reads": "Small wireframe cubes and crystals floating around the globe.",
+   "role": "Building blocks in orbit."
+  },
+  {
+   "id": "code-storm",
+   "name": "The code storm",
+   "family": "code",
+   "box": [
+    0.0,
+    15.9,
+    11.2,
+    63.8
+   ],
+   "reads": "Screens of code, glyphs and rays falling inward from the edges.",
+   "role": "The machine the Earth now sits inside."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#03040C",
+   "name": "Deep space",
+   "where": "the background"
+  },
+  {
+   "hex": "#39FF6A",
+   "name": "Terminal green",
+   "where": "the terminal and the corner panels"
+  },
+  {
+   "hex": "#FFA62B",
+   "name": "City gold",
+   "where": "the city lights and the orange nodes"
+  },
+  {
+   "hex": "#B045FF",
+   "name": "Ultraviolet",
+   "where": "the network lines and the rim"
+  },
+  {
+   "hex": "#2BD8FF",
+   "name": "Cyber cyan",
+   "where": "the nodes and the rim of the globe"
+  },
+  {
+   "hex": "#FF3FA4",
+   "name": "Signal magenta",
+   "where": "the scattered code screens"
+  }
+ ],
+ "relations": [
+  {
+   "type": "overwrites",
+   "from": "hacked-terminal",
+   "to": "the-globe",
+   "note": "A tiny terminal at the centre of the Earth claims full control of it. The scale is the joke and the dream."
+  },
+  {
+   "type": "greets",
+   "from": "welcome-creator",
+   "to": "hacked-terminal",
+   "note": "After the breach, a greeting. The hacker is not a thief but the creator, logging back in."
+  },
+  {
+   "type": "governs",
+   "from": "reality-engine",
+   "to": [
+    "override-protocol",
+    "elements-synched",
+    "consciousness-net"
+   ],
+   "note": "The four corners are the admin console: the protocol, the elements, the mind and the engine. Reality Engine: mode creative, output infinite."
+  },
+  {
+   "type": "maps",
+   "from": "sacred-nodes",
+   "to": "the-globe",
+   "note": "Mandala nodes sit on the continents like ports on a circuit board: the planet's sacred geometry seen as its network."
+  },
+  {
+   "type": "surrounds",
+   "from": "code-storm",
+   "to": "the-globe",
+   "note": "Code, cubes and screens rain inward from every side; the globe is inside the machine."
+  },
+  {
+   "type": "answers",
+   "from": "override-protocol",
+   "to": "001/inscription",
+   "note": "№1 said Permission Not Required. Here the system replies: PERMISSION: GRANTED."
+  },
+  {
+   "type": "echoes",
+   "from": "floating-cubes",
+   "to": [
+    "017/wire-cubes",
+    "018/sacred-cube"
+   ],
+   "note": "The wireframe cubes of №17 and the cube of light over Marsita's head, multiplied across the sky."
+  },
+  {
+   "type": "echoes",
+   "from": "reality-engine",
+   "to": "012/spiral-galaxy",
+   "note": "The galaxy of №12's rabbit, now an engine icon."
+  },
+  {
+   "type": "recurs",
+   "from": "code-storm",
+   "to": [
+    "007/code-rain",
+    "016/code-rain"
+   ],
+   "note": "The code rain again, falling on the whole planet this time."
+  },
+  {
+   "type": "extends",
+   "from": "consciousness-net",
+   "to": "021/neural-brain",
+   "note": "№21 wrote to one mind through the ear; here the whole consciousness net is ONLINE."
+  },
+  {
+   "type": "echoes",
+   "from": "hacked-terminal",
+   "to": "007/source-line",
+   "note": "№7 said you are part of the source code; here the source code is open, with root access."
+  }
+ ],
+ "reading": [
+  "The last step of the three. №20 got a meme into one mind, №21 got a signal into one ear; №22 has the whole planet. PLANET: HACKED, access root, status full control.",
+  "It would read as a villain's victory screen if not for two words in the middle: WELCOME, CREATOR. The breach is not a takeover but a homecoming. Whoever hacked the Earth was always meant to have root.",
+  "The corner panels make it an admin console for reality. OVERRIDE PROTOCOL: geo unlocked, climate modified, resources unlimited. ELEMENTS: earth, water, fire, air, aether, all aligned. REALITY ENGINE: mode creative, output infinite. It is a fantasy of total creative power, told in the vocabulary of a terminal.",
+  "The globe itself is beautiful: cities as gold dust, sacred-geometry nodes on the continents like ports, a ring of light at the rim. Everything the collection has used, code rain, wire cubes, mandalas, the spiral galaxy, is here at once.",
+  "The artist calls it highly energetic, and it is the most energetic image in the collection after №18: no stillness anywhere, every pixel broadcasting."
+ ],
+ "critique": [
+  "Everything glows at the same intensity, so nothing leads. The terminal holds the centre only because it is green; the eye has nowhere to rest.",
+  "The background code screens and cubes are generic HUD decoration; they fill space rather than say anything.",
+  "The ideas are in the text panels, which are small and slightly crooked; 'WELCOME, CREATOR.' deserved to be the biggest thing after the globe.",
+  "'Population: observed' is the one chilling line, and it passes almost unnoticed. That tension, creator or controller, is the picture's real subject."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Global systems and consciousness as one network you can see."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A whole cosmology as an admin screen, though crowded."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Exhilaration, with a flicker of unease at 'population: observed'."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Creator or controller? It invites the question, quietly."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What would you do with root access to the world?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "WELCOME, CREATOR turns hacking from theft into authorship."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 10,
+    "why": "Maximum charge; nothing in it is still."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "A call to take creative control, if you find it."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Dazzling but undifferentiated; everything shouts."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: dim everything but the globe and the terminal, and make WELCOME, CREATOR the second-largest thing in the image, so the twist is the first thing you read after PLANET: HACKED."
+ }
+}
