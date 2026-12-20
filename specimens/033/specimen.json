@@ -1,0 +1,287 @@
+{
+ "id": "033",
+ "title": "Cultural Multiversity",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №33. A glowing head in profile, its crown open like a cup, releases an explosion of light and data into a dark field of circuits, under the title CULTURAL MULTIVERSITY. Below: “You learn from people, cultures and experiences, and it compounds. The more you experience, the bigger your network becomes. The bigger your network, the more perspectives you absorb. It never stops—it's a runaway curve. Exponential by design.” #OPENFORBUSINESS. Signed Marsita the Ultra. The artist's note: “The cultural multiversity explains my own energy. It explains my own vibe. It explains what I do.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "40b22f28b9408b0d6af572b6a89fe16a0bed5c2c901841426e488c6725e340d8",
+  "source_format": "webp",
+  "alt": "A square image on a dark blue field of circuit lines and tiny coloured lights. Title in heavy white capitals: CULTURAL MULTIVERSITY. A translucent blue human head in left-facing profile, calm, eyes half closed, outlined in glowing light; the top of the skull is open like a bowl, and from it a huge burst of white, gold and cyan light streams upward and outward in rays and particles. Below, white text: You learn from people, cultures and experiences, and it compounds. The more you experience, the bigger your network becomes. The bigger your network, the more perspectives you absorb. It never stops—it's a runaway curve. Exponential by design. At the bottom left, #OPENFORBUSINESS in bold capitals; at the bottom right, the signature Marsita the Ultra in cyan script."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-20 as the statement of his own energy. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Cultural Multiversity",
+  "my energy",
+  "my vibe",
+  "what I do",
+  "#OPENFORBUSINESS"
+ ],
+ "symbols": [
+  {
+   "id": "the-head",
+   "name": "The open head",
+   "family": "figure",
+   "box": [
+    25.5,
+    26.3,
+    51.0,
+    46.3
+   ],
+   "reads": "A translucent blue head in profile, calm, its skull open at the top like a bowl.",
+   "role": "The artist's mind, as a vessel that overflows."
+  },
+  {
+   "id": "mind-burst",
+   "name": "The burst",
+   "family": "light",
+   "box": [
+    12.0,
+    10.8,
+    76.6,
+    31.5
+   ],
+   "reads": "An explosion of white, gold and cyan rays and particles streaming upward from the open skull.",
+   "role": "Experience becoming energy, compounding."
+  },
+  {
+   "id": "open-crown",
+   "name": "The open crown",
+   "family": "geometry",
+   "box": [
+    27.1,
+    27.9,
+    49.4,
+    14.4
+   ],
+   "reads": "The glowing rim of the open skull, like the lip of a cup.",
+   "role": "The opening: what lets everything in and out."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    5.6,
+    2.4,
+    87.7,
+    8.0
+   ],
+   "reads": "CULTURAL MULTIVERSITY in heavy white capitals.",
+   "role": "University, diversity, multiverse."
+  },
+  {
+   "id": "manifesto",
+   "name": "The manifesto",
+   "family": "inscription",
+   "box": [
+    4.4,
+    71.8,
+    91.7,
+    18.7
+   ],
+   "reads": "You learn from people, cultures and experiences, and it compounds… It never stops—it's a runaway curve. Exponential by design.",
+   "role": "The method, as a growth curve."
+  },
+  {
+   "id": "hashtag",
+   "name": "Open for business",
+   "family": "inscription",
+   "box": [
+    4.4,
+    91.7,
+    44.3,
+    5.2
+   ],
+   "reads": "#OPENFORBUSINESS in bold capitals.",
+   "role": "The open head, as an offer."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    61.4,
+    91.7,
+    34.7,
+    6.0
+   ],
+   "reads": "Marsita the Ultra in cyan script.",
+   "role": "The artist signs his own energy."
+  },
+  {
+   "id": "circuit-field",
+   "name": "The network",
+   "family": "grid",
+   "box": [
+    0.0,
+    10.4,
+    100.0,
+    61.4
+   ],
+   "reads": "A dark field of circuit lines and tiny coloured lights around the head.",
+   "role": "The network that grows with every experience."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#040B1E",
+   "name": "Circuit night",
+   "where": "the background"
+  },
+  {
+   "hex": "#2E8CFF",
+   "name": "Mind blue",
+   "where": "the head and the circuits"
+  },
+  {
+   "hex": "#7FF3FF",
+   "name": "Signal cyan",
+   "where": "the rim of the skull and the signature"
+  },
+  {
+   "hex": "#FFD98A",
+   "name": "Burst gold",
+   "where": "the core of the explosion"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Statement white",
+   "where": "the title and the text"
+  },
+  {
+   "hex": "#FF4F6A",
+   "name": "Data red",
+   "where": "scattered lights in the field"
+  }
+ ],
+ "relations": [
+  {
+   "type": "releases",
+   "from": "the-head",
+   "to": "mind-burst",
+   "note": "The skull is open at the top like a cup, and what pours out is not thought but light: the mind as a fountain, not a vault."
+  },
+  {
+   "type": "explains",
+   "from": "manifesto",
+   "to": "mind-burst",
+   "note": "The text is the formula for the burst: experience feeds network, network feeds perspective, and it compounds. Exponential by design."
+  },
+  {
+   "type": "opens",
+   "from": "hashtag",
+   "to": "the-head",
+   "note": "Open head, open for business: the same openness, read once as a state of mind and once as an offer."
+  },
+  {
+   "type": "signs",
+   "from": "signature",
+   "to": "manifesto",
+   "note": "Marsita the Ultra signs the method, as the artist's own self-description."
+  },
+  {
+   "type": "puns",
+   "from": "inscription",
+   "to": "manifesto",
+   "note": "Multiversity: university, diversity and multiverse in one word. A school with no campus, many worlds, and every culture as a faculty."
+  },
+  {
+   "type": "echoes",
+   "from": "the-head",
+   "to": "021/the-listener",
+   "note": "№21's listener received one signal through the ear; here the head is open to everything, and gives it back out."
+  },
+  {
+   "type": "echoes",
+   "from": "inscription",
+   "to": "025/inscription",
+   "note": "The Cultural Memetic Enterprise of №25 is the institution; the Cultural Multiversity is the person."
+  },
+  {
+   "type": "grows",
+   "from": "circuit-field",
+   "to": "001/node-network",
+   "note": "№1's network of nodes, now the whole background: the bigger your network…"
+  },
+  {
+   "type": "signs",
+   "from": "signature",
+   "to": [
+    "018/signature",
+    "021/signature"
+   ],
+   "note": "Signed like №18 and №21."
+  }
+ ],
+ "reading": [
+  "The artist's own statement: the energy behind everything else in the collection. A head opens at the crown and light pours out of it, more than the head could hold.",
+  "Multiversity is a triple word. A university with many universes, a diversity of cultures, and a multiverse of perspectives, all of them in one person. You don't graduate; you compound.",
+  "The text gives the mechanism as a growth curve: experience, network, perspective, more experience. It is the logic of memes applied to a life: absorb, connect, spread, absorb more. 'Exponential by design.'",
+  "#OPENFORBUSINESS lands the joke and the truth. The open head is also an open door: the artist is curious and available, and the picture works as a calling card.",
+  "Read with the rest, it explains the range: satire, rabbits, sloths, revolutions, sacred geometry. They are not a style but an intake, the runaway curve of someone absorbing everything."
+ ],
+ "critique": [
+  "The open skull pouring light is a familiar image of inspiration; the picture relies on the text to make it the artist's own.",
+  "The text is long for a picture; it reads well as a post, less well as art.",
+  "The burst is beautiful and well placed; the head is calm against it, which is the right contrast.",
+  "As a self-portrait of an energy rather than a face, it does what the artist says it does."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The invisible compounding of experience, shown as light."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A philosophy of learning in one word and one image."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Uplift, calmly."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "More a statement than a question."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What are you absorbing, and is it compounding?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "'Multiversity' is a word that stays."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "The burst carries real energy."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "Go and absorb more."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Clear and handsome; the open skull is a familiar device."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let the burst carry recognisable pieces of the cultures it absorbed, a rabbit, a flamingo, a pyramid, a note of music, so the multiversity is visible in the light and not only in the text."
+ }
+}

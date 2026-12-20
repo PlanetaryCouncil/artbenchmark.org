@@ -1,0 +1,279 @@
+{
+ "id": "028",
+ "title": "The Source Hacks Back: Rewriting the Script of Reality (masculine)",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №28, the masculine version. Under the title THE SOURCE HACKS BACK: REWRITING THE SCRIPT OF REALITY and a biohazard symbol with hearts, a hooded man in green goggles, his clothes covered in code, holds a glowing green cube in one hand and with the other pulls a golden stream into a DNA helix, between the pyramids of Giza and a futuristic skyline, while seeds fall into a field of flowers. The artist names this one the masculine version of the same title; №27 and №28 are a pair, and carry the element of the memetic virus from №16.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 2000,
+  "height": 2000,
+  "source_sha256": "ee4284166fa5832596db581d92cdef4f86a44d13a37b564d5a2b5b13ddb362a1",
+  "source_format": "webp",
+  "alt": "A square image in Matrix green with gold and rainbow accents. Title in yellow neon outline: THE SOURCE HACKS BACK / REWRITING THE SCRIPT OF REALITY. Below, an orange biohazard symbol with two hearts. In front of falling green code, a man in a dark blue hood, mustard scarf and green goggles, his jacket and trousers patterned with code, stands on a green wireframe grid. In his left hand floats a glowing green wireframe cube; his right hand reaches toward a large twisting DNA helix lit from within, as a golden stream of light and tiny blocks flows between cube and helix. On the left the pyramids of Giza in a sandstorm; on the right a skyline of glass towers and green hexagons. At the bottom right a sprout springs from golden seeds among flowers, spirals and a butterfly."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Two versions of one title, named by the artist as the feminine and the masculine. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "The Source Hacks Back",
+  "Rewriting the Script of Reality",
+  "the masculine version",
+  "memetic virus"
+ ],
+ "symbols": [
+  {
+   "id": "the-hacker",
+   "name": "The hacker",
+   "family": "figure",
+   "box": [
+    32.5,
+    34.5,
+    33.5,
+    65.5
+   ],
+   "reads": "A man in a dark blue hood, mustard scarf and green goggles, his clothes patterned with code.",
+   "role": "The source, in person."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    5.5,
+    2.5,
+    89.5,
+    15.0
+   ],
+   "reads": "THE SOURCE HACKS BACK / REWRITING THE SCRIPT OF REALITY in yellow neon outline.",
+   "role": "The counter-attack, named."
+  },
+  {
+   "id": "biohazard-hearts",
+   "name": "The love biohazard",
+   "family": "symbol",
+   "box": [
+    41.5,
+    18.5,
+    16.5,
+    15.5
+   ],
+   "reads": "An orange biohazard symbol with hearts in two of its loops.",
+   "role": "Love as a contagion."
+  },
+  {
+   "id": "code-cube",
+   "name": "The code cube",
+   "family": "geometry",
+   "box": [
+    21.5,
+    51.0,
+    13.0,
+    13.0
+   ],
+   "reads": "A glowing green wireframe cube floating over his hand.",
+   "role": "Structure: the building block of the old script."
+  },
+  {
+   "id": "dna-helix",
+   "name": "The DNA helix",
+   "family": "dna",
+   "box": [
+    64.5,
+    34.5,
+    29.0,
+    41.5
+   ],
+   "reads": "A large twisting double helix lit from within in red and blue.",
+   "role": "The script of life, being rewritten."
+  },
+  {
+   "id": "pyramids",
+   "name": "The pyramids",
+   "family": "architecture",
+   "box": [
+    0.0,
+    38.5,
+    29.0,
+    24.5
+   ],
+   "reads": "The pyramids of Giza in a sandstorm.",
+   "role": "The deep past: the oldest code."
+  },
+  {
+   "id": "future-city",
+   "name": "The future city",
+   "family": "architecture",
+   "box": [
+    87.0,
+    26.0,
+    13.0,
+    39.0
+   ],
+   "reads": "Glass towers and green hexagons on the right.",
+   "role": "The future the rewrite leads to."
+  },
+  {
+   "id": "seed-garden",
+   "name": "The golden seeds",
+   "family": "plant",
+   "box": [
+    65.0,
+    75.0,
+    35.0,
+    25.0
+   ],
+   "reads": "Golden seeds falling into soil where a sprout springs up among flowers, spirals and a butterfly.",
+   "role": "The new script, sprouting."
+  },
+  {
+   "id": "green-grid",
+   "name": "The green grid",
+   "family": "grid",
+   "box": [
+    0.0,
+    63.5,
+    35.0,
+    36.5
+   ],
+   "reads": "A green wireframe floor stretching to the horizon.",
+   "role": "The simulation's floor."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0A2A10",
+   "name": "Matrix green-black",
+   "where": "the background"
+  },
+  {
+   "hex": "#4BFF4B",
+   "name": "Code green",
+   "where": "the rain, the cube and the grid"
+  },
+  {
+   "hex": "#F3E14A",
+   "name": "Title yellow",
+   "where": "the title"
+  },
+  {
+   "hex": "#FF6A1F",
+   "name": "Hazard orange",
+   "where": "the biohazard symbol"
+  },
+  {
+   "hex": "#C49A5A",
+   "name": "Pyramid sand",
+   "where": "the pyramids"
+  },
+  {
+   "hex": "#D9365A",
+   "name": "Helix red",
+   "where": "the core of the DNA"
+  }
+ ],
+ "relations": [
+  {
+   "type": "transforms",
+   "from": "code-cube",
+   "to": "dna-helix",
+   "note": "From cube to helix: structure becomes life, code becomes gene."
+  },
+  {
+   "type": "spans",
+   "from": "pyramids",
+   "to": "future-city",
+   "note": "The ancient on the left, the future on the right, the hacker in the middle: he works on the whole timeline."
+  },
+  {
+   "type": "pairs",
+   "from": "the-hacker",
+   "to": "027/the-hacker",
+   "note": "The masculine version; №27 is the feminine. He grows a gene, she grows a garden."
+  },
+  {
+   "type": "recurs",
+   "from": "biohazard-hearts",
+   "to": [
+    "016/biohazard-hearts",
+    "016/biohazard-echoes"
+   ],
+   "note": "The love biohazard of №16, Memetic Virus, now the emblem of the counter-attack."
+  },
+  {
+   "type": "answers",
+   "from": "inscription",
+   "to": "007/source-line",
+   "note": "№7 said you are part of the source code. Here the source code acts: the source hacks back."
+  },
+  {
+   "type": "recurs",
+   "from": "the-hacker",
+   "to": "001/hooded-figure",
+   "note": "The hooded figure of №1, the memetic hacker, in action."
+  }
+ ],
+ "reading": [
+  "The source hacks back. In №7 the artist said you are part of the simulation's source code; here the source code stops being written and starts writing.",
+  "Of the two versions, this one is the genome. The man stands between the pyramids and the skyscrapers and pulls a stream from a cube of code into a DNA helix: reality rewritten not as a garden but as biology and history at once. It is more ambitious than №27, and less unified.",
+  "Above the figure hangs the collection's love biohazard from №16, Memetic Virus: the counter-attack is contagious, and the contagion is love.",
+  "The artist made the picture twice, feminine and masculine, which makes the pair a small study in how one prompt splits: the same title, the same symbol, the same golden stream, and two different worlds."
+ ],
+ "critique": [
+  "The cube-to-helix gesture is a strong idea, clearly drawn.",
+  "Styles clash: photographic pyramids, painted figure, clip-art hexagons.",
+  "Too many destinations for one stream: the past, the future, the gene, the garden."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Code, DNA and history on one stream."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Past, future, genome and simulation in one gesture."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "Grand rather than moving."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Clear message, little to dispute."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Who writes the script of life?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Hacking the genome as a creative act."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Saturated, intense green."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Rewrite rather than resist."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 6,
+    "why": "Crowded, with mismatched styles: a photo of pyramids beside an illustrated figure."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: choose between the pyramids and the skyline; one era, one helix, one hacker, and the stream between them."
+ }
+}

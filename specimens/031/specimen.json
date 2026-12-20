@@ -1,0 +1,257 @@
+{
+ "id": "031",
+ "title": "The DNA Superhighway",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №31. A highway runs from the pyramids of Giza and a futuristic skyline straight up into the sky, where it turns into a huge glowing DNA helix, among floating green hexagons. A single car drives on it. Untitled by the artist; working title given here.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "b71df69b386bcb349138be06aa8d16267d199226ae4c4841d229fbdea1a8da1a",
+  "source_format": "webp",
+  "alt": "A square image. A wide highway rises from the bottom of the frame towards the centre, with other roads curving around it, and climbs into the sky, where it becomes a towering dark DNA double helix glowing white and red at its core. On the left, the pyramids of Giza in golden sand; on the right, a futuristic city of glass skyscrapers. The sky is blue with streaks of light and is filled with glowing green hexagon icons, the largest at top right. A single white car drives up the highway at the bottom."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Untitled by the artist; the working title The DNA Superhighway is the benchmark's, to be replaced when the artist names it. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "DNA",
+  "superhighway",
+  "time travel",
+  "pyramids",
+  "futurism"
+ ],
+ "symbols": [
+  {
+   "id": "dna-helix",
+   "name": "The DNA helix",
+   "family": "dna",
+   "box": [
+    40.0,
+    0.0,
+    22.5,
+    54.7
+   ],
+   "reads": "A towering dark double helix glowing white and red at its core.",
+   "role": "The destination: the script of life."
+  },
+  {
+   "id": "the-highway",
+   "name": "The highway",
+   "family": "road",
+   "box": [
+    22.5,
+    54.7,
+    61.5,
+    45.3
+   ],
+   "reads": "A wide highway rising into the sky, other roads curving around it.",
+   "role": "History as a road."
+  },
+  {
+   "id": "the-car",
+   "name": "The car",
+   "family": "vehicle",
+   "box": [
+    33.7,
+    85.0,
+    10.3,
+    9.3
+   ],
+   "reads": "A single white car driving up the highway.",
+   "role": "The traveller: you."
+  },
+  {
+   "id": "pyramids",
+   "name": "The pyramids",
+   "family": "architecture",
+   "box": [
+    2.9,
+    37.1,
+    33.2,
+    26.4
+   ],
+   "reads": "The pyramids of Giza in golden sand.",
+   "role": "The deep past."
+  },
+  {
+   "id": "future-city",
+   "name": "The future city",
+   "family": "architecture",
+   "box": [
+    72.3,
+    24.4,
+    27.7,
+    63.5
+   ],
+   "reads": "Glass skyscrapers, a tall spire among them.",
+   "role": "The future."
+  },
+  {
+   "id": "green-hexagon",
+   "name": "The green hexagon",
+   "family": "geometry",
+   "box": [
+    70.3,
+    3.9,
+    19.5,
+    20.5
+   ],
+   "reads": "A large glowing green hexagon in the sky.",
+   "role": "A cell of code, or a node."
+  },
+  {
+   "id": "data-hexagons",
+   "name": "The data hexagons",
+   "family": "geometry",
+   "box": [
+    0.0,
+    2.9,
+    41.0,
+    34.2
+   ],
+   "reads": "Smaller green hexagon icons floating in the sky.",
+   "role": "The information around the route."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#2A6BD0",
+   "name": "Sky blue",
+   "where": "the sky"
+  },
+  {
+   "hex": "#D9B66A",
+   "name": "Desert gold",
+   "where": "the sand and the pyramids"
+  },
+  {
+   "hex": "#3D3F45",
+   "name": "Asphalt grey",
+   "where": "the highway"
+  },
+  {
+   "hex": "#E0335A",
+   "name": "Helix red",
+   "where": "the helix's core"
+  },
+  {
+   "hex": "#4BFF6A",
+   "name": "Hexagon green",
+   "where": "the floating hexagons"
+  },
+  {
+   "hex": "#C7D7E8",
+   "name": "Glass silver",
+   "where": "the skyscrapers"
+  }
+ ],
+ "relations": [
+  {
+   "type": "becomes",
+   "from": "the-highway",
+   "to": "dna-helix",
+   "note": "The road does not end; it turns into DNA. Travel, history and biology are one route."
+  },
+  {
+   "type": "spans",
+   "from": "pyramids",
+   "to": "future-city",
+   "note": "The past on the left, the future on the right; the highway runs between them, up."
+  },
+  {
+   "type": "travels",
+   "from": "the-car",
+   "to": "the-highway",
+   "note": "One car on the whole road: you, driving into your own genome."
+  },
+  {
+   "type": "recurs",
+   "from": "dna-helix",
+   "to": "028/dna-helix",
+   "note": "The same helix the hacker of №28 rewrites, here as a destination."
+  },
+  {
+   "type": "recurs",
+   "from": "pyramids",
+   "to": [
+    "028/pyramids",
+    "010/golden-pyramid"
+   ],
+   "note": "The pyramids of №28 and the golden pyramid of №10."
+  },
+  {
+   "type": "echoes",
+   "from": "data-hexagons",
+   "to": [
+    "001/hexagon-portal",
+    "005/hexagon-lattice"
+   ],
+   "note": "Hexagons again: the collection's cell of order."
+  }
+ ],
+ "reading": [
+  "A highway that becomes DNA. Between the pyramids and the skyscrapers, the road of history runs up into the sky and twists into a double helix.",
+  "The picture compresses a theory: civilisation is a route, and the route leads into biology. Past and future are lanes on either side; the destination is the genome.",
+  "The single car is the person in it, the only traveller, driving into the helix.",
+  "It is the companion of №28: there the hacker rewrites the helix; here we drive into it."
+ ],
+ "critique": [
+  "The idea, road into DNA, is strong and clear.",
+  "The execution is stock: photographic pyramids, generic skyline, clip-art hexagons, all at the same glossy finish.",
+  "The helix is dark at its edges and loses against the bright sky."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "History, travel and genetics on one route."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A theory of civilisation in one road."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "Wonder, lightly."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Clear and agreeable."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Where does the road of history lead?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "A neat metaphor that lands softly."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Bright and expansive."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Mildly: keep driving."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 6,
+    "why": "Glossy stock finish, mismatched parts."
+   }
+  ],
+  "overall": 6,
+  "overall_label": "Nice",
+  "to_reach_next": "To reach 7: draw it in one style, and let the helix glow brighter than the sky so the road visibly ends in light."
+ }
+}

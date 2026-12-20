@@ -1,0 +1,243 @@
+{
+ "id": "029",
+ "title": "The Portal",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №29. A lone figure in a long coat stands on a small grassy island in a stormy sea, facing a giant swirling portal of green light and falling code that opens in the sky ahead. Untitled by the artist; working title given here.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "60d1cf9ce0b9690e087412810e85237fea3e98b10df14c3fc4510110e46c9e3f",
+  "source_format": "webp",
+  "alt": "A square, dramatic image. A huge circular portal of swirling green light, its surface made of falling columns of green code and edged with icy blue spray, hangs over a stormy sea. At its bright centre a white light. Below it, on a small mossy rock island, a dark silhouette of a person in a long coat stands facing the portal, back to us. Enormous teal waves break on either side; storm clouds frame the top corners, and green code rains from the sky."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Untitled by the artist; the working title The Portal is the benchmark's, to be replaced when the artist names it. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "portal",
+  "stormy sea"
+ ],
+ "symbols": [
+  {
+   "id": "the-portal",
+   "name": "The portal",
+   "family": "portal",
+   "box": [
+    16.6,
+    11.7,
+    65.4,
+    57.6
+   ],
+   "reads": "A giant circle of swirling green light made of falling code, rimmed with icy spray.",
+   "role": "The way out, or in."
+  },
+  {
+   "id": "vortex-core",
+   "name": "The core",
+   "family": "light",
+   "box": [
+    39.1,
+    37.1,
+    23.4,
+    23.4
+   ],
+   "reads": "The white light at the centre of the swirl.",
+   "role": "The destination, unseen."
+  },
+  {
+   "id": "the-wanderer",
+   "name": "The wanderer",
+   "family": "figure",
+   "box": [
+    46.9,
+    58.6,
+    7.8,
+    14.2
+   ],
+   "reads": "A dark silhouette in a long coat, back to us.",
+   "role": "Anyone at the edge of a decision."
+  },
+  {
+   "id": "the-island",
+   "name": "The island",
+   "family": "land",
+   "box": [
+    19.5,
+    66.4,
+    52.7,
+    14.6
+   ],
+   "reads": "A small mossy rock in the sea.",
+   "role": "The last solid ground."
+  },
+  {
+   "id": "storm-waves",
+   "name": "The storm",
+   "family": "water",
+   "box": [
+    0.0,
+    54.7,
+    100.0,
+    45.3
+   ],
+   "reads": "Enormous teal waves breaking on both sides.",
+   "role": "Chaos: everything that is not the choice."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code rain",
+   "family": "code",
+   "box": [
+    0.0,
+    0.0,
+    100.0,
+    50.8
+   ],
+   "reads": "Columns of green code falling from the sky through storm clouds.",
+   "role": "The system, raining."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#06140F",
+   "name": "Storm black",
+   "where": "the sky and the deep water"
+  },
+  {
+   "hex": "#4BFF5A",
+   "name": "Portal green",
+   "where": "the vortex and the code"
+  },
+  {
+   "hex": "#E9FFD8",
+   "name": "Core white",
+   "where": "the light at the centre"
+  },
+  {
+   "hex": "#1C8C9A",
+   "name": "Wave teal",
+   "where": "the breaking waves"
+  },
+  {
+   "hex": "#9FD4E8",
+   "name": "Spray blue",
+   "where": "the rim of the portal"
+  },
+  {
+   "hex": "#5B6B2E",
+   "name": "Moss olive",
+   "where": "the island"
+  }
+ ],
+ "relations": [
+  {
+   "type": "faces",
+   "from": "the-wanderer",
+   "to": "the-portal",
+   "note": "One small person, one enormous door. Everything else is weather."
+  },
+  {
+   "type": "isolates",
+   "from": "storm-waves",
+   "to": "the-island",
+   "note": "The island is the last dry ground; the sea is everything that is not the decision."
+  },
+  {
+   "type": "composes",
+   "from": "code-rain",
+   "to": "the-portal",
+   "note": "The portal is made of the same code that rains from the sky: the way out is built of the system itself."
+  },
+  {
+   "type": "recurs",
+   "from": "the-portal",
+   "to": [
+    "012/wormhole",
+    "003/rabbit-hole",
+    "001/hexagon-portal"
+   ],
+   "note": "The collection's openings: №1's hexagon portal, №3's rabbit hole, №12's wormhole. This is the largest, and the only one faced alone."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "007/code-rain",
+    "016/code-rain",
+    "012/code-rain"
+   ],
+   "note": "The code rain, here over an ocean."
+  },
+  {
+   "type": "echoes",
+   "from": "the-wanderer",
+   "to": "008/the-suspicion",
+   "note": "№8 said I think, therefore I'm a problem; the wanderer is that thinker, at the edge."
+  }
+ ],
+ "reading": [
+  "A person stands on a tiny island in a storm, facing a door in the sky made of green code. The picture has one decision in it, and it hasn't been made yet.",
+  "The scale does the work: the figure is barely a mark, the portal fills half the frame, and the waves on both sides close in. The island is the present, the sea is chaos, the portal is the way out, or in.",
+  "The portal is built of the same falling code as the rain. The exit from the simulation is the simulation itself, seen from inside: the classic red pill moment, drawn as weather.",
+  "Among the collection's openings (the hexagon portal, the rabbit hole, the wormhole) this one has no rabbit to guide you. You go alone."
+ ],
+ "critique": [
+  "Strong, simple composition with one clear focal point.",
+  "The Matrix code is borrowed iconography and pins the image to a film.",
+  "The waves are slightly glossy and stock; a rougher sea would make the stillness of the figure stronger."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The moment before a choice, made into a landscape."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 6,
+    "why": "Simple: one idea, clearly."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Awe and loneliness."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Familiar symbolism."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Where would you step?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "It confirms the red-pill story rather than changing it."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Storm and light, very charged."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Step through."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clear, dramatic composition."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: make the portal the artist's own, a white rabbit at the edge of the island, or the code turning into hearts at the centre, so it is not only the film's door."
+ }
+}

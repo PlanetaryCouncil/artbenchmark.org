@@ -1,0 +1,284 @@
+{
+ "id": "025",
+ "title": "Cultural Memetic Enterprise",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №25. A white rabbit in a red suit and red tie stands at a glowing podium marked with a dove, under the words CULTURAL MEMETIC ENTERPRISE, between a white-and-red flag, solar panels and wind turbines, with peace signs, leaves, a stag and doves floating in a neon grid sky.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 682,
+  "height": 1024,
+  "source_sha256": "aa6dc91cc346f3e077a37b9ba0461d86825794db9bdf79dd54389a97c3e196ca",
+  "source_format": "webp",
+  "alt": "A tall poster in electric blue and violet. Title in glowing cyan capitals: CULTURAL MEMETIC ENTERPRISE. In the centre a white rabbit with a human body in a bright red suit, white shirt and red tie stands behind a circuit-patterned podium with a glowing dove emblem, hands resting on it, facing us. Behind him on the left a white-over-red flag flies on a pole, two glowing doves fly above, and solar panels tilt on the ground; on the right stand tall wind turbines and a glowing stag. Neon icons float in the sky: peace signs, a leaf, a sprout, hexagons. Lightning cracks across a grid floor at the bottom, under a skyline of towers."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Cultural Memetic Enterprise"
+ ],
+ "symbols": [
+  {
+   "id": "rabbit-speaker",
+   "name": "The rabbit candidate",
+   "family": "figure",
+   "box": [
+    28.6,
+    32.2,
+    41.8,
+    38.1
+   ],
+   "reads": "A white rabbit with a human body in a red suit and red tie, facing us behind a podium.",
+   "role": "The guide turned leader."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    11.7,
+    5.9,
+    76.2,
+    11.7
+   ],
+   "reads": "CULTURAL MEMETIC ENTERPRISE in glowing cyan capitals.",
+   "role": "Culture as a company; memes as its product."
+  },
+  {
+   "id": "podium",
+   "name": "The podium",
+   "family": "object",
+   "box": [
+    27.1,
+    68.4,
+    44.7,
+    29.3
+   ],
+   "reads": "A circuit-patterned lectern with a glowing dove emblem.",
+   "role": "The platform, literally."
+  },
+  {
+   "id": "the-flag",
+   "name": "The flag",
+   "family": "flag",
+   "box": [
+    17.6,
+    32.2,
+    20.5,
+    22.5
+   ],
+   "reads": "A white-over-red flag on a pole.",
+   "role": "A home for the enterprise."
+  },
+  {
+   "id": "the-doves",
+   "name": "The doves",
+   "family": "bird",
+   "box": [
+    4.4,
+    7.8,
+    22.0,
+    25.4
+   ],
+   "reads": "Two glowing doves carrying olive branches.",
+   "role": "Peace, as campaign imagery."
+  },
+  {
+   "id": "floating-icons",
+   "name": "The programme",
+   "family": "icon",
+   "box": [
+    24.9,
+    19.5,
+    57.2,
+    36.1
+   ],
+   "reads": "Peace signs, a leaf, a sprout, hexagons and rings floating in the sky.",
+   "role": "The party programme as icons."
+  },
+  {
+   "id": "the-stag",
+   "name": "The stag",
+   "family": "animal",
+   "box": [
+    70.4,
+    42.0,
+    16.1,
+    14.6
+   ],
+   "reads": "A glowing golden stag among the icons.",
+   "role": "Nature as an ally of the campaign."
+  },
+  {
+   "id": "green-energy",
+   "name": "Sun and wind",
+   "family": "machine",
+   "box": [
+    0.0,
+    9.8,
+    100.0,
+    68.4
+   ],
+   "reads": "Solar panels on the left, tall wind turbines on the right.",
+   "role": "The renewable platform."
+  },
+  {
+   "id": "circuit-floor",
+   "name": "The charged floor",
+   "family": "grid",
+   "box": [
+    0.0,
+    76.2,
+    100.0,
+    23.8
+   ],
+   "reads": "A neon grid floor cracked with violet lightning.",
+   "role": "The ground the campaign stands on: a network."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#1C3FB8",
+   "name": "Grid blue",
+   "where": "the sky and the floor"
+  },
+  {
+   "hex": "#E0452E",
+   "name": "Candidate red",
+   "where": "the suit and the tie"
+  },
+  {
+   "hex": "#F7F4F2",
+   "name": "Rabbit white",
+   "where": "the rabbit and the flag"
+  },
+  {
+   "hex": "#6CF2F0",
+   "name": "Neon cyan",
+   "where": "the title, the doves and the icons"
+  },
+  {
+   "hex": "#E9B54A",
+   "name": "Halo gold",
+   "where": "the peace signs and the stag"
+  },
+  {
+   "hex": "#B04BE8",
+   "name": "Lightning violet",
+   "where": "the cracks of light on the floor"
+  }
+ ],
+ "relations": [
+  {
+   "type": "addresses",
+   "from": "rabbit-speaker",
+   "to": "podium",
+   "note": "The white rabbit no longer leads you down the hole; he gives a speech. The guide has become a candidate."
+  },
+  {
+   "type": "campaigns",
+   "from": "floating-icons",
+   "to": "rabbit-speaker",
+   "note": "Peace, ecology, harmony: the icons float around him like a party programme."
+  },
+  {
+   "type": "powers",
+   "from": "green-energy",
+   "to": "rabbit-speaker",
+   "note": "Wind on one side, sun on the other: the platform is literally renewable."
+  },
+  {
+   "type": "flies",
+   "from": "the-flag",
+   "to": "rabbit-speaker",
+   "note": "A white-over-red flag, like Poland's, behind a white rabbit in red: the rabbit wears the flag's colours."
+  },
+  {
+   "type": "recurs",
+   "from": "rabbit-speaker",
+   "to": [
+    "001/white-rabbit",
+    "012/white-rabbit",
+    "015/white-rabbit",
+    "024/the-rabbit"
+   ],
+   "note": "The collection's white rabbit, in office. From guide (№1, №12, №15) to coat of arms (№24) to candidate."
+  },
+  {
+   "type": "echoes",
+   "from": "the-doves",
+   "to": "026/the-dove",
+   "note": "The dove returns in the next poster, over the frontline."
+  },
+  {
+   "type": "echoes",
+   "from": "inscription",
+   "to": "009/inscription",
+   "note": "№9's octopus ran the office; here the rabbit runs the enterprise. The collection keeps founding institutions."
+  }
+ ],
+ "reading": [
+  "A white rabbit for president. The collection's guide down the rabbit hole steps out in a red suit and takes the podium of something called the Cultural Memetic Enterprise.",
+  "The setting is a utopian campaign poster: peace signs, doves, a stag, leaves, solar panels and wind turbines, all on a glowing grid. It is every hopeful symbol at once, arranged around a rabbit who looks completely serious.",
+  "The word 'enterprise' matters. This is culture run as a company, and memes as its product. The rabbit is the CEO of a movement, and the poster is its brand.",
+  "The flag, white over red, with the rabbit in white and red, ties the enterprise to a place; the artist's home colours, perhaps, worn by the mascot."
+ ],
+ "critique": [
+  "The rabbit in the suit is a strong, funny image; the surrounding icons are generic and cheapen it.",
+  "Too many symbols compete with equal glow: nothing outranks the peace signs except the rabbit.",
+  "The style is a common AI neon-poster look; the idea is better than the execution."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "The machinery of movements, shown as a campaign."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A political brand, ecology and memes in one podium."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "Amusement more than feeling."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Who runs culture, and for whom?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 6,
+    "why": "Mild: a utopia without friction."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "The rabbit in a suit sticks; the icons do not."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Bright and charged."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Vote for the rabbit, perhaps."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Coherent palette, overcrowded sky."
+   }
+  ],
+  "overall": 6,
+  "overall_label": "Nice",
+  "to_reach_next": "To reach 7: cut the icons to one (the dove on the podium is enough) and give the rabbit a gesture, a raised paw or a microphone, so he is speaking rather than posing."
+ }
+}

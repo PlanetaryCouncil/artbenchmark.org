@@ -1,0 +1,279 @@
+{
+ "id": "026",
+ "title": "Love Revolution: Memetic Frontline",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №26. A hooded hacker in goggles types at a glowing keyboard, and under his fingers the keys burst into a pink explosion of light, while ghostly cyan rabbits, a dove and a globe with two figures holding hands watch over him in a jungle city. LOVE REVOLUTION above, MEMETIC FRONTLINE below.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 682,
+  "height": 1024,
+  "source_sha256": "3f65aea418ed9db1a5c92606a129cb9e41facf3de3b32e93f11e71a994987d93",
+  "source_format": "webp",
+  "alt": "A tall poster in deep teal, green and hot pink. LOVE REVOLUTION in pink capitals at the top. A man in a black hood and tactical jacket, with green-tinted goggles, leans over a glowing cyan keyboard, his gloved hand on the keys; from the keyboard a pink and orange starburst explodes upward, scattering pink fragments. Around him, in a jungle overgrown with ruins and towers: a white glowing dove at top left, two translucent cyan rabbits on the left, one sitting at the bottom, and at top right a cyan icon of a globe over two figures holding hands. MEMETIC FRONTLINE in cyan capitals at the bottom."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Love Revolution",
+  "Memetic Frontline"
+ ],
+ "symbols": [
+  {
+   "id": "the-hacker",
+   "name": "The hacker",
+   "family": "figure",
+   "box": [
+    8.8,
+    19.5,
+    61.6,
+    50.8
+   ],
+   "reads": "A man in a black hood, tactical jacket and green goggles leaning over a keyboard.",
+   "role": "The fighter on the memetic front."
+  },
+  {
+   "id": "love-explosion",
+   "name": "The love explosion",
+   "family": "light",
+   "box": [
+    58.7,
+    28.3,
+    41.3,
+    45.9
+   ],
+   "reads": "A pink and orange starburst bursting from the keys, scattering pink fragments.",
+   "role": "The weapon: love, detonated."
+  },
+  {
+   "id": "the-keyboard",
+   "name": "The keyboard",
+   "family": "object",
+   "box": [
+    23.5,
+    64.5,
+    58.7,
+    17.6
+   ],
+   "reads": "A glowing cyan keyboard on a circuit floor, his gloved hand on the keys.",
+   "role": "The trigger."
+  },
+  {
+   "id": "inscription",
+   "name": "Love revolution",
+   "family": "inscription",
+   "box": [
+    8.8,
+    2.9,
+    83.6,
+    7.8
+   ],
+   "reads": "LOVE REVOLUTION in pink capitals.",
+   "role": "The cause."
+  },
+  {
+   "id": "inscription-bottom",
+   "name": "Memetic frontline",
+   "family": "inscription",
+   "box": [
+    22.0,
+    84.0,
+    60.1,
+    13.7
+   ],
+   "reads": "MEMETIC FRONTLINE in cyan capitals.",
+   "role": "The method and the place."
+  },
+  {
+   "id": "ghost-rabbits",
+   "name": "The ghost rabbits",
+   "family": "animal",
+   "box": [
+    0.0,
+    31.2,
+    24.9,
+    56.6
+   ],
+   "reads": "Two translucent cyan rabbits, one leaping, one sitting.",
+   "role": "The guides, as spirits."
+  },
+  {
+   "id": "the-dove",
+   "name": "The dove",
+   "family": "bird",
+   "box": [
+    7.3,
+    11.7,
+    23.5,
+    17.6
+   ],
+   "reads": "A glowing white dove in flight.",
+   "role": "Peace overhead."
+  },
+  {
+   "id": "unity-globe",
+   "name": "The unity globe",
+   "family": "icon",
+   "box": [
+    71.1,
+    12.2,
+    19.1,
+    13.7
+   ],
+   "reads": "A cyan icon of a globe over two figures holding hands.",
+   "role": "What the revolution is for."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0D2A2E",
+   "name": "Jungle teal",
+   "where": "the background"
+  },
+  {
+   "hex": "#FF3FA0",
+   "name": "Love pink",
+   "where": "the title and the explosion"
+  },
+  {
+   "hex": "#FF8A2B",
+   "name": "Blast orange",
+   "where": "the heart of the burst"
+  },
+  {
+   "hex": "#3EF0E0",
+   "name": "Ghost cyan",
+   "where": "the rabbits, the keyboard and the bottom title"
+  },
+  {
+   "hex": "#1A1A1E",
+   "name": "Hoodie black",
+   "where": "the hacker"
+  },
+  {
+   "hex": "#5EE07A",
+   "name": "Circuit green",
+   "where": "the circuits and the plants"
+  }
+ ],
+ "relations": [
+  {
+   "type": "detonates",
+   "from": "the-keyboard",
+   "to": "love-explosion",
+   "note": "A keystroke as an explosion, and the explosion is pink. The weapon of the frontline is love, typed."
+  },
+  {
+   "type": "guards",
+   "from": "ghost-rabbits",
+   "to": "the-hacker",
+   "note": "The white rabbits, here as cyan ghosts, keep him company: the guides are with the fighter."
+  },
+  {
+   "type": "frames",
+   "from": "inscription",
+   "to": "inscription-bottom",
+   "note": "Love revolution above, memetic frontline below: the cause and the method, with the man in between."
+  },
+  {
+   "type": "promises",
+   "from": "unity-globe",
+   "to": "love-explosion",
+   "note": "Two figures holding hands under a globe: what the explosion is for."
+  },
+  {
+   "type": "recurs",
+   "from": "the-hacker",
+   "to": [
+    "001/hooded-figure",
+    "019/the-artist"
+   ],
+   "note": "№1's hooded memetic hacker returns with goggles; the hoodie of №19's artist is the same uniform."
+  },
+  {
+   "type": "recurs",
+   "from": "ghost-rabbits",
+   "to": [
+    "001/white-rabbit",
+    "012/white-rabbit"
+   ],
+   "note": "The white rabbit again, as a spirit."
+  },
+  {
+   "type": "echoes",
+   "from": "the-dove",
+   "to": "025/the-doves",
+   "note": "The dove from the rabbit's campaign flies over the frontline."
+  },
+  {
+   "type": "echoes",
+   "from": "love-explosion",
+   "to": "016/biohazard-hearts",
+   "note": "№16 drew love as a biohazard; here it is an explosive. The same idea: love as something that spreads by force."
+  }
+ ],
+ "reading": [
+  "The memetic hacker of №1 goes to war, with love as the weapon. He types, and the keyboard erupts in a pink starburst: the most aggressive image in the collection is a love bomb.",
+  "The titles give the oxymoron its slogan: LOVE REVOLUTION, MEMETIC FRONTLINE. Revolutions have always needed a front; this one fights with keystrokes.",
+  "The companions keep it gentle. Two ghostly rabbits, a dove, a globe of figures holding hands: the hacker is not alone, and he is not destroying anything except, perhaps, indifference.",
+  "Overgrown towers in the background suggest after the collapse: nature has taken the city back, and the fight now is for what grows next."
+ ],
+ "critique": [
+  "The explosion is the most alive thing in the picture and it works; the pink against teal is beautiful.",
+  "The hacker is a stock cyberpunk figure; his face, half hidden, gives us nothing.",
+  "The bottom title crowds the ghost rabbit and the keyboard."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Love as force, made visible as an explosion."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A revolution, a weapon and a cause in one gesture."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A rush, tender and violent at once."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Can love be a weapon? Should it be?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 6,
+    "why": "It inspires more than it questions."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "The 'love bomb' image stays; the rest is familiar."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Pink fire against teal: it crackles."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Type something that explodes with love."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Strong colour, clear focal point."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: show the hacker's face, or the face of whoever the explosion reaches, so the love has a recipient and not only a source."
+ }
+}

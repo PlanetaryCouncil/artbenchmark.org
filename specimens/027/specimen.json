@@ -1,0 +1,279 @@
+{
+ "id": "027",
+ "title": "The Source Hacks Back: Rewriting the Script of Reality (feminine)",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №27, the feminine version. Under the title THE SOURCE HACKS BACK: REWRITING THE SCRIPT OF REALITY and a biohazard symbol with hearts, a young woman in a purple-and-green hood, with cybernetic lines on her face and a robotic hand, reads a holographic tablet and sends a golden stream of code into a tree of glowing crystal that bursts into flowers, on a rooftop garden in a night city. The artist names this one the feminine version of the same title; №27 and №28 are a pair, and carry the element of the memetic virus from №16.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 2000,
+  "height": 2000,
+  "source_sha256": "b50d6d9ae23fa5c24f66aef49894860da3b35c142296cac77720c4e615c930ee",
+  "source_format": "webp",
+  "alt": "A square, illustrated night scene in neon cyan, violet and gold. Title in outlined neon letters: THE SOURCE HACKS BACK: (cyan) REWRITING THE SCRIPT OF REALITY (violet). Below it an orange biohazard symbol with two hearts in its loops, over a faint sacred-geometry sphere and falling green code. On a rooftop garden a young woman in a dark hooded tactical outfit, violet hair, cybernetic implants on her face and a robotic left hand, holds a holographic tablet and points; a golden stream of light and tiny documents flows from her hand into a tree made of glowing blue crystal, whose branches burst with pink, violet and orange flowers. Flowers grow in planters around her. Flying cars pass over a city skyline on the left."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Two versions of one title, named by the artist as the feminine and the masculine. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "The Source Hacks Back",
+  "Rewriting the Script of Reality",
+  "the feminine version",
+  "memetic virus"
+ ],
+ "symbols": [
+  {
+   "id": "the-hacker",
+   "name": "The hacker",
+   "family": "figure",
+   "box": [
+    14.5,
+    33.5,
+    28.5,
+    66.5
+   ],
+   "reads": "A young woman in a dark hooded tactical outfit with violet hair, cybernetic lines on her face, a robotic hand and a holster.",
+   "role": "The source, in person: the one who rewrites."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    2.5,
+    2.0,
+    92.5,
+    15.5
+   ],
+   "reads": "THE SOURCE HACKS BACK: in cyan outline, REWRITING THE SCRIPT OF REALITY in violet.",
+   "role": "The counter-attack, named."
+  },
+  {
+   "id": "biohazard-hearts",
+   "name": "The love biohazard",
+   "family": "symbol",
+   "box": [
+    41.0,
+    18.5,
+    16.0,
+    15.5
+   ],
+   "reads": "An orange biohazard symbol with hearts in two of its loops.",
+   "role": "Love as a contagion, the collection's emblem."
+  },
+  {
+   "id": "holo-tablet",
+   "name": "The holographic tablet",
+   "family": "object",
+   "box": [
+    37.5,
+    47.0,
+    16.0,
+    14.0
+   ],
+   "reads": "A transparent glowing tablet of code in her hands.",
+   "role": "The script of reality, editable."
+  },
+  {
+   "id": "code-stream",
+   "name": "The golden stream",
+   "family": "light",
+   "box": [
+    43.0,
+    52.0,
+    36.0,
+    19.5
+   ],
+   "reads": "A ribbon of gold light and tiny documents flowing from her hand to the tree.",
+   "role": "Code becoming life."
+  },
+  {
+   "id": "crystal-tree",
+   "name": "The crystal tree",
+   "family": "plant",
+   "box": [
+    56.0,
+    23.5,
+    40.0,
+    76.5
+   ],
+   "reads": "A tree made of glowing blue crystal shards, its branches bursting with flowers.",
+   "role": "The rewritten reality: mineral, digital and alive."
+  },
+  {
+   "id": "rooftop-garden",
+   "name": "The rooftop garden",
+   "family": "plant",
+   "box": [
+    32.5,
+    75.0,
+    67.5,
+    25.0
+   ],
+   "reads": "Planters full of bright flowers at the tree's roots.",
+   "role": "What grows when the source hacks back."
+  },
+  {
+   "id": "flying-cars",
+   "name": "The flying cars",
+   "family": "vehicle",
+   "box": [
+    6.5,
+    25.0,
+    13.0,
+    23.0
+   ],
+   "reads": "Two flying cars streaking over the skyline.",
+   "role": "The future, passing by."
+  },
+  {
+   "id": "cyber-face",
+   "name": "The cyber face",
+   "family": "face",
+   "box": [
+    22.0,
+    40.0,
+    10.0,
+    11.0
+   ],
+   "reads": "Her face with glowing cybernetic lines and bright blue eyes.",
+   "role": "Human and machine in one gaze."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0B1630",
+   "name": "Night navy",
+   "where": "the sky and the city"
+  },
+  {
+   "hex": "#4FE6F2",
+   "name": "Neon cyan",
+   "where": "the title's first line and the crystal tree"
+  },
+  {
+   "hex": "#C25BF2",
+   "name": "Ultraviolet",
+   "where": "the second line, the hood and the implants"
+  },
+  {
+   "hex": "#FF6A1F",
+   "name": "Hazard orange",
+   "where": "the biohazard symbol"
+  },
+  {
+   "hex": "#F5C64A",
+   "name": "Code gold",
+   "where": "the stream from her hand"
+  },
+  {
+   "hex": "#FF6FA8",
+   "name": "Bloom pink",
+   "where": "the flowers"
+  }
+ ],
+ "relations": [
+  {
+   "type": "grows",
+   "from": "code-stream",
+   "to": "crystal-tree",
+   "note": "Her code does not crash a system; it grows a tree. Hacking as gardening."
+  },
+  {
+   "type": "roots",
+   "from": "crystal-tree",
+   "to": "rooftop-garden",
+   "note": "The crystal tree roots in real soil among real flowers: the digital takes root in the living."
+  },
+  {
+   "type": "pairs",
+   "from": "the-hacker",
+   "to": "028/the-hacker",
+   "note": "The feminine version; №28 is the masculine. Same title, same biohazard, same golden stream: she makes a garden, he makes a gene."
+  },
+  {
+   "type": "recurs",
+   "from": "biohazard-hearts",
+   "to": [
+    "016/biohazard-hearts",
+    "016/biohazard-echoes"
+   ],
+   "note": "The love biohazard of №16, Memetic Virus, now the emblem of the counter-attack."
+  },
+  {
+   "type": "answers",
+   "from": "inscription",
+   "to": "007/source-line",
+   "note": "№7 said you are part of the source code. Here the source code acts: the source hacks back."
+  },
+  {
+   "type": "recurs",
+   "from": "the-hacker",
+   "to": "001/hooded-figure",
+   "note": "The hooded figure of №1, the memetic hacker, in action."
+  }
+ ],
+ "reading": [
+  "The source hacks back. In №7 the artist said you are part of the simulation's source code; here the source code stops being written and starts writing.",
+  "Of the two versions, this one is the garden. The woman is calm and precise, the tree she grows is crystal and blossom at once, and the city is kept at the edges: reality rewritten as a rooftop garden in the middle of the machine.",
+  "Above the figure hangs the collection's love biohazard from №16, Memetic Virus: the counter-attack is contagious, and the contagion is love.",
+  "The artist made the picture twice, feminine and masculine, which makes the pair a small study in how one prompt splits: the same title, the same symbol, the same golden stream, and two different worlds."
+ ],
+ "critique": [
+  "The tree is the best thing here: crystal, light and flower in one form, a real invention.",
+  "The figure is styled like a game character, with a holster that the picture does not need.",
+  "The title is long and the outline font hard to read; the image already says it."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Code becoming nature, in one gesture."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A cosmology of hacking as gardening."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Calm wonder, quietly determined."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Clear message, little to dispute."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What would you rewrite?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The hacker as a gardener sticks."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Glowing, but held, not frantic."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "A clear call to create rather than destroy."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Rich, coherent and well composed."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: lose the holster and the flying cars, and let the tree grow taller than the title, so the picture ends on what she made, not on what she is."
+ }
+}

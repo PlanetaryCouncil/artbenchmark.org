@@ -1,0 +1,343 @@
+{
+ "id": "032",
+ "title": "Sex Is Cool But Have You Ever Fucked the System?",
+ "declared": "2026-12-20",
+ "declaration": "Specimen №32. A white rabbit rides a yellow submarine across a flooded checkerboard square in Paris, between Versailles-style facades, a domed palace and the Eiffel Tower, under a pink synthwave sun and falling green code, with green code cubes floating in the air and white chess pieces standing by. SEX IS COOL BUT HAVE YOU EVER FUCKED THE SYSTEM?",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1536,
+  "source_sha256": "224729591db349af3639fe4ddc95efea05111fe763c2a20c076cf34aed166f6f",
+  "source_format": "webp",
+  "alt": "A tall poster in an aged-print, retro collage style. Heavy cream capitals with black outlines: SEX IS COOL / BUT HAVE YOU EVER at the top, FUCKED THE / SYSTEM? at the bottom. In the middle a fluffy white rabbit sits on a shiny yellow toy-like submarine with round turquoise portholes, holding its handlebar, speeding across a black-and-white checkerboard floor that turns to splashing water. Behind: classical Parisian facades with balconies, a blue-domed palace, a colonnade and the Eiffel Tower, under a pink striped synthwave sun. Green code rains from the teal sky, dark cubes with green glyphs float in the air, and large white chess pieces, pawns and bishops, stand on the board."
+ },
+ "provenance": "Shared by the artist on 2026-12-20 in a batch of eight (№25 to №32). Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "white rabbit",
+  "yellow submarine",
+  "synthwave",
+  "Eiffel Tower",
+  "Versailles",
+  "sex is cool"
+ ],
+ "symbols": [
+  {
+   "id": "white-rabbit",
+   "name": "The white rabbit",
+   "family": "animal",
+   "box": [
+    35.2,
+    21.5,
+    33.2,
+    43.6
+   ],
+   "reads": "A fluffy white rabbit gripping the handlebar of a submarine.",
+   "role": "The guide, joyriding."
+  },
+  {
+   "id": "yellow-submarine",
+   "name": "The yellow submarine",
+   "family": "vehicle",
+   "box": [
+    15.6,
+    54.0,
+    71.3,
+    24.1
+   ],
+   "reads": "A shiny yellow toy-like submarine with turquoise portholes, splashing water.",
+   "role": "Play as a vehicle."
+  },
+  {
+   "id": "inscription",
+   "name": "The set-up",
+   "family": "inscription",
+   "box": [
+    14.6,
+    2.6,
+    71.3,
+    15.6
+   ],
+   "reads": "SEX IS COOL / BUT HAVE YOU EVER in outlined cream capitals.",
+   "role": "The meme formula."
+  },
+  {
+   "id": "inscription-bottom",
+   "name": "The punchline",
+   "family": "inscription",
+   "box": [
+    13.7,
+    82.0,
+    70.3,
+    17.6
+   ],
+   "reads": "FUCKED THE / SYSTEM? in outlined cream capitals.",
+   "role": "The provocation."
+  },
+  {
+   "id": "synthwave-sun",
+   "name": "The synthwave sun",
+   "family": "sun",
+   "box": [
+    27.3,
+    18.2,
+    46.9,
+    20.8
+   ],
+   "reads": "A pink sun striped with horizontal bands.",
+   "role": "Retro-future nostalgia."
+  },
+  {
+   "id": "eiffel-tower",
+   "name": "The Eiffel Tower",
+   "family": "architecture",
+   "box": [
+    58.6,
+    22.8,
+    15.6,
+    28.0
+   ],
+   "reads": "The Eiffel Tower in front of the sun.",
+   "role": "Paris as a game level."
+  },
+  {
+   "id": "the-dome",
+   "name": "The domed palace",
+   "family": "architecture",
+   "box": [
+    10.7,
+    24.7,
+    28.3,
+    26.0
+   ],
+   "reads": "A classical palace with a blue dome among Parisian facades.",
+   "role": "The old order, in stone."
+  },
+  {
+   "id": "code-cubes",
+   "name": "The code cubes",
+   "family": "geometry",
+   "box": [
+    8.8,
+    24.1,
+    81.1,
+    35.8
+   ],
+   "reads": "Dark cubes with glowing green glyphs floating in the air.",
+   "role": "The system's blocks, adrift."
+  },
+  {
+   "id": "chess-pieces",
+   "name": "The chess pieces",
+   "family": "object",
+   "box": [
+    0.0,
+    55.3,
+    100.0,
+    29.9
+   ],
+   "reads": "Large white pawns and bishops standing on the board.",
+   "role": "The players who stay on their squares."
+  },
+  {
+   "id": "checker-floor",
+   "name": "The flooded board",
+   "family": "grid",
+   "box": [
+    0.0,
+    68.4,
+    100.0,
+    31.6
+   ],
+   "reads": "A black-and-white checkerboard floor turning to water under the submarine.",
+   "role": "The rules, dissolving."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code rain",
+   "family": "code",
+   "box": [
+    0.0,
+    0.0,
+    100.0,
+    18.2
+   ],
+   "reads": "Green code falling from a teal sky.",
+   "role": "The system overhead."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#2FB8B0",
+   "name": "Matrix teal",
+   "where": "the sky and the code"
+  },
+  {
+   "hex": "#F2D21E",
+   "name": "Submarine yellow",
+   "where": "the submarine"
+  },
+  {
+   "hex": "#FF5FA8",
+   "name": "Synthwave pink",
+   "where": "the sun"
+  },
+  {
+   "hex": "#F7F1E6",
+   "name": "Rabbit white",
+   "where": "the rabbit and the chess pieces"
+  },
+  {
+   "hex": "#C49B6A",
+   "name": "Paris stone",
+   "where": "the facades"
+  },
+  {
+   "hex": "#1A1A1A",
+   "name": "Checker black",
+   "where": "the board and the outlines"
+  }
+ ],
+ "relations": [
+  {
+   "type": "rides",
+   "from": "white-rabbit",
+   "to": "yellow-submarine",
+   "note": "The white rabbit no longer runs down the hole; it drives a yellow submarine across the board. The guide is joyriding."
+  },
+  {
+   "type": "floods",
+   "from": "yellow-submarine",
+   "to": "checker-floor",
+   "note": "The submarine turns the chessboard to water: the game's floor is flooded, its rules dissolved."
+  },
+  {
+   "type": "ignores",
+   "from": "white-rabbit",
+   "to": "chess-pieces",
+   "note": "The pawns and bishops stand on their squares; the rabbit moves on no square at all."
+  },
+  {
+   "type": "sets-up",
+   "from": "inscription",
+   "to": "inscription-bottom",
+   "note": "A two-line joke: the set-up at the top, the punchline at the bottom, the rabbit between them as the answer."
+  },
+  {
+   "type": "frames",
+   "from": "synthwave-sun",
+   "to": "eiffel-tower",
+   "note": "A synthwave sun behind the Eiffel Tower: 1980s nostalgia over 1880s iron, Paris as a level in a retro game."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "001/white-rabbit",
+    "008/white-rabbit",
+    "012/white-rabbit",
+    "015/white-rabbit",
+    "025/rabbit-speaker"
+   ],
+   "note": "The collection's white rabbit, at its most playful."
+  },
+  {
+   "type": "recurs",
+   "from": "checker-floor",
+   "to": "009/checker-floor",
+   "note": "№9's office floor was a checkerboard; here the board is flooded."
+  },
+  {
+   "type": "answers",
+   "from": "inscription-bottom",
+   "to": [
+    "011/system-wins",
+    "011/system-toxic"
+   ],
+   "note": "№11 said the system always wins. №32 asks if you have ever fucked it."
+  },
+  {
+   "type": "recurs",
+   "from": "code-cubes",
+   "to": [
+    "022/floating-cubes",
+    "017/wire-cubes"
+   ],
+   "note": "The floating cubes of №17 and №22, here with code glowing inside."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "007/code-rain",
+    "029/code-rain"
+   ],
+   "note": "The code rain, over Paris."
+  }
+ ],
+ "reading": [
+  "The most quotable title in the collection, and the most joyful picture. A white rabbit rides a yellow submarine across a flooded chessboard in Paris, under a synthwave sun.",
+  "The joke is a familiar internet formula ('X is cool, but have you ever…'), filled with a provocation. The rabbit is the answer: this is what fucking the system looks like. Not anger, but play. You don't fight the chessboard; you flood it and drive a submarine across it.",
+  "Every element is a borrowed culture remixed: the Beatles' yellow submarine, the Matrix's code, the 1980s synthwave sun, Versailles stone, the Eiffel Tower, chess. The collage itself is the hack: nothing belongs together, and it works.",
+  "In the collection it answers №11, System Is a Game, System Is Toxic, System Always Wins. The rabbit doesn't win the game. It just leaves the board, laughing."
+ ],
+ "critique": [
+  "A great title and a great central image; the rabbit on the submarine is instantly memorable.",
+  "The background is crowded with props (cubes, pawns, code); the picture would hold without half of them.",
+  "The aged-print texture gives it a poster-shop warmth that suits the joke."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "The system as a chessboard you can flood."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A whole stance on rebellion, as play, in one rider."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Laughter, and a rush of mischief."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "The title starts arguments on its own."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What would fucking the system look like for you?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "Rebellion as joy rather than rage."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Bright, loud, moving."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "Go play on the board."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "A memorable central image in a warm retro finish."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: clear the props, keep the rabbit, the submarine, the flooded board and the two lines, so the joke hits with nothing in its way."
+ }
+}
