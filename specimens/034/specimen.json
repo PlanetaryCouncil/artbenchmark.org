@@ -1,0 +1,332 @@
+{
+ "id": "034",
+ "title": "AI Detection Olympics (Possibly Not Slop)",
+ "declared": "2026-12-21",
+ "declaration": "Specimen №34. A smug young man in a purple hoodie stands on the gold podium with a medal reading CAPTAIN OBVIOUS, saying “I've made it.”, while behind him a colossal smiling AI made of glowing wireframe, with octopus tentacles and a galaxy pouring from its open head, flexes and pats his shoulders. AI DETECTION OLYMPICS. CONGRATS BRO. Signed Marsita the Ultra. The artist adds “slop” to the title for search engines: possibly not slop.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "5c1205d8853be38f7f3c1bf4180b88cc5ac7dd25f935748e3e79d1fdda4950ba",
+  "source_format": "webp",
+  "alt": "A square neon poster on black. Title at the top in glossy pink-violet italic capitals: AI DETECTION OLYMPICS. On the left, a young man with curly brown hair, eyes closed in satisfaction, hands on hips, in a purple hoodie, black jeans and sneakers, stands on a glowing gold first-place podium marked 1. Around his neck hangs a gold medal on a purple ribbon engraved CAPTAIN OBVIOUS. His speech bubble says: I've made it. Behind him towers a giant, hugely muscular humanoid made of glowing blue wireframe mesh, with a calm smiling face, a swirl of galaxy and stars rising from its open head like hair, eight curling tentacles, and two arms flexing biceps overhead while two more hands rest on the man's shoulders. A neon grid floor recedes behind. Small text at right: MARSITA THE ULTRA. At the bottom in huge white italic capitals: CONGRATS BRO."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-21. The bracket in the title is the artist's: slop, for search engines. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "AI Detection Olympics",
+  "AI slop",
+  "possibly not slop",
+  "Captain Obvious",
+  "congrats bro"
+ ],
+ "symbols": [
+  {
+   "id": "the-winner",
+   "name": "The champion",
+   "family": "figure",
+   "box": [
+    13.6,
+    31.1,
+    24.7,
+    45.5
+   ],
+   "reads": "A young man in a purple hoodie, black jeans and sneakers, eyes closed, smug, hands on hips.",
+   "role": "The AI detector, triumphant."
+  },
+  {
+   "id": "gold-medal",
+   "name": "Captain Obvious",
+   "family": "medal",
+   "box": [
+    23.9,
+    43.9,
+    10.0,
+    11.2
+   ],
+   "reads": "A gold medal on a purple ribbon engraved CAPTAIN OBVIOUS.",
+   "role": "The prize: for noticing the obvious."
+  },
+  {
+   "id": "speech-bubble",
+   "name": "I've made it",
+   "family": "speech",
+   "box": [
+    23.1,
+    18.3,
+    24.7,
+    9.6
+   ],
+   "reads": "A speech bubble: I've made it.",
+   "role": "His victory speech."
+  },
+  {
+   "id": "the-giant",
+   "name": "The giant AI",
+   "family": "creature",
+   "box": [
+    6.4,
+    11.2,
+    90.1,
+    76.6
+   ],
+   "reads": "A colossal muscular humanoid of glowing blue wireframe, smiling, with tentacles and four arms.",
+   "role": "The thing detected: huge, unhidden, amused."
+  },
+  {
+   "id": "cosmic-head",
+   "name": "The cosmic head",
+   "family": "brain",
+   "box": [
+    48.2,
+    15.6,
+    21.1,
+    17.9
+   ],
+   "reads": "The AI's smiling face, a galaxy of stars rising from its open head.",
+   "role": "A mind bigger than the contest."
+  },
+  {
+   "id": "patting-hands",
+   "name": "The patting hands",
+   "family": "hand",
+   "box": [
+    18.3,
+    37.5,
+    18.3,
+    8.0
+   ],
+   "reads": "Two blue wireframe hands resting on the man's shoulders.",
+   "role": "Congratulations from the defeated, who isn't."
+  },
+  {
+   "id": "the-flex",
+   "name": "The flex",
+   "family": "body",
+   "box": [
+    12.0,
+    12.0,
+    84.5,
+    18.3
+   ],
+   "reads": "Two giant arms flexing biceps above the scene, tentacles curling around them.",
+   "role": "Strength on display, not concealed."
+  },
+  {
+   "id": "podium",
+   "name": "The podium",
+   "family": "object",
+   "box": [
+    7.2,
+    75.0,
+    47.8,
+    12.8
+   ],
+   "reads": "A glowing gold first-place podium marked 1, with purple second and third steps.",
+   "role": "First place in an empty event."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    22.3,
+    0.0,
+    54.2,
+    15.6
+   ],
+   "reads": "AI DETECTION OLYMPICS in glossy pink-violet italic capitals.",
+   "role": "The sport, named."
+  },
+  {
+   "id": "congrats",
+   "name": "Congrats bro",
+   "family": "inscription",
+   "box": [
+    0.0,
+    88.5,
+    100.0,
+    11.5
+   ],
+   "reads": "CONGRATS BRO in huge white italic capitals.",
+   "role": "The sarcastic ceremony."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    84.5,
+    84.5,
+    14.8,
+    3.0
+   ],
+   "reads": "MARSITA THE ULTRA in small capitals.",
+   "role": "Signed."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#05060C",
+   "name": "Stage black",
+   "where": "the background"
+  },
+  {
+   "hex": "#3FB8FF",
+   "name": "Mesh blue",
+   "where": "the giant AI"
+  },
+  {
+   "hex": "#E58CFF",
+   "name": "Olympic violet",
+   "where": "the title"
+  },
+  {
+   "hex": "#6A2BA6",
+   "name": "Hoodie purple",
+   "where": "the hoodie and the ribbon"
+  },
+  {
+   "hex": "#F2B71E",
+   "name": "Podium gold",
+   "where": "the podium and the medal"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Bro white",
+   "where": "CONGRATS BRO and the bubble"
+  }
+ ],
+ "relations": [
+  {
+   "type": "awards",
+   "from": "gold-medal",
+   "to": "the-winner",
+   "note": "The prize for detecting AI in openly AI-made art: Captain Obvious. Gold, first place."
+  },
+  {
+   "type": "pats",
+   "from": "patting-hands",
+   "to": "the-winner",
+   "note": "The AI he has 'detected' stands right behind him and pats him on the shoulders, smiling, like a coach with a child."
+  },
+  {
+   "type": "dwarfs",
+   "from": "the-giant",
+   "to": "the-winner",
+   "note": "He is proud on a podium; it is ten times his size and flexing. The scale is the argument: the thing he caught is not hiding."
+  },
+  {
+   "type": "claims",
+   "from": "speech-bubble",
+   "to": "the-winner",
+   "note": "I've made it. The only person in the picture who thinks he has won something."
+  },
+  {
+   "type": "concludes",
+   "from": "congrats",
+   "to": "gold-medal",
+   "note": "The bottom line delivers the medal ceremony in two words, with every ounce of sarcasm."
+  },
+  {
+   "type": "echoes",
+   "from": "the-winner",
+   "to": "019/the-artist",
+   "note": "№19's artist shrugged at the people telling him to learn art; here one of them gets a medal. Same hoodie, opposite side."
+  },
+  {
+   "type": "echoes",
+   "from": "cosmic-head",
+   "to": "033/mind-burst",
+   "note": "The open head pouring light from №33, the Cultural Multiversity, now on the AI itself."
+  },
+  {
+   "type": "echoes",
+   "from": "the-giant",
+   "to": "009/octopus-executive",
+   "note": "The tentacles of №9's octopus executive, on an AI the size of a building."
+  },
+  {
+   "type": "echoes",
+   "from": "speech-bubble",
+   "to": [
+    "006/speech-bubble",
+    "019/speech-bubble"
+   ],
+   "note": "The speech bubble as the collection's voice of the other side: №6's 'I don't understand art', №19's reply, and now this."
+  },
+  {
+   "type": "answers",
+   "from": "inscription",
+   "to": "023/headline",
+   "note": "№23 had to label itself satire; №34 labels itself slop, for search engines. Both labels are part of the joke."
+  }
+ ],
+ "reading": [
+  "A medal ceremony for the most pointless sport of the decade. The champion of the AI Detection Olympics stands on the gold podium, eyes closed with pride, wearing a medal that says CAPTAIN OBVIOUS. He has spotted that AI art was made with AI.",
+  "Behind him is the thing he detected: a colossal, smiling AI built of wireframe, with tentacles, a galaxy for a brain and arms flexing overhead. It doesn't mind being caught. It pats him on the shoulders like a proud uncle.",
+  "That is the joke and the argument. Detection is not a victory when the thing never hid. The question that matters, what the picture says, is left unasked while the detector collects his medal.",
+  "The artist's title bracket, (Possibly Not Slop), adds a second layer. The word slop, the internet's label for AI images, goes in for search engines; 'possibly not' goes in as a dare. The picture invites the very test it mocks.",
+  "In the collection it sits with №19's career guide and №24's Department of Inadequate Satire: the artist answering his critics, never angrily, always with a grin and a bigger picture behind them."
+ ],
+ "critique": [
+  "The best composition of the satirical set: one small figure, one giant, one medal, two lines of text. It reads instantly.",
+  "The giant is magnificent; its gentle smile is what makes it funny rather than threatening.",
+  "The bodybuilder exaggeration is a little too much; the four arms and eight tentacles crowd the edges.",
+  "The medal text is small; CAPTAIN OBVIOUS is the punchline and could be larger."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The absurdity of 'detecting' what never hid, made visible by scale."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "The whole AI-art detection culture in one podium."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Laughter, with a pinch of pity for the champion."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "It will start the argument it mocks."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What do you actually look for in a picture?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "After it, 'that's AI' sounds like a medal-winning observation."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Neon, scale and swagger."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Mostly to laugh, and to stop playing the game."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clear, bold composition with a superb giant."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make CAPTAIN OBVIOUS readable from across the room, and trim the giant to two arms, so the eye goes podium, medal, giant, punchline, in that order."
+ }
+}
