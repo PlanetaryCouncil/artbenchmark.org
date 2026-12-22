@@ -1,0 +1,326 @@
+{
+ "id": "044",
+ "title": "I Treat Everyone Equally",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №44. Satire. A five-panel comic. A man in a red blazer, eyes closed, hand raised, declares: “I'm not antisemitic, Islamophobic or antichristian. I treat everyone equally.” In three panels he points at a rabbi, an imam and a priest in turn: “Arsehole.” “Arsehole.” “Arsehole.” Each smiles serenely. In the last panel he points at the Buddha, meditating under the bodhi tree in a halo of gold: “And you're an arsehole too.” The artist's note: antisemitic, Islamophobic, antichristian; he guesses there are not many antichristians in Europe, because Europe is majority-ish Christian.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1122,
+  "height": 1402,
+  "source_sha256": "1bd268abc6a13b7dedc4b55b7aefdf699e1933116bc653e06569c62df25806bb",
+  "source_format": "webp",
+  "alt": "A tall vintage-style comic page in red, cream, black and gold with rough ink and halftone. Top panel: on a red sunburst, a florid man with swept-back hair, eyes closed and chin up, in a red blazer with a pocket square, one hand raised theatrically; his bubble says: I'M NOT ANTISEMITIC, ISLAMOPHOBIC OR ANTICHRISTIAN. I TREAT EVERYONE EQUALLY. Middle row, three panels: a red-sleeved hand points at a bearded rabbi in a kippah, glasses and prayer shawl; at a bearded imam in a white cap and robe; and at a priest in a clerical collar. Each panel's bubble says: ARSEHOLE. Each man smiles calmly. Bottom panel: the man points with his whole arm at a golden Buddha meditating cross-legged in an orange robe under a bodhi tree with heart-shaped golden leaves, inside a yellow halo; his bubble: AND YOU'RE AN ARSEHOLE TOO."
+ },
+ "provenance": "Shared by the artist on 2026-12-22. Satire. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "antisemitic",
+  "Islamophobic",
+  "antichristian",
+  "I treat everyone equally",
+  "satire"
+ ],
+ "symbols": [
+  {
+   "id": "the-speaker",
+   "name": "The man in the red blazer",
+   "family": "figure",
+   "box": [
+    0.0,
+    0.0,
+    53.5,
+    32.5
+   ],
+   "reads": "A florid man with swept-back hair, eyes closed, chin raised, hand lifted, in a red blazer.",
+   "role": "The equal-opportunity offender."
+  },
+  {
+   "id": "equality-bubble",
+   "name": "The disclaimer",
+   "family": "speech",
+   "box": [
+    40.1,
+    0.7,
+    59.0,
+    31.0
+   ],
+   "reads": "I'M NOT ANTISEMITIC, ISLAMOPHOBIC OR ANTICHRISTIAN. I TREAT EVERYONE EQUALLY.",
+   "role": "The claim, before the proof."
+  },
+  {
+   "id": "arsehole-bubbles",
+   "name": "Arsehole ×3",
+   "family": "speech",
+   "box": [
+    0.9,
+    33.5,
+    98.2,
+    6.8
+   ],
+   "reads": "Three identical bubbles: ARSEHOLE.",
+   "role": "Equality, in one word."
+  },
+  {
+   "id": "panel-rabbi",
+   "name": "The rabbi",
+   "family": "figure",
+   "box": [
+    0.9,
+    33.5,
+    32.3,
+    28.4
+   ],
+   "reads": "A pointing finger and a smiling bearded rabbi in a kippah, glasses and prayer shawl.",
+   "role": "First target, unbothered."
+  },
+  {
+   "id": "panel-imam",
+   "name": "The imam",
+   "family": "figure",
+   "box": [
+    33.9,
+    33.5,
+    32.3,
+    28.4
+   ],
+   "reads": "A pointing finger and a smiling bearded imam in a white cap and robe.",
+   "role": "Second target, unbothered."
+  },
+  {
+   "id": "panel-priest",
+   "name": "The priest",
+   "family": "figure",
+   "box": [
+    66.8,
+    33.5,
+    32.3,
+    28.4
+   ],
+   "reads": "A pointing finger and a smiling priest in a clerical collar.",
+   "role": "Third target, unbothered."
+  },
+  {
+   "id": "final-bubble",
+   "name": "You too",
+   "family": "speech",
+   "box": [
+    14.3,
+    64.2,
+    36.1,
+    15.1
+   ],
+   "reads": "AND YOU'RE AN ARSEHOLE TOO.",
+   "role": "The escalation past his own list."
+  },
+  {
+   "id": "final-point",
+   "name": "The pointing arm",
+   "family": "gesture",
+   "box": [
+    3.6,
+    78.1,
+    53.5,
+    11.8
+   ],
+   "reads": "The man's whole arm stretched out, finger pointing at the Buddha.",
+   "role": "Accusation, at full length."
+  },
+  {
+   "id": "the-buddha",
+   "name": "The Buddha",
+   "family": "figure",
+   "box": [
+    53.5,
+    70.3,
+    32.5,
+    28.5
+   ],
+   "reads": "A golden Buddha meditating cross-legged in a saffron robe, eyes closed, in a yellow halo.",
+   "role": "The one no insult can reach."
+  },
+  {
+   "id": "bodhi-tree",
+   "name": "The bodhi tree",
+   "family": "plant",
+   "box": [
+    49.9,
+    62.8,
+    49.2,
+    36.7
+   ],
+   "reads": "A tree with heart-shaped golden leaves and twisting roots.",
+   "role": "The tree of awakening, unmoved."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#D9311F",
+   "name": "Blazer red",
+   "where": "the man's jacket and the first panel"
+  },
+  {
+   "hex": "#F4E6C8",
+   "name": "Newsprint cream",
+   "where": "the panels and the bubbles"
+  },
+  {
+   "hex": "#1A1A1A",
+   "name": "Ink black",
+   "where": "the lines and the lettering"
+  },
+  {
+   "hex": "#F2B630",
+   "name": "Bodhi gold",
+   "where": "the halo and the leaves"
+  },
+  {
+   "hex": "#E8A21E",
+   "name": "Robe saffron",
+   "where": "the Buddha's robe"
+  },
+  {
+   "hex": "#7A4A2A",
+   "name": "Tree brown",
+   "where": "the bodhi tree"
+  }
+ ],
+ "relations": [
+  {
+   "type": "contradicts",
+   "from": "equality-bubble",
+   "to": "arsehole-bubbles",
+   "note": "The claim of equality is kept to the letter: everyone gets exactly the same insult. Equality, achieved."
+  },
+  {
+   "type": "lines-up",
+   "from": "panel-rabbi",
+   "to": [
+    "panel-imam",
+    "panel-priest"
+   ],
+   "note": "Three panels, three faiths, one word: the repetition is the joke's rhythm."
+  },
+  {
+   "type": "smiles",
+   "from": "panel-rabbi",
+   "to": [
+    "panel-imam",
+    "panel-priest",
+    "the-buddha"
+   ],
+   "note": "Every target smiles. The insults land on no one; the only person diminished is the man pointing."
+  },
+  {
+   "type": "escalates",
+   "from": "final-bubble",
+   "to": "the-buddha",
+   "note": "The last panel goes past the list he named: not even Buddhists were in his disclaimer. Equality, extended to the most peaceful man in the room."
+  },
+  {
+   "type": "ignores",
+   "from": "the-buddha",
+   "to": "final-bubble",
+   "note": "The Buddha does not open his eyes. It is the punchline's punchline: the insult has nothing to hold on to."
+  },
+  {
+   "type": "mirrors",
+   "from": "the-speaker",
+   "to": "equality-bubble",
+   "note": "Eyes closed while claiming fairness: he is not looking at anyone he is talking about."
+  },
+  {
+   "type": "echoes",
+   "from": "the-buddha",
+   "to": [
+    "018/marsita",
+    "017/cosmic-body"
+   ],
+   "note": "The seated meditator of №17 and №18, here as the one figure no insult can reach."
+  },
+  {
+   "type": "recurs",
+   "from": "the-speaker",
+   "to": [
+    "040/speech-bubble",
+    "035/surgeon-bubble"
+   ],
+   "note": "The satire section's loud men: the plea of №40 and the threat of №35, now a disclaimer."
+  },
+  {
+   "type": "contrasts",
+   "from": "the-buddha",
+   "to": "038/the-faces",
+   "note": "№38 imagined empathy through multiple perspectives; №44 shows equality without any."
+  }
+ ],
+ "reading": [
+  "A disclaimer, taken literally. The man in the red blazer swears he is not antisemitic, Islamophobic or antichristian, he treats everyone equally, and then proves it: he calls the rabbi, the imam and the priest an arsehole, one after another.",
+  "The joke has two edges. It mocks the 'equal-opportunity offender', the person who thinks being rude to all groups is the same as respecting them. And it mocks the disclaimer itself, the 'I'm not X, but…' that always comes before the X.",
+  "Then the last panel goes further than his own list: the Buddha, under the bodhi tree, who was not in the disclaimer at all. And you're an arsehole too. The Buddha doesn't open his eyes. That is the real punchline: every target smiles, and the only person the word lands on is the one saying it.",
+  "The artist notes the odd one out in the list: antichristian. Antisemitism and Islamophobia are everyday words; 'antichristian' is rarely used, perhaps because in Europe, which is majority-ish Christian, a prejudice against the majority is seldom named. The man lists all three anyway, as if they were equally common, which is its own small joke about balance.",
+  "In the satire section it is the lightest piece, and the most universal: no state, no law, just a man who thinks treating everyone the same way is the same as treating them well."
+ ],
+ "critique": [
+  "Classic comic structure: set-up, three repetitions, escalation. It works the first time and every time.",
+  "The serene faces of the targets are the best choice in it; an angry rabbi or imam would have made it a different, uglier joke.",
+  "The vintage halftone style suits a joke that is basically a music-hall routine.",
+  "Some readers will see only the insult; the satire depends on noticing who smiles and who doesn't."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "The emptiness of 'I'm not X, but' made visible."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A whole stance on tolerance and its fakes in five panels."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Laughter, and a nod at the Buddha."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Is offending everyone equally a kind of fairness?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Who is the joke really on?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The serene targets turn the insult around."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Punchy comic rhythm."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 5,
+    "why": "Mostly to laugh."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Confident vintage comic drawing."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let the last panel show one small consequence, a single golden leaf falling on the man's head, so the Buddha answers without moving."
+ },
+ "sections": [
+  "satire"
+ ]
+}
