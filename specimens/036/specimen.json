@@ -1,0 +1,343 @@
+{
+ "id": "036",
+ "title": "Inspectorate of Satire: AI-Slop Disclaimer",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №36. Satire. A pink flamingo officer in a navy police uniform and aviator sunglasses, with INSPECTOR OF SATIRE badges on cap and chest, points a wing at an official notice: AI-SLOP DISCLAIMER. “It is my idea, my concept, my discussions. AI generated an image that is not super perfect, but it is good enough for sharing as a draft. Explicit disclaimer: this is AI slop.” Headed INSPECTORATE OF SATIRE.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1672,
+  "height": 941,
+  "source_sha256": "0e6989b419cf1eb9b187517e81e6b95a361e71c1bc0e3425cab7d30854d8f896",
+  "source_format": "webp",
+  "alt": "A wide image on aged cream paper with a thin double border. On the left, a pink flamingo stands like a police officer in a navy uniform with gold buttons, white shirt and black tie, a peaked cap with a gold badge reading INSPECTOR OF SATIRE and a matching badge on the chest; it wears black aviator sunglasses, frowns, rests one wing on its hip and points the other wing at a notice. At the top right, under a small crest with a pink feather between laurels and two stars, the heading INSPECTORATE OF SATIRE in heavy navy capitals. Below, a rounded speech-panel outlined in navy: AI-SLOP DISCLAIMER in red capitals, then in navy: It is my idea, my concept, my discussions. AI generated an image that is not super perfect, but it is good enough for sharing as a draft. And in red: Explicit disclaimer: this is AI slop."
+ },
+ "provenance": "Shared by the artist on 2026-12-22. Satire, and also the artist's actual disclosure of how the work is made. Issued under the name of the Inspectorate of Satire. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Inspectorate of Satire",
+  "AI slop",
+  "AI-slop disclaimer",
+  "my idea, my concept"
+ ],
+ "symbols": [
+  {
+   "id": "flamingo-inspector",
+   "name": "The inspector",
+   "family": "figure",
+   "box": [
+    0.0,
+    3.2,
+    47.2,
+    96.8
+   ],
+   "reads": "A pink flamingo in a navy police uniform, peaked cap and aviator sunglasses, one wing on the hip, the other pointing.",
+   "role": "The Inspectorate's officer: satire, policing itself."
+  },
+  {
+   "id": "sunglasses",
+   "name": "The aviators",
+   "family": "object",
+   "box": [
+    16.7,
+    23.9,
+    14.1,
+    11.7
+   ],
+   "reads": "Black aviator sunglasses under a frowning brow.",
+   "role": "Authority, worn on the face."
+  },
+  {
+   "id": "cap-badge",
+   "name": "The cap badge",
+   "family": "badge",
+   "box": [
+    19.1,
+    4.8,
+    7.5,
+    12.8
+   ],
+   "reads": "A gold shield badge on the cap: INSPECTOR OF SATIRE.",
+   "role": "Rank."
+  },
+  {
+   "id": "chest-badge",
+   "name": "The chest badge",
+   "family": "badge",
+   "box": [
+    27.2,
+    69.6,
+    6.6,
+    13.8
+   ],
+   "reads": "A matching gold badge on the chest: INSPECTOR OF SATIRE.",
+   "role": "Rank, again."
+  },
+  {
+   "id": "pointing-wing",
+   "name": "The pointing wing",
+   "family": "gesture",
+   "box": [
+    33.5,
+    44.6,
+    13.8,
+    15.4
+   ],
+   "reads": "A feathered wing pointing at the notice like a finger.",
+   "role": "Look here: the law."
+  },
+  {
+   "id": "inscription",
+   "name": "Inspectorate of Satire",
+   "family": "inscription",
+   "box": [
+    33.5,
+    3.2,
+    62.2,
+    22.8
+   ],
+   "reads": "INSPECTORATE OF SATIRE in heavy navy capitals under a small crest.",
+   "role": "The issuing authority."
+  },
+  {
+   "id": "crest",
+   "name": "The crest",
+   "family": "heraldry",
+   "box": [
+    59.2,
+    2.7,
+    8.7,
+    9.6
+   ],
+   "reads": "A navy shield with a pink feather between laurels and two stars.",
+   "role": "The satirist's quill, as heraldry."
+  },
+  {
+   "id": "disclaimer-panel",
+   "name": "The notice",
+   "family": "panel",
+   "box": [
+    43.1,
+    28.7,
+    52.6,
+    62.7
+   ],
+   "reads": "A rounded notice outlined in navy, shaped like a speech bubble from the inspector.",
+   "role": "The official statement."
+  },
+  {
+   "id": "disclaimer-heading",
+   "name": "AI-slop disclaimer",
+   "family": "inscription",
+   "box": [
+    48.4,
+    31.9,
+    41.9,
+    10.6
+   ],
+   "reads": "AI-SLOP DISCLAIMER in red capitals.",
+   "role": "The heading."
+  },
+  {
+   "id": "authorship-line",
+   "name": "My idea",
+   "family": "inscription",
+   "box": [
+    48.4,
+    49.4,
+    45.5,
+    6.4
+   ],
+   "reads": "It is my idea, my concept, my discussions.",
+   "role": "The artist's share."
+  },
+  {
+   "id": "draft-line",
+   "name": "Good enough for a draft",
+   "family": "inscription",
+   "box": [
+    48.4,
+    57.9,
+    39.5,
+    19.1
+   ],
+   "reads": "AI generated an image that is not super perfect, but it is good enough for sharing as a draft.",
+   "role": "The AI's share, honestly rated."
+  },
+  {
+   "id": "slop-line",
+   "name": "This is AI slop",
+   "family": "inscription",
+   "box": [
+    48.4,
+    79.2,
+    41.3,
+    9.6
+   ],
+   "reads": "Explicit disclaimer: this is AI slop.",
+   "role": "The confession that disarms the accusation."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#F1E2C6",
+   "name": "Notice cream",
+   "where": "the paper"
+  },
+  {
+   "hex": "#1E2A44",
+   "name": "Uniform navy",
+   "where": "the uniform, the title and the text"
+  },
+  {
+   "hex": "#EE7C97",
+   "name": "Flamingo pink",
+   "where": "the inspector"
+  },
+  {
+   "hex": "#C9425E",
+   "name": "Stamp red",
+   "where": "AI-SLOP DISCLAIMER and the last line"
+  },
+  {
+   "hex": "#D9A93A",
+   "name": "Badge gold",
+   "where": "the badges and the buttons"
+  },
+  {
+   "hex": "#111111",
+   "name": "Aviator black",
+   "where": "the sunglasses and the beak tip"
+  }
+ ],
+ "relations": [
+  {
+   "type": "enforces",
+   "from": "flamingo-inspector",
+   "to": "disclaimer-panel",
+   "note": "The officer points at the notice like a traffic cop at a sign: the disclaimer is the law, and he enforces it."
+  },
+  {
+   "type": "divides",
+   "from": "authorship-line",
+   "to": "draft-line",
+   "note": "The credits, honestly split: the idea, the concept and the discussions are the artist's; the image is the AI's, and 'not super perfect'."
+  },
+  {
+   "type": "confesses",
+   "from": "slop-line",
+   "to": "disclaimer-heading",
+   "note": "The last line says the word everyone else uses as an accusation, in red, as a self-declaration. Nothing left to detect."
+  },
+  {
+   "type": "badges",
+   "from": "cap-badge",
+   "to": "chest-badge",
+   "note": "Two badges, in case there was any doubt about his authority."
+  },
+  {
+   "type": "staffs",
+   "from": "flamingo-inspector",
+   "to": "019/inspectorate-seal",
+   "note": "№19 founded the Inspectorate of Satire as a plaque. Now it has an officer in uniform."
+  },
+  {
+   "type": "recurs",
+   "from": "flamingo-inspector",
+   "to": [
+    "019/flamingo",
+    "024/the-flamingo",
+    "035/flamingo-judge",
+    "035/flamingo-surgeon"
+   ],
+   "note": "The flamingo's career: graduate (№19), coat of arms (№24), judge and surgeon (№35), and now police."
+  },
+  {
+   "type": "answers",
+   "from": "slop-line",
+   "to": "034/inscription",
+   "note": "№34 said possibly not slop. The Inspectorate rules: explicitly slop. The champion of the AI Detection Olympics is out of a job."
+  },
+  {
+   "type": "echoes",
+   "from": "authorship-line",
+   "to": "033/manifesto",
+   "note": "№33 described the artist's energy; №36 describes the division of labour behind it."
+  },
+  {
+   "type": "recurs",
+   "from": "crest",
+   "to": "024/the-shield",
+   "note": "Another crest for the satire bureaucracy, this one with a pink feather: the quill of the satirist."
+  }
+ ],
+ "reading": [
+  "The Inspectorate of Satire, founded as a plaque at the bottom of №19, now sends an officer. A flamingo in uniform and aviators points at an official notice, and the notice is a disclaimer about the artist's own work.",
+  "It is the most honest text in the collection. The artist states the split plainly: the idea, the concept and the discussions are his; the image is generated by AI, 'not super perfect, but good enough for sharing as a draft.' Then, in red: Explicit disclaimer: this is AI slop.",
+  "That is the satire and the strategy at once. 'Slop' is the word critics throw at AI images; here the artist stamps it on himself, officially, so there is nothing left to throw. It disarms the AI Detection Olympics of №34: no detection needed, it's declared.",
+  "And it is the method of this whole site in one sentence. The works are drafts of ideas, shared fast; what the benchmark takes apart is the idea, the symbols and their relations, not the brushwork.",
+  "The flamingo's career keeps advancing: from a mascot peeking into a plaque (№19), to heraldry (№24), to judge and surgeon (№35), to inspector. The satire bureaucracy now has police."
+ ],
+ "critique": [
+  "Clean, legible and funny: a strong character, one notice, one gesture.",
+  "The flamingo is the best-drawn version yet: the frown above the aviators carries the whole tone.",
+  "It is more notice than picture; the right half is text, and it reads like a sign because it is one.",
+  "The disclaimer is sincere and the uniform is not; that mix of honesty and mockery is what makes it work."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The split between idea and execution in AI art, stated plainly."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A whole stance on authorship in three sentences and one cop."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A laugh, and respect for the honesty."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Is it slop if the artist says so? Is the idea the art?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "What part of a work is yours?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "'Slop' loses its sting once it is self-declared."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Calm and official by design."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Share your drafts, say what they are."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clean, well drawn, perfectly readable."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: put the notice on something absurd, a parking ticket on the Mona Lisa or a tag on one of the earlier specimens, so the disclaimer is enforced in a scene and not only posted."
+ },
+ "sections": [
+  "satire"
+ ]
+}

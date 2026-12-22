@@ -348,7 +348,7 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
         <p class="eyebrow">The collection · Satire · ${satireIds.length} works</p>
         <h1>Satire</h1>
         <p class="description">Satire is art, so it lives here with the rest, taken apart and scored like every other specimen. Every work on this page is satire: exaggeration, parody and mockery, not statements of fact, offers or threats. It has come to this: reality is now absurd enough that an artist has to label his own jokes. So, for the record, a pink flamingo does not chop off balls in a courtroom. True story.</p>
-        <p class="description">Issued, in order of founding, by the Joke Regulation Authority and its Inspectorate of Satire (№19), the Department of Public Information and Inadequate Satire (№24) and the Department of Sufficiently Inadequate Satire (№35).</p>
+        <p class="description">Issued, in order of founding, by the Joke Regulation Authority and its Inspectorate of Satire (№19), the Department of Public Information and Inadequate Satire (№24), the Department of Sufficiently Inadequate Satire (№35), the Inspectorate of Satire in person (№36) and the Slop Regulatoin Authority (№37), whose misspelling is intentional and part of the work.</p>
       </section>
       <section aria-labelledby="satire-title">
         <div class="figure-heading"><h2 id="satire-title">Satirical works</h2><span>newest first</span></div>

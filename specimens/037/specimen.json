@@ -1,0 +1,313 @@
+{
+ "id": "037",
+ "title": "Slop Regulation Authority",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №37. Satire. An official round seal in red, black and gold: an all-seeing eye in a glowing pyramid between golden laurels, CERTIFIED and VERIFIED between stars, and around the rim SLOP REGULATOIN AUTHORITY, THAT'S THE LAW. The misspelling of REGULATION is intentional and part of the work: the authority that regulates slop cannot spell its own name.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "c4baff1f1c6929a25c1083ac416180d3d3e3f6a89a3a90d8a5bccef9fdabbd98",
+  "source_format": "webp",
+  "alt": "A circular emblem on white, like an official seal. A black outer ring and a dark red band carry gold capitals: SLOP REGULATOIN AUTHORITY across the top (REGULATION misspelled as REGULATOIN) and THAT'S THE LAW across the bottom. On black side panels between gold stars: CERTIFIED on the left and VERIFIED on the right. In the centre, a gold-edged triangle glows on a red-orange sunburst, with a large realistic blue eye inside it, framed by two golden laurel branches."
+ },
+ "provenance": "Shared by the artist on 2026-12-22. Satire. The misspelling REGULATOIN is intentional, by the artist's statement, and part of the work. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Slop Regulation Authority",
+  "AI slop",
+  "that's the law",
+  "intentional typo"
+ ],
+ "symbols": [
+  {
+   "id": "the-seal",
+   "name": "The seal",
+   "family": "emblem",
+   "box": [
+    2.4,
+    2.4,
+    95.3,
+    95.3
+   ],
+   "reads": "A round seal in black, red and gold.",
+   "role": "Official authority, as a badge."
+  },
+  {
+   "id": "rim-title",
+   "name": "The name",
+   "family": "inscription",
+   "box": [
+    7.2,
+    4.8,
+    86.1,
+    31.1
+   ],
+   "reads": "SLOP REGULATOIN AUTHORITY in gold capitals around the top of the rim.",
+   "role": "The regulator's name."
+  },
+  {
+   "id": "the-typo",
+   "name": "REGULATOIN",
+   "family": "inscription",
+   "box": [
+    23.9,
+    4.4,
+    42.3,
+    19.5
+   ],
+   "reads": "The word REGULATION misspelled as REGULATOIN.",
+   "role": "The intentional typo: a quality regulator that can't spell itself. Part of the art."
+  },
+  {
+   "id": "eye-pyramid",
+   "name": "The eye in the pyramid",
+   "family": "symbol",
+   "box": [
+    27.9,
+    28.3,
+    44.3,
+    39.1
+   ],
+   "reads": "A glowing gold-edged triangle with an eye inside, on a sunburst.",
+   "role": "Total surveillance, applied to images."
+  },
+  {
+   "id": "the-eye",
+   "name": "The eye",
+   "family": "eye",
+   "box": [
+    39.5,
+    47.8,
+    21.5,
+    12.8
+   ],
+   "reads": "A large realistic blue eye.",
+   "role": "The regulator watching."
+  },
+  {
+   "id": "laurels",
+   "name": "The laurels",
+   "family": "plant",
+   "box": [
+    17.1,
+    25.1,
+    65.8,
+    58.2
+   ],
+   "reads": "Two golden laurel branches curving around the pyramid.",
+   "role": "Honour, awarded to bureaucracy."
+  },
+  {
+   "id": "certified",
+   "name": "Certified",
+   "family": "inscription",
+   "box": [
+    2.0,
+    37.5,
+    13.6,
+    28.7
+   ],
+   "reads": "CERTIFIED between gold stars on the left panel.",
+   "role": "The stamp of approval."
+  },
+  {
+   "id": "verified",
+   "name": "Verified",
+   "family": "inscription",
+   "box": [
+    84.5,
+    37.5,
+    13.6,
+    28.7
+   ],
+   "reads": "VERIFIED between gold stars on the right panel.",
+   "role": "The second stamp, for good measure."
+  },
+  {
+   "id": "thats-the-law",
+   "name": "That's the law",
+   "family": "inscription",
+   "box": [
+    17.5,
+    74.2,
+    66.6,
+    20.3
+   ],
+   "reads": "THAT'S THE LAW in gold capitals around the bottom of the rim.",
+   "role": "Authority without reasons."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#8E1414",
+   "name": "Seal red",
+   "where": "the band and the field"
+  },
+  {
+   "hex": "#F5C93A",
+   "name": "Decree gold",
+   "where": "the lettering, the laurels and the triangle"
+  },
+  {
+   "hex": "#111111",
+   "name": "Rim black",
+   "where": "the outer ring and the side panels"
+  },
+  {
+   "hex": "#FF8A1F",
+   "name": "Sunburst orange",
+   "where": "the rays behind the pyramid"
+  },
+  {
+   "hex": "#2F7FD8",
+   "name": "Eye blue",
+   "where": "the iris"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Paper white",
+   "where": "the ground"
+  }
+ ],
+ "relations": [
+  {
+   "type": "misspells",
+   "from": "the-typo",
+   "to": "rim-title",
+   "note": "SLOP REGULATOIN AUTHORITY: the body that certifies quality gets its own name wrong. The typo is the punchline, and it is deliberate."
+  },
+  {
+   "type": "contradicts",
+   "from": "the-typo",
+   "to": [
+    "certified",
+    "verified"
+   ],
+   "note": "CERTIFIED and VERIFIED, on a seal that has not been proofread."
+  },
+  {
+   "type": "watches",
+   "from": "the-eye",
+   "to": "the-seal",
+   "note": "The all-seeing eye of the Great Seal and the conspiracy poster, here watching for slop. Total surveillance, applied to pictures."
+  },
+  {
+   "type": "decrees",
+   "from": "thats-the-law",
+   "to": "rim-title",
+   "note": "No argument, no reasoning: that's the law. Authority as tone of voice."
+  },
+  {
+   "type": "frames",
+   "from": "laurels",
+   "to": "eye-pyramid",
+   "note": "Laurels for victory and honour around an eye that judges images. The pomp is the joke."
+  },
+  {
+   "type": "recurs",
+   "from": "eye-pyramid",
+   "to": [
+    "011/triangle",
+    "010/golden-pyramid"
+   ],
+   "note": "№11's triangle of the system and №10's golden pyramid: the collection's pyramids of power, now issuing licences."
+  },
+  {
+   "type": "recurs",
+   "from": "the-eye",
+   "to": [
+    "016/human-eye",
+    "005/third-eye"
+   ],
+   "note": "The eye of №16's virus and №5's third eye, turned into a regulator's eye."
+  },
+  {
+   "type": "joins",
+   "from": "rim-title",
+   "to": [
+    "019/inspectorate-seal",
+    "024/the-name",
+    "035/department-name",
+    "036/inscription"
+   ],
+   "note": "The satire bureaucracy grows a regulator: Joke Regulation Authority (№19), Inadequate Satire (№24), Sufficiently Inadequate Satire (№35), Inspectorate (№36), and now the Slop Regulation Authority."
+  },
+  {
+   "type": "enforces",
+   "from": "thats-the-law",
+   "to": "036/slop-line",
+   "note": "№36 declared: this is AI slop. №37 is the authority that would have to certify it."
+  }
+ ],
+ "reading": [
+  "Every bureaucracy needs a seal. The satire government of the collection now has its regulator: the Slop Regulation Authority, with an all-seeing eye in a pyramid, laurels, stars, CERTIFIED, VERIFIED and THAT'S THE LAW.",
+  "And it can't spell its own name. REGULATOIN. The artist says the typo is intentional, and it is the best thing in the image. An authority set up to judge the quality of AI images issues a seal with exactly the kind of mistake AI images are mocked for. The regulator is made of slop.",
+  "The eye in the pyramid is the most loaded symbol available: the dollar bill, the Masons, every conspiracy forum. Here it is reduced to an inspector of pictures. Total surveillance, deployed against bad hands and wrong spellings.",
+  "THAT'S THE LAW is the tone of every authority that has run out of reasons. Put under a misspelled name, it collapses into comedy.",
+  "In the satire section it completes the set: a Joke Regulation Authority, two departments of inadequate satire, an inspectorate with a flamingo officer, and now a regulator of slop. Satire has built itself a state."
+ ],
+ "critique": [
+  "A convincing seal: symmetrical, bold, readable at any size, exactly the look it parodies.",
+  "The typo carries the joke so well that the rest risks being taken straight; a reader who misses it sees only a conspiracy badge.",
+  "The eye is rendered realistically against a flat graphic; it pops, which suits the surveillance theme.",
+  "It is a logo, so it has little depth beyond its one idea, and the idea is good."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "How authority performs itself, down to its seal."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Regulation, surveillance and the AI-quality debate in one badge and one typo."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "A grin, once the typo is spotted."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Who regulates slop, and who checks the regulator?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "How much authority is just a seal?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "You will check every official seal for typos now."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Red and gold, loud."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 5,
+    "why": "Mostly to laugh."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "A clean, convincing seal."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: put the seal to work, stamped crooked on one of the earlier specimens or on a certificate, so the misspelled authority is seen certifying something."
+ },
+ "sections": [
+  "satire"
+ ]
+}
