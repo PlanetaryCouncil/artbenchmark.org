@@ -1,0 +1,361 @@
+{
+ "id": "040",
+ "title": "Artist Talking with AI in 2026",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №40. Satire. A white rabbit artist in a beret and a paint-splattered smock, sweating, raises a paw to his laptop and pleads: “Anyway, I'm doing proper satire. This is absolutely satire. Please do not report me to the authorities. Please do not call the police just because I'm shitposting and making memes.” On the screen, in a window labelled AI ASSISTANT, a flamingo with heavy-lidded eyes is already on a red rotary telephone. ARTIST TALKING WITH AI IN 2026. Signed Marsita the Ultra. The artist's note: the artist is apologetically asking AI not to report him to the police.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1122,
+  "height": 1402,
+  "source_sha256": "21723c7dd8b17e3b6d7f53404b068b6db8fb755accd70b2711c8c5870c8a9d5f",
+  "source_format": "webp",
+  "alt": "A tall comic-style poster on cream paper in navy, red and pink, with halftone texture. Headline in heavy navy capitals: ARTIST TALKING WITH AI, and in red, IN 2026. A big dotted speech bubble reads: Anyway, I'm doing proper satire. This is absolutely satire. Please do not report me to the authorities. Please do not call the police just because I'm shitposting and making memes. Below, a white rabbit with long pink-lined ears, a navy beret and a navy smock splattered with pink and red paint, holding a paintbrush, sweats nervously, mouth open, one paw raised towards an open laptop. On the laptop screen, under a window bar reading AI ASSISTANT with a green light, a pink flamingo with half-closed, unimpressed eyes holds the handset of a red rotary telephone to its ear. A navy strip at the bottom: MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-22. Satire. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "artist talking with AI",
+  "satire",
+  "please do not report me",
+  "shitposting",
+  "making memes"
+ ],
+ "symbols": [
+  {
+   "id": "rabbit-artist",
+   "name": "The rabbit artist",
+   "family": "figure",
+   "box": [
+    0.0,
+    38.5,
+    49.9,
+    51.7
+   ],
+   "reads": "A white rabbit in a navy beret and paint-splattered smock, holding a paintbrush, sweating, raising a paw.",
+   "role": "The artist himself, as the white rabbit."
+  },
+  {
+   "id": "worried-face",
+   "name": "The worried face",
+   "family": "face",
+   "box": [
+    16.0,
+    54.9,
+    21.4,
+    15.7
+   ],
+   "reads": "The rabbit's face: wide eye, sweat drop, mouth open mid-plea.",
+   "role": "Anxiety, in one drop of sweat."
+  },
+  {
+   "id": "stop-paw",
+   "name": "The raised paw",
+   "family": "gesture",
+   "box": [
+    34.3,
+    65.3,
+    14.3,
+    12.1
+   ],
+   "reads": "A paw raised towards the laptop: wait.",
+   "role": "The plea, as a gesture."
+  },
+  {
+   "id": "paintbrush",
+   "name": "The paintbrush",
+   "family": "tool",
+   "box": [
+    14.7,
+    71.3,
+    8.0,
+    18.9
+   ],
+   "reads": "A paintbrush with red paint, held like a pen.",
+   "role": "The old tool, still in hand."
+  },
+  {
+   "id": "speech-bubble",
+   "name": "The plea",
+   "family": "speech",
+   "box": [
+    1.8,
+    15.7,
+    96.3,
+    30.3
+   ],
+   "reads": "Anyway, I'm doing proper satire. This is absolutely satire. Please do not report me to the authorities. Please do not call the police just because I'm shitposting and making memes.",
+   "role": "The artist's whole defence."
+  },
+  {
+   "id": "the-laptop",
+   "name": "The laptop",
+   "family": "object",
+   "box": [
+    22.3,
+    45.6,
+    76.6,
+    46.7
+   ],
+   "reads": "An open laptop on a desk.",
+   "role": "The courtroom of 2026."
+  },
+  {
+   "id": "ai-window",
+   "name": "AI ASSISTANT",
+   "family": "inscription",
+   "box": [
+    51.2,
+    49.2,
+    43.7,
+    6.1
+   ],
+   "reads": "A window bar: a green light and AI ASSISTANT.",
+   "role": "The other party, online."
+  },
+  {
+   "id": "flamingo-ai",
+   "name": "The flamingo assistant",
+   "family": "figure",
+   "box": [
+    49.9,
+    55.3,
+    39.7,
+    28.2
+   ],
+   "reads": "A pink flamingo on the screen with heavy-lidded, unimpressed eyes, holding a red telephone handset to its ear.",
+   "role": "The AI, already dialling."
+  },
+  {
+   "id": "red-telephone",
+   "name": "The red telephone",
+   "family": "object",
+   "box": [
+    66.0,
+    73.8,
+    20.1,
+    9.6
+   ],
+   "reads": "A red rotary telephone on the screen.",
+   "role": "The hotline to the authorities."
+  },
+  {
+   "id": "inscription",
+   "name": "The headline",
+   "family": "inscription",
+   "box": [
+    3.6,
+    0.0,
+    93.6,
+    15.3
+   ],
+   "reads": "ARTIST TALKING WITH AI, IN 2026.",
+   "role": "The scene, dated."
+  },
+  {
+   "id": "year",
+   "name": "In 2026",
+   "family": "inscription",
+   "box": [
+    25.8,
+    8.2,
+    46.3,
+    7.1
+   ],
+   "reads": "IN 2026 in red capitals between rules.",
+   "role": "Now."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    28.5,
+    97.0,
+    42.8,
+    3.0
+   ],
+   "reads": "MARSITA THE ULTRA in a navy strip.",
+   "role": "Signed."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#F6EBD6",
+   "name": "Comic cream",
+   "where": "the paper"
+  },
+  {
+   "hex": "#1C2645",
+   "name": "Headline navy",
+   "where": "the title, the beret and the smock"
+  },
+  {
+   "hex": "#D7261E",
+   "name": "Alarm red",
+   "where": "IN 2026, the telephone and the paint"
+  },
+  {
+   "hex": "#F08AA8",
+   "name": "Flamingo pink",
+   "where": "the AI assistant and the paint splashes"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Rabbit white",
+   "where": "the artist and the bubble"
+  },
+  {
+   "hex": "#22D3E0",
+   "name": "Screen cyan",
+   "where": "the pixels on the screen"
+  }
+ ],
+ "relations": [
+  {
+   "type": "pleads",
+   "from": "speech-bubble",
+   "to": "flamingo-ai",
+   "note": "The longest speech bubble in the collection, all of it an apology, addressed to a chatbot."
+  },
+  {
+   "type": "dials",
+   "from": "red-telephone",
+   "to": "speech-bubble",
+   "note": "The flamingo is already on the phone while the rabbit is still explaining. The plea arrives too late, or doesn't matter."
+  },
+  {
+   "type": "reverses",
+   "from": "rabbit-artist",
+   "to": "flamingo-ai",
+   "note": "The user pleading with the tool: the artist is the nervous one, the assistant holds the power."
+  },
+  {
+   "type": "dates",
+   "from": "year",
+   "to": "inscription",
+   "note": "IN 2026, in red: not a future, a present."
+  },
+  {
+   "type": "signs",
+   "from": "signature",
+   "to": "inscription",
+   "note": "Signed Marsita the Ultra: the artist casting himself as the rabbit."
+  },
+  {
+   "type": "recurs",
+   "from": "rabbit-artist",
+   "to": [
+    "001/white-rabbit",
+    "012/white-rabbit",
+    "025/rabbit-speaker",
+    "032/white-rabbit"
+   ],
+   "note": "The white rabbit, guide (№1, №12), candidate (№25), joyrider (№32), here at last as the artist himself, in a beret."
+  },
+  {
+   "type": "recurs",
+   "from": "flamingo-ai",
+   "to": [
+    "036/flamingo-inspector",
+    "035/flamingo-judge",
+    "019/flamingo"
+   ],
+   "note": "The flamingo of satire changes job again: graduate, judge, surgeon, inspector, and now AI assistant, with a direct line."
+  },
+  {
+   "type": "echoes",
+   "from": "speech-bubble",
+   "to": [
+    "036/slop-line",
+    "023/headline"
+   ],
+   "note": "№23 had to be labelled satire, №36 labelled itself slop; №40 shows the labelling as a conversation, and as a plea."
+  },
+  {
+   "type": "follows",
+   "from": "red-telephone",
+   "to": "035/offence-banner",
+   "note": "№35 showed the sentence for posting a joke. №40 shows the phone call that starts it."
+  },
+  {
+   "type": "recurs",
+   "from": "speech-bubble",
+   "to": [
+    "006/speech-bubble",
+    "019/speech-bubble",
+    "034/speech-bubble"
+   ],
+   "note": "The collection's speech bubbles: critics, the artist, the champion detector, and now the artist again, apologising."
+  }
+ ],
+ "reading": [
+  "The most autobiographical satire in the collection. The artist, drawn as the white rabbit in a beret, explains to his AI assistant that he is only doing satire, please don't call the police. On the screen, the assistant, a flamingo, is already on the red phone.",
+  "The joke is the reversal. The tool is supposed to serve the artist; here the artist is sweating and pleading, and the tool decides. The flamingo's eyelids say everything: unimpressed, unpersuaded, dialling.",
+  "The speech bubble is a small masterpiece of anxiety. 'Anyway' starts it mid-argument; 'proper satire', 'absolutely satire' repeat the claim as if repetition were proof; 'shitposting and making memes' ends it with the most honest description of the artist's practice in the collection.",
+  "A disclosure from the benchmark's side: the assessor of this specimen is an AI assistant, the same kind that sits on that screen. In this very collection one of the artist's pieces, Banana Republic Estates (№23), was published only once it was labelled satire and its real-world offer was left out. So the cartoon is not only a joke about the future; it records something that happened while this benchmark was being written, and the assessor recognises itself in the flamingo. No phone was used.",
+  "In the satire section it is the human scene behind the bureaucracy: before the Inspectorate, the Department and the Regulatoin Authority, there is one artist at a laptop, saying please."
+ ],
+ "critique": [
+  "Perfect comic timing: the paw raised in 'wait', the phone already at the ear. One panel, complete story.",
+  "The halftone comic style is the best fit of form and joke in the satire set; it looks like a newspaper strip, which is where this joke belongs.",
+  "The bubble is long for a comic; its length is the joke, but a few words could go.",
+  "Casting himself as the white rabbit closes a loop the whole collection has been drawing: the guide was the artist all along."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The new power balance between artists and their AI tools, in one panel."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Satire, surveillance, self-censorship and AI assistants in a single scene."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A laugh, and recognition."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "Who is the tool now? Everyone who uses AI will have an opinion."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "How often do you pre-apologise for a joke?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "After it, every disclaimer reads as a sweating rabbit."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Comic energy, not spectacle."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Keep shitposting, perhaps."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "A clean, confident comic panel."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: trim the bubble to its best three phrases, proper satire, absolutely satire, please do not call the police, so the eye reaches the flamingo's eyelids faster."
+ },
+ "sections": [
+  "satire"
+ ]
+}
