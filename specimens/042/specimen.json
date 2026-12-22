@@ -1,0 +1,301 @@
+{
+ "id": "042",
+ "title": "Democracy, Rule of Law, Free Press, Free Speech… And Yet",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №42. A political poster: four ideals in glowing letters, DEMOCRACY, RULE OF LAW, FREE PRESS, FREE SPEECH, then AND YET…, over a press photograph of an elderly man in a wheelchair, surrounded by police, holding a handwritten sign: I OPPOSE GENOCIDE, I SUPPORT PALESTINE ACTION. Caption: AN OLD BLIND MAN IN A WHEELCHAIR HOLDING A SIGN IS ARRESTED FOR “TERRORISM.” Marked planetarycouncil.org and independenttribunal.org. The artist's note: “Current zeitgeist in the UK, wild!” Context: in July 2025 the UK government proscribed the direct-action group Palestine Action under the Terrorism Act 2000, after break-ins and damage at defence sites, so that expressing support for it became a criminal offence; in the protests that followed, hundreds of people, many of them elderly, were arrested for holding signs like this one. The government's case is that proscription targets a group, not opinions; its critics, including human rights organisations, call the sign arrests a disproportionate limit on free expression.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 2000,
+  "height": 2000,
+  "source_sha256": "46bb1aaa1024c134025febb2f4776b2825cfe0f2259230d2c746759a34e4a7b4",
+  "source_format": "webp",
+  "alt": "A square poster in two parts. Top, on a dark glitchy background of screens: DEMOCRACY, RULE OF LAW, FREE PRESS, FREE SPEECH in glowing pale-blue capitals, then AND YET… in yellow. Bottom, a press photograph: a heavy-set elderly man with grey hair in a light blue shirt sits in a wheelchair with a weary expression, holding a white cardboard sign handwritten in black: I OPPOSE GENOCIDE / I SUPPORT PALESTINE ACTION. Police officers in high-visibility and dark uniforms stand close around and behind him. Small text top right: PLANETARY COUNCIL .org, INDEPENDENT TRIBUNAL .org. Caption at the bottom in white and yellow: AN OLD BLIND MAN IN A WHEELCHAIR HOLDING A SIGN IS ARRESTED FOR “TERRORISM.”"
+ },
+ "provenance": "Made by the artist as a poster for planetarycouncil.org and independenttribunal.org; shared 2026-12-22. The photograph is a press image of a real protest; photographer and date to be recorded. The person shown is not named here.",
+ "keywords_from_artist": [
+  "democracy",
+  "rule of law",
+  "free press",
+  "free speech",
+  "UK",
+  "zeitgeist"
+ ],
+ "symbols": [
+  {
+   "id": "values-list",
+   "name": "The four ideals",
+   "family": "inscription",
+   "box": [
+    32.0,
+    3.0,
+    35.2,
+    24.0
+   ],
+   "reads": "DEMOCRACY, RULE OF LAW, FREE PRESS, FREE SPEECH in glowing pale-blue capitals.",
+   "role": "The promise."
+  },
+  {
+   "id": "and-yet",
+   "name": "And yet",
+   "family": "inscription",
+   "box": [
+    36.2,
+    29.0,
+    27.0,
+    5.5
+   ],
+   "reads": "AND YET… in yellow.",
+   "role": "The hinge."
+  },
+  {
+   "id": "the-protester",
+   "name": "The man in the wheelchair",
+   "family": "figure",
+   "box": [
+    29.0,
+    36.2,
+    53.8,
+    49.8
+   ],
+   "reads": "An elderly man in a light blue shirt in a wheelchair, weary, holding a sign.",
+   "role": "The citizen the ideals are for."
+  },
+  {
+   "id": "the-sign",
+   "name": "The sign",
+   "family": "inscription",
+   "box": [
+    29.0,
+    57.5,
+    46.5,
+    23.2
+   ],
+   "reads": "Handwritten on cardboard: I OPPOSE GENOCIDE / I SUPPORT PALESTINE ACTION.",
+   "role": "The whole offence."
+  },
+  {
+   "id": "police-left",
+   "name": "The officer behind",
+   "family": "figure",
+   "box": [
+    9.8,
+    36.2,
+    26.5,
+    29.0
+   ],
+   "reads": "A police officer in a high-visibility vest behind the wheelchair.",
+   "role": "The state, at his shoulder."
+  },
+  {
+   "id": "police-right",
+   "name": "The officers beside",
+   "family": "figure",
+   "box": [
+    73.5,
+    36.2,
+    26.5,
+    41.2
+   ],
+   "reads": "Officers in dark uniforms with radios and belts to the right.",
+   "role": "Surrounded."
+  },
+  {
+   "id": "verdict-text",
+   "name": "The caption",
+   "family": "inscription",
+   "box": [
+    9.2,
+    81.8,
+    88.0,
+    17.0
+   ],
+   "reads": "AN OLD BLIND MAN IN A WHEELCHAIR HOLDING A SIGN IS ARRESTED FOR “TERRORISM.”",
+   "role": "The fact, as the poster states it."
+  },
+  {
+   "id": "terrorism-word",
+   "name": "“Terrorism.”",
+   "family": "inscription",
+   "box": [
+    63.0,
+    94.0,
+    34.2,
+    4.8
+   ],
+   "reads": "“TERRORISM.” in yellow, in quotation marks.",
+   "role": "The word, held at a distance."
+  },
+  {
+   "id": "url-marks",
+   "name": "The publishers",
+   "family": "inscription",
+   "box": [
+    59.5,
+    36.2,
+    40.5,
+    3.2
+   ],
+   "reads": "PLANETARY COUNCIL .org and INDEPENDENT TRIBUNAL .org.",
+   "role": "Who is speaking."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0B0F22",
+   "name": "Screen night",
+   "where": "the background of the top half"
+  },
+  {
+   "hex": "#9FE8FF",
+   "name": "Ideal blue",
+   "where": "the four ideals"
+  },
+  {
+   "hex": "#FFD93A",
+   "name": "Caution yellow",
+   "where": "AND YET and the end of the caption"
+  },
+  {
+   "hex": "#D6E86A",
+   "name": "Hi-vis",
+   "where": "the police vest"
+  },
+  {
+   "hex": "#9DB9DF",
+   "name": "Shirt blue",
+   "where": "the man's shirt"
+  },
+  {
+   "hex": "#ECEAE2",
+   "name": "Cardboard white",
+   "where": "the sign"
+  }
+ ],
+ "relations": [
+  {
+   "type": "contradicts",
+   "from": "values-list",
+   "to": "verdict-text",
+   "note": "Four ideals stated as headlines, then one fact as a caption. The poster is built on the gap between them."
+  },
+  {
+   "type": "pivots",
+   "from": "and-yet",
+   "to": "values-list",
+   "note": "Two words in yellow do all the work: the hinge between the promise and the photograph."
+  },
+  {
+   "type": "holds",
+   "from": "the-protester",
+   "to": "the-sign",
+   "note": "The only thing he is doing is holding a piece of cardboard."
+  },
+  {
+   "type": "surround",
+   "from": "police-left",
+   "to": [
+    "the-protester",
+    "police-right"
+   ],
+   "note": "Uniforms on every side of a man who is seated and cannot walk away."
+  },
+  {
+   "type": "quotes",
+   "from": "terrorism-word",
+   "to": "the-sign",
+   "note": "'Terrorism' in quotation marks: the poster doesn't argue the law, it just sets the word next to the man."
+  },
+  {
+   "type": "answers",
+   "from": "the-sign",
+   "to": "043/order-bubble",
+   "note": "The documentary half of a pair: №43 turns the same law into a coffee order."
+  },
+  {
+   "type": "recurs",
+   "from": "the-protester",
+   "to": "035/the-defendant",
+   "note": "№35's satire showed an old man in a hospital bed on trial for a joke. №42 is the photograph satire was exaggerating, and it barely needed to."
+  },
+  {
+   "type": "echoes",
+   "from": "values-list",
+   "to": "013/inscription",
+   "note": "№13, Make Truth Great Again: slogans of truth set against what happens. Here the slogans are the state's own."
+  },
+  {
+   "type": "echoes",
+   "from": "url-marks",
+   "to": "022/consciousness-net",
+   "note": "Planetary Council again, now signing a political poster: the collection's institutions step out of satire into the news."
+  }
+ ],
+ "reading": [
+  "Not satire. The artist's satire section exists because reality has become hard to parody, and this is the reality it points to: a man in a wheelchair, a cardboard sign, police on every side, and the word terrorism.",
+  "The design is a simple, old one: the promise above, the fact below, and a hinge between. DEMOCRACY, RULE OF LAW, FREE PRESS, FREE SPEECH glow like a broadcast; then AND YET… in yellow, and the photograph.",
+  "The context, briefly: in July 2025 the UK proscribed Palestine Action under the Terrorism Act after break-ins and damage at defence sites, which made displaying support for the group a criminal offence. Hundreds of people, many elderly, were then arrested for holding signs. The government says proscription targets a group, not an opinion; critics, including human rights organisations, say arresting people for cardboard signs limits free expression out of all proportion. The poster takes the critics' side and lets the photograph argue.",
+  "The man's expression is the strongest element: not defiance, not fear, a tired, almost patient look, as if he expected this.",
+  "Paired with №43, the cappuccino comic, it shows the artist's two modes on the same subject: the document and the joke."
+ ],
+ "critique": [
+  "As a poster it is effective and direct; as an image it is a press photograph with captions, and its force is the photograph's, not the design's.",
+  "The caption calls the man blind; the photograph cannot show it, and the poster asks to be trusted on it. A source line would make it stronger.",
+  "The top half's glitch background is generic and could be any channel's news graphic.",
+  "It is one-sided by design, which is what posters are; the benchmark notes the other side in the context above."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The distance between stated values and an arrest, in one frame."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A national controversy in four words, two words and a photograph."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 9,
+    "why": "Indignation, or discomfort, depending on where you stand: either way, strong."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 10,
+    "why": "It is the argument."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "What does free speech cover, and who decides?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "It confirms more than it converts."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Urgent rather than energetic."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "It is a call to speak up."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 6,
+    "why": "A press photo with captions; the design adds little."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: add a source line for the photograph and the arrest, so the poster's claim stands on evidence as firmly as on emotion."
+ }
+}

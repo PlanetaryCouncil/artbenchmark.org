@@ -1,0 +1,320 @@
+{
+ "id": "043",
+ "title": "Cappuccino with a Terrorist Connection Add-On",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №43. Satire. A three-panel comic in a London café, the Shard and a red bus outside the window. A white rabbit in a trench coat, card in hand, orders: “Can I have a cappuccino with an extra shot, oat milk and a terrorist connection add-on, please?” The flamingo barista, holding two shakers: “Would you like that beyond reasonable doubt or some pre-trial detention?” The rabbit, pinching his fingers: “No, just a bit of reasonable suspicion.” The flamingo sprinkles it on. Signed Marsita the Ultra.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1122,
+  "height": 1402,
+  "source_sha256": "369cf34e98d73fc576ca53e037c90a28817c9c6f4030211dd34efc5d90a5daa4",
+  "source_format": "webp",
+  "alt": "A tall three-panel comic in teal, cream and coral with thick ink lines. A café counter with an espresso machine, a grinder, cups on shelves, a hanging plant, a pendant lamp and croissants under a glass dome; through the window on the left, London: the Shard, a red double-decker bus, a black cab, people walking. Panel 1: a white rabbit in a brown trench coat and tie holds out a bank card and says: Can I have a cappuccino with an extra shot, oat milk and a terrorist connection add-on, please? Behind the counter a pink flamingo in a dark apron looks on, unimpressed. Panel 2: the flamingo holds up two metal shakers: Would you like that beyond reasonable doubt or some pre-trial detention? Panel 3: the rabbit pinches finger and thumb together: No, just a bit of reasonable suspicion. The flamingo sprinkles powder from a shaker onto a cappuccino. Bottom right: MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-22, with №42. Satire. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "cappuccino",
+  "terrorist connection add-on",
+  "reasonable suspicion",
+  "satire",
+  "UK"
+ ],
+ "symbols": [
+  {
+   "id": "order-bubble",
+   "name": "The order",
+   "family": "speech",
+   "box": [
+    20.5,
+    1.4,
+    37.0,
+    19.6
+   ],
+   "reads": "Can I have a cappuccino with an extra shot, oat milk and a terrorist connection add-on, please?",
+   "role": "Terror, as an optional extra."
+  },
+  {
+   "id": "question-bubble",
+   "name": "Doubt or detention",
+   "family": "speech",
+   "box": [
+    31.6,
+    34.6,
+    37.4,
+    20.7
+   ],
+   "reads": "Would you like that beyond reasonable doubt or some pre-trial detention?",
+   "role": "Due process, as a menu."
+  },
+  {
+   "id": "answer-bubble",
+   "name": "Reasonable suspicion",
+   "family": "speech",
+   "box": [
+    21.8,
+    71.0,
+    33.9,
+    13.6
+   ],
+   "reads": "No, just a bit of reasonable suspicion.",
+   "role": "The low threshold, ordered by the pinch."
+  },
+  {
+   "id": "the-rabbit",
+   "name": "The customer",
+   "family": "animal",
+   "box": [
+    12.5,
+    2.9,
+    23.2,
+    30.3
+   ],
+   "reads": "A white rabbit in a brown trench coat and tie holding out a bank card.",
+   "role": "The citizen, paying for his own suspicion."
+  },
+  {
+   "id": "flamingo-barista",
+   "name": "The barista",
+   "family": "bird",
+   "box": [
+    71.3,
+    4.3,
+    21.4,
+    28.9
+   ],
+   "reads": "A pink flamingo in a dark apron behind the counter, heavy-lidded.",
+   "role": "The system, at your service."
+  },
+  {
+   "id": "the-shakers",
+   "name": "The two shakers",
+   "family": "object",
+   "box": [
+    70.4,
+    51.7,
+    16.5,
+    10.3
+   ],
+   "reads": "The flamingo holding up two metal shakers.",
+   "role": "The two legal standards."
+  },
+  {
+   "id": "pinch-gesture",
+   "name": "The pinch",
+   "family": "gesture",
+   "box": [
+    22.7,
+    83.1,
+    13.4,
+    7.8
+   ],
+   "reads": "The rabbit's finger and thumb almost touching.",
+   "role": "Just a bit."
+  },
+  {
+   "id": "suspicion-sprinkle",
+   "name": "The sprinkle",
+   "family": "object",
+   "box": [
+    59.7,
+    75.6,
+    17.8,
+    23.5
+   ],
+   "reads": "Powder falling from a shaker onto a cappuccino.",
+   "role": "Suspicion, served."
+  },
+  {
+   "id": "london-window",
+   "name": "London",
+   "family": "architecture",
+   "box": [
+    0.9,
+    1.4,
+    12.0,
+    31.4
+   ],
+   "reads": "Through the window: the Shard, a red double-decker bus, people walking.",
+   "role": "The jurisdiction."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    82.9,
+    97.4,
+    16.2,
+    2.1
+   ],
+   "reads": "MARSITA THE ULTRA.",
+   "role": "Signed."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#1F8C92",
+   "name": "Café teal",
+   "where": "the walls"
+  },
+  {
+   "hex": "#F4E7CF",
+   "name": "Cream",
+   "where": "the bubbles and the cups"
+  },
+  {
+   "hex": "#F0907E",
+   "name": "Flamingo coral",
+   "where": "the barista"
+  },
+  {
+   "hex": "#8A6A2E",
+   "name": "Trench khaki",
+   "where": "the rabbit's coat"
+  },
+  {
+   "hex": "#C8302A",
+   "name": "Bus red",
+   "where": "the bus and the flowers"
+  },
+  {
+   "hex": "#2A2A2A",
+   "name": "Ink",
+   "where": "the lines and the apron"
+  }
+ ],
+ "relations": [
+  {
+   "type": "orders",
+   "from": "order-bubble",
+   "to": "flamingo-barista",
+   "note": "Terror as an optional extra, between oat milk and the extra shot: the ordinary voice is the joke."
+  },
+  {
+   "type": "offers",
+   "from": "question-bubble",
+   "to": "the-shakers",
+   "note": "Two shakers, two legal standards: beyond reasonable doubt, the threshold for a conviction, or pre-trial detention."
+  },
+  {
+   "type": "chooses",
+   "from": "answer-bubble",
+   "to": "suspicion-sprinkle",
+   "note": "Just a bit of reasonable suspicion: the low threshold for an arrest, sprinkled on like cocoa. A pinch is all it takes."
+  },
+  {
+   "type": "measures",
+   "from": "pinch-gesture",
+   "to": "answer-bubble",
+   "note": "Finger and thumb almost touching: the amount of evidence needed."
+  },
+  {
+   "type": "locates",
+   "from": "london-window",
+   "to": "flamingo-barista",
+   "note": "The Shard, a red bus, a black cab: unmistakably London, where the law in №42 applies."
+  },
+  {
+   "type": "satirises",
+   "from": "answer-bubble",
+   "to": "042/verdict-text",
+   "note": "№42 documents an arrest for holding a sign; №43 shows the standard it rests on, as a coffee order."
+  },
+  {
+   "type": "recurs",
+   "from": "flamingo-barista",
+   "to": [
+    "040/flamingo-ai",
+    "035/flamingo-judge",
+    "036/flamingo-inspector"
+   ],
+   "note": "The flamingo's next job: barista, serving the law by the shaker."
+  },
+  {
+   "type": "recurs",
+   "from": "the-rabbit",
+   "to": [
+    "040/rabbit-artist",
+    "041/the-rabbit"
+   ],
+   "note": "The rabbit, now a customer in a trench coat, ordering his own suspicion."
+  },
+  {
+   "type": "echoes",
+   "from": "question-bubble",
+   "to": "035/clerk-bubble",
+   "note": "№35's appeal in 2028 and №43's choice of standards: due process, as a menu."
+  }
+ ],
+ "reading": [
+  "The satirical twin of №42. A rabbit in a trench coat orders a cappuccino with oat milk, an extra shot and a terrorist connection add-on, in the same tone as the oat milk.",
+  "The flamingo barista offers two shakers: beyond reasonable doubt, the standard needed to convict, or pre-trial detention. The rabbit picks neither: no, just a bit of reasonable suspicion, the much lower standard needed to arrest. And the flamingo sprinkles it on, like cocoa.",
+  "That is the whole argument, made in three panels and a pinch of finger and thumb: when the threshold is suspicion, anyone can have the terrorism add-on, the way anyone can have oat milk.",
+  "The setting is precise: the Shard, a red bus, a black cab. This is London, and the law in question is the one under which, in №42, a man in a wheelchair holding a sign was arrested.",
+  "The flamingo keeps changing jobs across the satire section: graduate, judge, surgeon, inspector, AI assistant, and now barista. Whatever the job, it serves the system with the same heavy-lidded calm."
+ ],
+ "critique": [
+  "The best comic writing in the collection: three lines, each funnier than the last, and the third is the real legal point.",
+  "Clean, warm drawing; the repeated panels make the changes (shakers, pinch, sprinkle) easy to read.",
+  "Readers who don't know the difference between reasonable doubt and reasonable suspicion miss the sharpest edge; it rewards those who do.",
+  "The flamingo's expression never changes, which is exactly right: it is a service."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The legal threshold for arrest, made tangible as a pinch."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "A legal standard, a law and a culture in three panels."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A laugh that ends in a wince."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "It sets up the argument about thresholds perfectly."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "How much evidence should it take?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "'Reasonable suspicion' will sound like a sprinkle from now on."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Calm café, sharp joke."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To learn the difference between doubt and suspicion."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clean, warm comic drawing."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: one more panel, the rabbit in handcuffs still holding the cup, so the joke lands where the law does."
+ },
+ "sections": [
+  "satire"
+ ]
+}
