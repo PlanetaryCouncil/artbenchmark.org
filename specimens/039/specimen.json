@@ -1,0 +1,329 @@
+{
+ "id": "039",
+ "title": "You Are What You Think, You Are What You Feel",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №39. A red heart and a blue brain, fused at one blazing point, sit inside a vast toroidal energy field of white and golden lines in a field of stars. From the centre a single thin line runs out to the right to a small star, labelled COMMUNICATION USING WORDS. Written in stars at the top: YOU ARE WHAT YOU THINK, YOU ARE WHAT YOU FEEL; signed in stars at the bottom: PLANETARY COUNCIL. The artist calls it one of his favourites, for its powerful symbolism: the signature in stars, heart energy, brain energy, the minimal ‘communication using words’, and the energy field.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "b5537977c0d9c96ae22ca0ee0e92bd959570e20626e5f22e5ff3394892ea63f6",
+  "source_format": "webp",
+  "alt": "A square image on a black starry sky. In the centre a glowing anatomical heart in red and a glowing brain in blue sit side by side, merging where they touch into a bright white-gold starburst. Around them a large toroidal field, like a magnet's field lines, loops out in many rings: golden lines close in, white lines further out, meeting above and below the centre. From the starburst a single thin golden line runs horizontally to the right edge, ending in a small bright star, with the small label COMMUNICATION USING WORDS above it. At the top, faint lettering made of dots of starlight reads YOU ARE WHAT YOU THINK / YOU ARE WHAT YOU FEEL; at the bottom, in the same star-dot lettering, PLANETARY COUNCIL."
+ },
+ "provenance": "Signed in the image, in stars: Planetary Council. Shared by the artist on 2026-12-22 as one of his favourites. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "signature using stars",
+  "heart energy",
+  "brain energy",
+  "communication using words",
+  "energy field",
+  "powerful symbolism"
+ ],
+ "symbols": [
+  {
+   "id": "the-heart",
+   "name": "The heart",
+   "family": "heart",
+   "box": [
+    24.7,
+    35.9,
+    15.2,
+    24.3
+   ],
+   "reads": "A glowing anatomical heart in red.",
+   "role": "Heart energy: what you feel."
+  },
+  {
+   "id": "the-brain",
+   "name": "The brain",
+   "family": "brain",
+   "box": [
+    38.3,
+    37.5,
+    17.5,
+    22.7
+   ],
+   "reads": "A glowing brain in blue beside the heart.",
+   "role": "Brain energy: what you think."
+  },
+  {
+   "id": "the-spark",
+   "name": "The meeting point",
+   "family": "light",
+   "box": [
+    34.3,
+    43.9,
+    11.2,
+    10.4
+   ],
+   "reads": "A blazing white-gold starburst where heart and brain touch.",
+   "role": "The self, where feeling and thinking meet."
+  },
+  {
+   "id": "energy-field",
+   "name": "The energy field",
+   "family": "field",
+   "box": [
+    2.4,
+    19.1,
+    76.6,
+    59.4
+   ],
+   "reads": "A toroidal field of white and golden loops around the heart and brain, like a magnet's field lines.",
+   "role": "What you are, reaching out: far larger than its source."
+  },
+  {
+   "id": "golden-field",
+   "name": "The inner field",
+   "family": "field",
+   "box": [
+    11.2,
+    26.3,
+    58.2,
+    45.5
+   ],
+   "reads": "The inner rings of golden field lines close around the organs.",
+   "role": "The warm, near field."
+  },
+  {
+   "id": "word-line",
+   "name": "Communication using words",
+   "family": "inscription",
+   "box": [
+    68.6,
+    45.9,
+    30.7,
+    5.6
+   ],
+   "reads": "A thin golden line to the right edge, labelled COMMUNICATION USING WORDS.",
+   "role": "Words: the narrowest channel."
+  },
+  {
+   "id": "word-star",
+   "name": "The word's star",
+   "family": "star",
+   "box": [
+    94.1,
+    46.3,
+    5.2,
+    4.8
+   ],
+   "reads": "A small bright star at the end of the line.",
+   "role": "A word, arriving somewhere."
+  },
+  {
+   "id": "star-inscription",
+   "name": "Written in stars",
+   "family": "inscription",
+   "box": [
+    3.2,
+    3.6,
+    81.7,
+    9.6
+   ],
+   "reads": "YOU ARE WHAT YOU THINK / YOU ARE WHAT YOU FEEL, in lettering made of dots of starlight.",
+   "role": "The motto, written in the sky."
+  },
+  {
+   "id": "star-signature",
+   "name": "Signed in stars",
+   "family": "signature",
+   "box": [
+    3.2,
+    92.5,
+    65.4,
+    4.4
+   ],
+   "reads": "PLANETARY COUNCIL in lettering made of dots of starlight.",
+   "role": "The signature, made of the same stars."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#000000",
+   "name": "Deep space",
+   "where": "the sky"
+  },
+  {
+   "hex": "#E8231E",
+   "name": "Heart red",
+   "where": "the heart"
+  },
+  {
+   "hex": "#1E6BFF",
+   "name": "Brain blue",
+   "where": "the brain"
+  },
+  {
+   "hex": "#FFB43A",
+   "name": "Field gold",
+   "where": "the inner field lines and the word line"
+  },
+  {
+   "hex": "#F4F4F4",
+   "name": "Field white",
+   "where": "the outer field lines"
+  },
+  {
+   "hex": "#FFF6D8",
+   "name": "Spark white",
+   "where": "the point where heart and brain meet"
+  }
+ ],
+ "relations": [
+  {
+   "type": "fuses",
+   "from": "the-heart",
+   "to": "the-brain",
+   "note": "Heart and brain are not opposed or ranked: they share one centre, and where they touch the picture is brightest."
+  },
+  {
+   "type": "radiates",
+   "from": "the-spark",
+   "to": "energy-field",
+   "note": "The whole field loops out of that one point: what you think and feel together is what reaches the world."
+  },
+  {
+   "type": "dwarfs",
+   "from": "energy-field",
+   "to": "word-line",
+   "note": "The field is enormous; words are one thin line. Communication using words is the smallest channel the self has, and the picture draws it that way."
+  },
+  {
+   "type": "ends",
+   "from": "word-line",
+   "to": "word-star",
+   "note": "The line ends in a single star: a word sent out becomes a point of light somewhere else."
+  },
+  {
+   "type": "spells",
+   "from": "star-inscription",
+   "to": [
+    "the-heart",
+    "the-brain"
+   ],
+   "note": "YOU ARE WHAT YOU THINK over the brain's colour, YOU ARE WHAT YOU FEEL over the heart's: the text is the caption of the two organs."
+  },
+  {
+   "type": "signs",
+   "from": "star-signature",
+   "to": "star-inscription",
+   "note": "Written and signed in the sky itself. The signature isn't added to the picture; it is made of the same stars."
+  },
+  {
+   "type": "recurs",
+   "from": "the-heart",
+   "to": [
+    "005/radiant-heart",
+    "017/radiant-heart",
+    "018/radiant-heart",
+    "001/radiant-heart"
+   ],
+   "note": "The collection's radiant heart, here at its most literal: an anatomical heart, giving off a field."
+  },
+  {
+   "type": "recurs",
+   "from": "the-brain",
+   "to": [
+    "021/neural-brain",
+    "020/glowing-brain",
+    "034/cosmic-head"
+   ],
+   "note": "The brain of №20 and №21, which received memes and signals, now a source in its own right."
+  },
+  {
+   "type": "recurs",
+   "from": "energy-field",
+   "to": [
+    "018/halo-rings",
+    "005/halo-rings",
+    "002/energy-field"
+   ],
+   "note": "The rings around Marsita and the Heart Lady, drawn as a physical field."
+  },
+  {
+   "type": "answers",
+   "from": "star-inscription",
+   "to": "008/the-cogito",
+   "note": "№8: I think, therefore I'm a problem. №39: you are what you think, and what you feel."
+  },
+  {
+   "type": "contrasts",
+   "from": "word-line",
+   "to": [
+    "021/sound-wave",
+    "038/inscription"
+   ],
+   "note": "№21 sent its signal as a great wave of sound; here words are a single thin thread. The rest is carried by the field."
+  }
+ ],
+ "reading": [
+  "The artist's favourite, and the clearest statement of the collection's metaphysics. A heart and a brain, fused at one blazing point, generate a field that fills the sky.",
+  "The text is written in stars: YOU ARE WHAT YOU THINK, YOU ARE WHAT YOU FEEL. Both, not one: the brain is blue, the heart is red, and the point where they meet is white, the brightest thing in the picture.",
+  "The field is the main event. It loops out like the field of a magnet, golden near the centre and white further out, enormous compared to the organs that make it. Literally, the heart's electrical activity is much stronger than the brain's, which is why it is easier to record; the picture turns that into a symbol: what you are reaches far beyond what you say.",
+  "Then the masterstroke: one thin line, running off to the right to a single star, labelled COMMUNICATION USING WORDS. Minimal, almost an afterthought. Words are the narrowest channel a person has, a single thread out of a field of light. It is the most modest, and the most pointed, label in the collection.",
+  "And it is signed in the same stars: PLANETARY COUNCIL. The signature is part of the sky, not a mark on it."
+ ],
+ "critique": [
+  "The best-designed image in the collection: one centre, one field, one line, two inscriptions. Nothing is extra.",
+  "The star lettering is so faint that many will miss it, which is both its charm and its risk; the signature and the motto reward a second look.",
+  "The anatomical heart and brain are stock renders; the idea of fusing them, and the field, make them the artist's.",
+  "'Communication using words' is the line people will remember: a joke and a philosophy in four words and a thread."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "The field of a person, far bigger than their words, made visible."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Thinking, feeling, energy and communication in one diagram."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Awe, quiet and warm."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Are words really the smallest part of communication?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "What are you sending out besides words?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "After it, a conversation looks like a thin line through a big field."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "The field glows; the centre burns."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Mind your field, not only your words."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Clean, symmetrical, nothing extra."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make the star lettering just bright enough to be read at first glance, so motto and signature land with the field, not after it."
+ }
+}
