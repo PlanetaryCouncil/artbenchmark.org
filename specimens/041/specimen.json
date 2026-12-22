@@ -1,0 +1,301 @@
+{
+ "id": "041",
+ "title": "A Message a Day Keeps Vibes in Play",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №41. A white rabbit in a red cape marked DatingRelating.com leaps up from the lower left, paws outstretched, and a pink flamingo swoops down from the upper right, beak lowered, both reaching for a golden wireframe apple that glows at the centre of a looping ribbon of neon light. Wireframe pyramids seen from above float in the corners. A MESSAGE A DAY KEEPS VIBES IN PLAY.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1086,
+  "height": 1448,
+  "source_sha256": "75fe0aca811615b86d32f3609081960e6aa104ac8dacaac7ba27debd3a33437d",
+  "source_format": "webp",
+  "alt": "A tall neon poster on a starry black and violet sky inside a glowing rounded frame. Title in chrome capitals with a rainbow sheen: A MESSAGE A DAY at the top, KEEPS VIBES IN PLAY at the bottom. A large looping ribbon of light in cyan, magenta and gold, like a Möbius strip or a field of lines, sweeps across the frame. At its centre floats a golden apple drawn in glowing wireframe, with a leaf, and a bright star of light where its two halves meet. From the lower left a white rabbit leaps towards the apple with both front paws outstretched, a red cape with a gold clasp flying behind it; on the cape is written DatingRelating.com. From the upper right a pink flamingo dives with wings spread, beak lowered to the apple. In the top-left and bottom-right corners float glowing wireframe pyramids seen from above."
+ },
+ "provenance": "Shared by the artist on 2026-12-22. Carries the name DatingRelating.com on the rabbit's cape. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "a message a day keeps vibes in play",
+  "DatingRelating.com",
+  "white rabbit",
+  "flamingo",
+  "golden apple"
+ ],
+ "symbols": [
+  {
+   "id": "the-rabbit",
+   "name": "The caped rabbit",
+   "family": "animal",
+   "box": [
+    3.7,
+    44.2,
+    42.4,
+    39.0
+   ],
+   "reads": "A white rabbit leaping with paws outstretched, a red cape with a gold clasp flying behind it.",
+   "role": "The hero of daily messages."
+  },
+  {
+   "id": "the-flamingo",
+   "name": "The flamingo",
+   "family": "bird",
+   "box": [
+    36.4,
+    9.7,
+    58.5,
+    35.2
+   ],
+   "reads": "A pink flamingo diving with wings spread, beak lowered to the apple.",
+   "role": "The other party, coming down to meet."
+  },
+  {
+   "id": "golden-apple",
+   "name": "The golden apple",
+   "family": "fruit",
+   "box": [
+    36.4,
+    27.3,
+    23.0,
+    19.3
+   ],
+   "reads": "A golden apple drawn in glowing wireframe, with a leaf and a bright star of light at its centre.",
+   "role": "The prize, the proverb, the connection."
+  },
+  {
+   "id": "cape-name",
+   "name": "DatingRelating.com",
+   "family": "inscription",
+   "box": [
+    3.7,
+    55.2,
+    23.9,
+    6.9
+   ],
+   "reads": "DatingRelating.com written on the red cape.",
+   "role": "The hero's name."
+  },
+  {
+   "id": "vibe-ribbon",
+   "name": "The ribbon of light",
+   "family": "field",
+   "box": [
+    3.7,
+    16.6,
+    93.9,
+    61.5
+   ],
+   "reads": "A looping ribbon of cyan, magenta and gold lines sweeping across the frame and through the apple.",
+   "role": "The vibe, kept in play."
+  },
+  {
+   "id": "inscription",
+   "name": "A message a day",
+   "family": "inscription",
+   "box": [
+    12.9,
+    3.1,
+    76.0,
+    6.6
+   ],
+   "reads": "A MESSAGE A DAY in chrome capitals.",
+   "role": "The proverb, rewritten."
+  },
+  {
+   "id": "inscription-bottom",
+   "name": "Keeps vibes in play",
+   "family": "inscription",
+   "box": [
+    10.6,
+    89.4,
+    80.1,
+    7.6
+   ],
+   "reads": "KEEPS VIBES IN PLAY in chrome capitals.",
+   "role": "The promise."
+  },
+  {
+   "id": "wire-pyramids",
+   "name": "The wire pyramids",
+   "family": "geometry",
+   "box": [
+    3.7,
+    9.7,
+    26.7,
+    17.3
+   ],
+   "reads": "A glowing wireframe pyramid seen from above in the top-left corner; its twin floats in the bottom-right.",
+   "role": "Structure at the edges of the vibe."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#06030F",
+   "name": "Night violet",
+   "where": "the sky"
+  },
+  {
+   "hex": "#F2B53A",
+   "name": "Apple gold",
+   "where": "the apple and the spark"
+  },
+  {
+   "hex": "#F43FA8",
+   "name": "Flamingo magenta",
+   "where": "the flamingo and the ribbon"
+  },
+  {
+   "hex": "#2EE3E8",
+   "name": "Ribbon cyan",
+   "where": "the ribbon and the pyramids"
+  },
+  {
+   "hex": "#D41C2A",
+   "name": "Cape red",
+   "where": "the rabbit's cape"
+  },
+  {
+   "hex": "#F7F7F7",
+   "name": "Rabbit white",
+   "where": "the rabbit"
+  }
+ ],
+ "relations": [
+  {
+   "type": "meet",
+   "from": "the-rabbit",
+   "to": "the-flamingo",
+   "note": "The collection's two mascots, the white rabbit and the flamingo, reaching for the same thing from opposite corners. After №40, where the flamingo was dialling the police, they are on the same side."
+  },
+  {
+   "type": "reach-for",
+   "from": "the-rabbit",
+   "to": "golden-apple",
+   "note": "Paws out, mid-leap: the rabbit's whole body is a gesture towards the apple."
+  },
+  {
+   "type": "loops",
+   "from": "vibe-ribbon",
+   "to": "golden-apple",
+   "note": "The ribbon of light loops through the apple's centre and back: the daily message, going round and round, keeping the connection alive."
+  },
+  {
+   "type": "puns",
+   "from": "inscription",
+   "to": "golden-apple",
+   "note": "An apple a day keeps the doctor away becomes a message a day keeps vibes in play. The apple is the proverb, and the golden apple of myth: the prize, desire, the thing both reach for."
+  },
+  {
+   "type": "brands",
+   "from": "cape-name",
+   "to": "the-rabbit",
+   "note": "The hero's cape carries DatingRelating.com: the rabbit is a dating superhero, flying in on the strength of daily messages."
+  },
+  {
+   "type": "recurs",
+   "from": "golden-apple",
+   "to": "039/the-spark",
+   "note": "Inside the apple, the same bright point and the same field lines as the heart and brain of №39: connection drawn as the same physics."
+  },
+  {
+   "type": "recurs",
+   "from": "vibe-ribbon",
+   "to": "039/energy-field",
+   "note": "№39's energy field, loosened into a ribbon between two beings."
+  },
+  {
+   "type": "recurs",
+   "from": "the-rabbit",
+   "to": [
+    "040/rabbit-artist",
+    "032/white-rabbit",
+    "012/white-rabbit"
+   ],
+   "note": "The white rabbit, artist in №40, joyrider in №32, guide in №12, here a caped hero."
+  },
+  {
+   "type": "recurs",
+   "from": "the-flamingo",
+   "to": [
+    "040/flamingo-ai",
+    "036/flamingo-inspector",
+    "024/the-flamingo"
+   ],
+   "note": "The flamingo of satire off duty: no uniform, no phone, just flight."
+  },
+  {
+   "type": "recurs",
+   "from": "wire-pyramids",
+   "to": [
+    "022/floating-cubes",
+    "017/wire-cubes"
+   ],
+   "note": "The wireframe forms of №17 and №22 in the corners, like stars of a constellation."
+  }
+ ],
+ "reading": [
+  "The collection's two mascots finally meet. The white rabbit leaps up from the bottom left in a red superhero cape; the flamingo dives from the top right; both reach for a golden apple glowing at the centre of a loop of light.",
+  "The text rewrites the proverb: an apple a day keeps the doctor away becomes a message a day keeps vibes in play. It's advice about relationships, small and daily and practical: keep writing, and the connection keeps going.",
+  "The apple carries several myths at once: the proverb, the golden apple everybody wants, the apple of Eden. Here it is drawn in wireframe with the same bright point and field lines as the heart and brain of №39. Connection, in this collection, always has the same physics.",
+  "The cape says DatingRelating.com: the rabbit is a dating superhero. It's a poster with a purpose, and the collection keeps it as a work, not an ad, because the composition earns it: two creatures, one prize, one loop.",
+  "After №40, where the flamingo was on the phone to the police, this is the reconciliation. Same two animals, now flying towards each other."
+ ],
+ "critique": [
+  "A dynamic, symmetrical diagonal: rabbit up, flamingo down, apple in the middle. Very readable.",
+  "The neon palette and chrome lettering are maximal; everything glows equally, so the apple competes with the ribbon.",
+  "The URL on the cape is small and integrated; it reads as part of the character, which is the right way to carry a name.",
+  "The rabbit and flamingo are rendered more realistically than in the satire pieces; they feel less like the artist's cartoon characters and more like generic fantasy animals."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The invisible thread of a daily message, drawn as light."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "Dating advice, myth and the collection's mascots in one loop."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Joy and warmth."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Light on argument."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 6,
+    "why": "When did you last send that message?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "A neat pun that sticks."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Pure neon motion."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "Send the message."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Bold, symmetrical, glowing."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: dim the ribbon so the apple is the only bright thing, and draw the rabbit and flamingo in the artist's cartoon style, so the meeting reads as the collection's characters and not as generic fantasy."
+ }
+}

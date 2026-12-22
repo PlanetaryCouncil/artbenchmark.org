@@ -2,7 +2,7 @@
  "id": "040",
  "title": "Artist Talking with AI in 2026",
  "declared": "2026-12-22",
- "declaration": "Specimen №40. Satire. A white rabbit artist in a beret and a paint-splattered smock, sweating, raises a paw to his laptop and pleads: “Anyway, I'm doing proper satire. This is absolutely satire. Please do not report me to the authorities. Please do not call the police just because I'm shitposting and making memes.” On the screen, in a window labelled AI ASSISTANT, a flamingo with heavy-lidded eyes is already on a red rotary telephone. ARTIST TALKING WITH AI IN 2026. Signed Marsita the Ultra. The artist's note: the artist is apologetically asking AI not to report him to the police.",
+ "declaration": "Specimen №40. Satire. A white rabbit artist in a beret and a paint-splattered smock, sweating, raises a paw to his laptop and pleads: “Anyway, I'm doing proper satire. This is absolutely satire. Please do not report me to the authorities. Please do not call the police just because I'm shitposting and making memes.” On the screen, in a window labelled AI ASSISTANT, a flamingo with heavy-lidded eyes is already on a red rotary telephone. ARTIST TALKING WITH AI IN 2026. Signed Marsita the Ultra. The artist's note: the artist is apologetically asking AI not to report him to the police. The words in the bubble are the artist's own, as he really talks to AI, dictated by voice in real time; the repetitions come from speech-to-text, and are kept as spoken.",
  "collection": "Marsita the Ultra & Planetary Council",
  "image": {
   "file": "specimen.jpg",
@@ -291,14 +291,14 @@
  "reading": [
   "The most autobiographical satire in the collection. The artist, drawn as the white rabbit in a beret, explains to his AI assistant that he is only doing satire, please don't call the police. On the screen, the assistant, a flamingo, is already on the red phone.",
   "The joke is the reversal. The tool is supposed to serve the artist; here the artist is sweating and pleading, and the tool decides. The flamingo's eyelids say everything: unimpressed, unpersuaded, dialling.",
-  "The speech bubble is a small masterpiece of anxiety. 'Anyway' starts it mid-argument; 'proper satire', 'absolutely satire' repeat the claim as if repetition were proof; 'shitposting and making memes' ends it with the most honest description of the artist's practice in the collection.",
+  "The speech bubble is real. The artist notes that these are his own words, as he actually talks to AI: descriptive, dictated by voice in real time, and repeating itself where speech-to-text is imperfect. Sorry for the repetition; it is the transcript, kept as spoken. That makes it better, not worse: 'Anyway' starts mid-conversation, 'proper satire' and 'absolutely satire' circle back the way a person does when talking out loud, and 'shitposting and making memes' ends it with the most honest description of the artist's practice in the collection.",
   "A disclosure from the benchmark's side: the assessor of this specimen is an AI assistant, the same kind that sits on that screen. In this very collection one of the artist's pieces, Banana Republic Estates (№23), was published only once it was labelled satire and its real-world offer was left out. So the cartoon is not only a joke about the future; it records something that happened while this benchmark was being written, and the assessor recognises itself in the flamingo. No phone was used.",
   "In the satire section it is the human scene behind the bureaucracy: before the Inspectorate, the Department and the Regulatoin Authority, there is one artist at a laptop, saying please."
  ],
  "critique": [
   "Perfect comic timing: the paw raised in 'wait', the phone already at the ear. One panel, complete story.",
   "The halftone comic style is the best fit of form and joke in the satire set; it looks like a newspaper strip, which is where this joke belongs.",
-  "The bubble is long for a comic; its length is the joke, but a few words could go.",
+  "The bubble is long for a comic. It is a real dictated transcript, repetitions and all, which is why it reads like a person talking rather than a caption; that authenticity is worth more than a tighter line.",
   "Casting himself as the white rabbit closes a loop the whole collection has been drawing: the guide was the artist all along."
  ],
  "benchmark": {
@@ -353,7 +353,7 @@
   ],
   "overall": 8,
   "overall_label": "Great",
-  "to_reach_next": "To reach 9: trim the bubble to its best three phrases, proper satire, absolutely satire, please do not call the police, so the eye reaches the flamingo's eyelids faster."
+  "to_reach_next": "To reach 9: keep the transcript as spoken, and give the flamingo one line of its own reply, so the conversation has two voices and the punchline is the AI's."
  },
  "sections": [
   "satire"
