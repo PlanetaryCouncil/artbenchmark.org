@@ -1,0 +1,382 @@
+{
+ "id": "035",
+ "title": "Offence: Posting a Joke",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №35. Satire. A live broadcast from a wood-panelled courtroom: an elderly man in a hospital bed, surrounded by nurses and doctors, is sentenced for posting a joke. A flamingo judge in a barrister's wig announces that the appeal hearing is scheduled for November 2028; a flamingo surgeon in scrubs, holding giant shears to a curtain, says “We will chop off your balls first.” The banner: OFFENCE: POSTING A JOKE. PENALTY: CHOP HIS BALLS OFF. Department of Sufficiently Inadequate Satire. The artist's note: this is satire, because a pink flamingo does not chop off balls in a courtroom. True story.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "18ea6366bef18250e58d5a462a7fb4a185fee23ac5f60d8f453e4d11e0b4ae24",
+  "source_format": "webp",
+  "alt": "A square, painted news image in a crowded, wood-panelled English-style courtroom. Top left a red LIVE badge. On the bench, under a crest of a pink flamingo and a white rabbit between laurels, sits a pink flamingo judge in a curled white wig and black robe; a speech bubble from the bench reads: The appeal hearing is scheduled for November 2028. In the well of the court, an elderly grey-haired man in a cardigan and tie lies propped up in a hospital bed, looking sideways with weary disbelief. Nurses and doctors stand around him with a clipboard, stethoscopes and a heart monitor on a drip stand. Beside the bed a flamingo in teal scrubs, surgical cap and glasses holds enormous red-handled shears to a blue curtain hung over the bed rail, on which are drawn two cartoonish hairy testicles. His bubble says: We will chop off your balls first. Members of the public watch from the benches. At the bottom a news banner: OFFENCE: POSTING A JOKE, and in red, PENALTY: CHOP HIS BALLS OFF, and under it, in gold serif capitals: DEPARTMENT OF SUFFICIENTLY INADEQUATE SATIRE."
+ },
+ "provenance": "Shared by the artist on 2026-12-22. Satire. Unsigned; issued under the name of the Department of Sufficiently Inadequate Satire. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "satire",
+  "Department of Sufficiently Inadequate Satire",
+  "posting a joke",
+  "pink flamingo"
+ ],
+ "symbols": [
+  {
+   "id": "flamingo-surgeon",
+   "name": "The flamingo surgeon",
+   "family": "figure",
+   "box": [
+    65.4,
+    19.9,
+    27.5,
+    61.4
+   ],
+   "reads": "A pink flamingo in teal scrubs, cap and glasses, holding enormous red-handled shears.",
+   "role": "The executioner of the sentence."
+  },
+  {
+   "id": "surgeon-bubble",
+   "name": "Balls first",
+   "family": "speech",
+   "box": [
+    73.4,
+    2.8,
+    25.5,
+    21.1
+   ],
+   "reads": "A speech bubble: We will chop off your balls first.",
+   "role": "Punishment before process."
+  },
+  {
+   "id": "flamingo-judge",
+   "name": "The flamingo judge",
+   "family": "figure",
+   "box": [
+    30.7,
+    2.8,
+    21.5,
+    16.7
+   ],
+   "reads": "A flamingo in a curled white wig and black robe on the bench.",
+   "role": "The court of satire, presiding."
+  },
+  {
+   "id": "clerk-bubble",
+   "name": "The appeal date",
+   "family": "speech",
+   "box": [
+    1.1,
+    7.8,
+    26.0,
+    17.2
+   ],
+   "reads": "A speech bubble: The appeal hearing is scheduled for November 2028.",
+   "role": "Justice, two years away."
+  },
+  {
+   "id": "the-defendant",
+   "name": "The defendant",
+   "family": "figure",
+   "box": [
+    24.3,
+    31.1,
+    21.9,
+    17.9
+   ],
+   "reads": "An elderly man in a cardigan and tie propped up in a hospital bed, looking sideways in weary disbelief.",
+   "role": "The joker on trial."
+  },
+  {
+   "id": "hospital-bed",
+   "name": "The hospital bed",
+   "family": "object",
+   "box": [
+    15.6,
+    36.7,
+    57.8,
+    44.7
+   ],
+   "reads": "A hospital bed on wheels with a blue curtain hung on the rail.",
+   "role": "The dock, on wheels."
+  },
+  {
+   "id": "the-shears",
+   "name": "The shears",
+   "family": "tool",
+   "box": [
+    42.3,
+    45.5,
+    26.7,
+    12.4
+   ],
+   "reads": "Huge garden shears with red handles held to the curtain.",
+   "role": "The penalty's instrument, absurdly oversized."
+  },
+  {
+   "id": "the-balls",
+   "name": "The cartoon balls",
+   "family": "body",
+   "box": [
+    35.1,
+    57.8,
+    17.1,
+    14.4
+   ],
+   "reads": "Two cartoonish hairy testicles drawn on the curtain.",
+   "role": "The target, as a drawing: violence made a cartoon."
+  },
+  {
+   "id": "medical-team",
+   "name": "The medical team",
+   "family": "figure",
+   "box": [
+    0.0,
+    16.7,
+    66.2,
+    45.5
+   ],
+   "reads": "Nurses and doctors around the bed, one taking notes on a clipboard, one at a heart monitor.",
+   "role": "The process attending the patient."
+  },
+  {
+   "id": "dept-crest",
+   "name": "The crest",
+   "family": "heraldry",
+   "box": [
+    49.8,
+    2.2,
+    21.5,
+    13.3
+   ],
+   "reads": "A navy shield with a pink flamingo and a white rabbit between laurels, above the bench.",
+   "role": "The Department's arms, over the court."
+  },
+  {
+   "id": "live-badge",
+   "name": "LIVE",
+   "family": "badge",
+   "box": [
+    1.6,
+    1.6,
+    19.5,
+    6.4
+   ],
+   "reads": "A red broadcast badge: LIVE.",
+   "role": "Justice as live television."
+  },
+  {
+   "id": "the-gallery",
+   "name": "The public gallery",
+   "family": "figure",
+   "box": [
+    87.7,
+    28.7,
+    12.3,
+    51.0
+   ],
+   "reads": "Men in suits watching from the benches.",
+   "role": "The audience."
+  },
+  {
+   "id": "offence-banner",
+   "name": "Offence and penalty",
+   "family": "inscription",
+   "box": [
+    1.6,
+    82.9,
+    97.3,
+    11.2
+   ],
+   "reads": "OFFENCE: POSTING A JOKE. PENALTY: CHOP HIS BALLS OFF.",
+   "role": "The punchline as a news ticker."
+  },
+  {
+   "id": "department-name",
+   "name": "The Department",
+   "family": "inscription",
+   "box": [
+    11.2,
+    95.3,
+    76.6,
+    3.4
+   ],
+   "reads": "DEPARTMENT OF SUFFICIENTLY INADEQUATE SATIRE in gold serif capitals.",
+   "role": "The issuer: D.O.S.I.S."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#5A3620",
+   "name": "Courtroom oak",
+   "where": "the panelling and the benches"
+  },
+  {
+   "hex": "#F07FA6",
+   "name": "Flamingo pink",
+   "where": "the judge and the surgeon"
+  },
+  {
+   "hex": "#8FB5D8",
+   "name": "Curtain blue",
+   "where": "the bed curtain"
+  },
+  {
+   "hex": "#2F5F9E",
+   "name": "Scrubs blue",
+   "where": "the nurses' and doctor's scrubs"
+  },
+  {
+   "hex": "#C8202A",
+   "name": "Broadcast red",
+   "where": "LIVE and the penalty line"
+  },
+  {
+   "hex": "#F4EAD6",
+   "name": "Newsprint cream",
+   "where": "the banner and the bubbles"
+  }
+ ],
+ "relations": [
+  {
+   "type": "sentences",
+   "from": "offence-banner",
+   "to": "the-defendant",
+   "note": "The offence and the penalty, set side by side in a news ticker: a joke, and a punishment out of all proportion to it."
+  },
+  {
+   "type": "delays",
+   "from": "clerk-bubble",
+   "to": "surgeon-bubble",
+   "note": "The appeal is in November 2028; the balls go first. Justice is slow, punishment is immediate: the whole joke in two bubbles."
+  },
+  {
+   "type": "presides",
+   "from": "flamingo-judge",
+   "to": "dept-crest",
+   "note": "The judge sits under the crest of flamingo and rabbit: the court belongs to the satire department itself."
+  },
+  {
+   "type": "threatens",
+   "from": "the-shears",
+   "to": "the-balls",
+   "note": "Garden shears against a cartoon on a curtain: the violence is drawn as absurdly as possible, so nobody can mistake it for a real one."
+  },
+  {
+   "type": "attends",
+   "from": "medical-team",
+   "to": "the-defendant",
+   "note": "The defendant is old and in hospital, and the court comes to him anyway, with nurses taking notes. Nothing stops the process."
+  },
+  {
+   "type": "broadcasts",
+   "from": "live-badge",
+   "to": "the-gallery",
+   "note": "LIVE: punishment as public entertainment, and the gallery is full."
+  },
+  {
+   "type": "recurs",
+   "from": "dept-crest",
+   "to": "024/the-shield",
+   "note": "The flamingo-and-rabbit shield of №24's Department of Public Information and Inadequate Satire, now over a judge's bench."
+  },
+  {
+   "type": "renames",
+   "from": "department-name",
+   "to": "024/the-name",
+   "note": "№24's satire was inadequate; this department's is sufficiently inadequate. The bureaucracy grows."
+  },
+  {
+   "type": "promotes",
+   "from": "flamingo-judge",
+   "to": [
+    "019/flamingo",
+    "024/the-flamingo"
+   ],
+   "note": "№19's flamingo graduated with a mortarboard, №24 put it on the arms; now it wears a wig and holds court."
+  },
+  {
+   "type": "echoes",
+   "from": "offence-banner",
+   "to": [
+    "019/inspectorate-seal",
+    "034/congrats"
+   ],
+   "note": "The Inspectorate of Satire of №19 licensed jokes; №34 awarded a medal for the obvious; №35 shows what happens to the unlicensed."
+  },
+  {
+   "type": "echoes",
+   "from": "offence-banner",
+   "to": "023/the-promises",
+   "note": "№23 had to be labelled satire. Here, posting a joke is the offence: the reason the labels exist."
+  }
+ ],
+ "reading": [
+  "A courtroom sketch from a world where jokes are crimes. An old man in a hospital bed is on trial for posting one, and the sentence, read out on a live news ticker, is grotesque: chop his balls off.",
+  "Two speech bubbles carry the satire. From the bench: the appeal is scheduled for November 2028. From the surgeon: we will chop off your balls first. Process slow, punishment fast. The joke is aimed at a system that punishes before it listens.",
+  "The executioners are flamingos, the collection's mascot of satire, in a wig and in scrubs. The violence is a cartoon drawn on a curtain and the instrument is a pair of garden shears. Everything is pushed to absurdity, which is how satire signals itself: no court looks like this.",
+  "The artist's note says it plainly: this is satire, because a pink flamingo does not chop off balls in a courtroom. True story. In the collection the line is part of the work, like the satire label on №23: reality has become strange enough that the obvious needs saying.",
+  "The Department has a new name: Sufficiently Inadequate Satire, D.O.S.I.S. for short. In Latin and several European languages, a dose."
+ ],
+ "critique": [
+  "The two bubbles are perfectly timed; the joke is in the contrast between their tenses, and it lands.",
+  "The crowd of extras (nurses, doctors, public) is well painted but generic; the defendant's weary sideways look is the only human note, and it is the best one.",
+  "The banner says the punchline in capitals after the picture has already said it; it is news-ticker style, but it doubles the joke.",
+  "Crude by design. The crudeness is the measure of how absurd the punishment is, and the picture is aware of it."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The disproportion of punishing speech, made impossible to miss."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Slow appeals, fast penalties, live media and a joke on trial, in one courtroom."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A laugh with a wince."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "It will start the argument about speech and punishment immediately."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "When does a joke become an offence, and who decides?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The two bubbles are memorable; the rest confirms."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Crowded, loud and live."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "Mostly to keep posting jokes."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Well painted, but crowded with extras."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: clear the extras and give the defendant the whole bed, so his weary face, the two bubbles and the shears are the only things in the room."
+ },
+ "sections": [
+  "satire"
+ ]
+}

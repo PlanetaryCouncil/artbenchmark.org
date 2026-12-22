@@ -6,7 +6,7 @@
 // Generated:       specimens/NNN/index.html and specimens/lexicon.json.
 // Never edit the generated files by hand; edit the JSON and re-run.
 
-import { readdir, readFile, writeFile, access } from 'node:fs/promises';
+import { readdir, readFile, writeFile, access, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
@@ -148,7 +148,7 @@ for (const [n, id] of ids.entries()) {
 
     <main id="main" class="specimen">
       <section class="specimen-head">
-        <p class="eyebrow">Specimen №${num} · declared ${esc(s.declared)} · ${esc(s.symbols.length)} building blocks</p>
+        <p class="eyebrow">Specimen №${num} · declared ${esc(s.declared)} · ${esc(s.symbols.length)} building blocks${(s.sections || []).includes('satire') ? ' · <a href="../../satire/">Satire</a>' : ''}</p>
         <h1>${esc(s.title)}</h1>
         <p class="description">${esc(s.declaration)}</p>
       </section>
@@ -279,7 +279,7 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
       <section class="specimen-head">
         <p class="eyebrow">The collection · ${ids.length} specimens · ${Object.keys(lexicon).length} building blocks</p>
         <h1>Specimens</h1>
-        <p class="description">Works declared artifacts and taken apart. Every symbol is cut out, named and read; the relations between symbols are recorded; each work is scored against the provisional benchmark. Symbols that recur become a vocabulary.</p>
+        <p class="description">Works declared artifacts and taken apart. Every symbol is cut out, named and read; the relations between symbols are recorded; each work is scored against the provisional benchmark. Symbols that recur become a vocabulary. The satirical works are also gathered in <a href="${R}satire/">the satire section</a>.</p>
       </section>
       <section aria-labelledby="all-title">
         <div class="figure-heading"><h2 id="all-title">All specimens</h2><span>newest first</span></div>
@@ -307,6 +307,68 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
 </html>
 `);
 console.log(`specimens/index.html  (${ids.length} specimens)`);
+
+// The satire section: specimens tagged "satire" in specimen.json "sections".
+const satireIds = ids.filter(id => (all[id].sections || []).includes('satire'));
+const satireDir = join(root, 'satire');
+await mkdir(satireDir, { recursive: true });
+await writeFile(join(satireDir, 'index.html'), `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffbee">
+  <meta name="color-scheme" content="light">
+  <title>Satire | Art Benchmark</title>
+  <meta name="description" content="Satire from Marsita the Ultra and Planetary Council: ${satireIds.length} works, taken apart into their building blocks and scored. Issued under the Department of Sufficiently Inadequate Satire.">
+  <link rel="canonical" href="${SITE}/satire/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Art Benchmark">
+  <meta property="og:url" content="${SITE}/satire/">
+  <meta property="og:title" content="Satire: the Department of Sufficiently Inadequate Satire">
+  <meta property="og:image" content="${SITE}/specimens/${satireIds.at(-1)}/${all[satireIds.at(-1)].image.file}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../specimens/specimen.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Art Benchmark home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
+        <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
+      </a>
+      <span class="status"><span aria-hidden="true"></span> ${satireIds.length} satirical works</span>
+    </header>
+    <main id="main" class="specimen">
+      <section class="specimen-head">
+        <p class="eyebrow">The collection · Satire · ${satireIds.length} works</p>
+        <h1>Satire</h1>
+        <p class="description">Satire is art, so it lives here with the rest, taken apart and scored like every other specimen. Every work on this page is satire: exaggeration, parody and mockery, not statements of fact, offers or threats. It has come to this: reality is now absurd enough that an artist has to label his own jokes. So, for the record, a pink flamingo does not chop off balls in a courtroom. True story.</p>
+        <p class="description">Issued, in order of founding, by the Joke Regulation Authority and its Inspectorate of Satire (№19), the Department of Public Information and Inadequate Satire (№24) and the Department of Sufficiently Inadequate Satire (№35).</p>
+      </section>
+      <section aria-labelledby="satire-title">
+        <div class="figure-heading"><h2 id="satire-title">Satirical works</h2><span>newest first</span></div>
+        <ol class="tiles">${[...satireIds].reverse().map(id => tile(id, '../')).join('')}
+        </ol>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
+      <nav aria-label="Find us elsewhere">
+        <a href="../">The benchmark</a>
+        <a href="../specimens/">All specimens</a>
+        <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
+`);
+console.log(`satire/index.html  (${satireIds.length} satirical works)`);
 
 // The homepage shows the specimens too, between the SPECIMENS markers in /index.html.
 const homePath = join(root, 'index.html');

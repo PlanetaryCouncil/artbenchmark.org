@@ -352,5 +352,8 @@
   "overall": 7,
   "overall_label": "Really good",
   "to_reach_next": "To reach 8: add one absurd detail that only this artist would put there, a flamingo by the pool or a white rabbit on the passport, so the satire is signed by its world and not only by its copy."
- }
+ },
+ "sections": [
+  "satire"
+ ]
 }
