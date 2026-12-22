@@ -1,0 +1,309 @@
+{
+ "id": "038",
+ "title": "AI Allows People to Accomplish Empathy Through Multiple Perspectives",
+ "declared": "2026-12-22",
+ "declaration": "Specimen №38. Six faces in profile, of different ages and origins, look outward from a ring of overlapping translucent circles, each circle holding a landscape, a river, mountains or a city, above a glowing Earth, with the words: AI allows people to accomplish empathy through multiple perspectives. The artist's note: “AI empathy.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "308594587df26058df218aac5b18e1e71b01d307f0a99af2b84d37369988c4eb",
+  "source_format": "webp",
+  "alt": "A square, luminous image in pale gold, lavender and sky blue. Overlapping translucent circles, like a flower of life, fill the frame; inside them small scenes glow: a valley with mountains, a lake with trees, a city skyline by water, a sunrise at the top. Around the circles, six human faces in profile with closed or uplifted eyes look outward: a young Black woman and a young woman with curly hair at the top, an older white-bearded man at left, a young man with curly hair at right, and a young East Asian woman and a young Black woman lower down. At the bottom, the curve of the Earth at night with city lights, wrapped in ribbons of light. In the centre, in serif type, dark with gold accents: AI allows people to accomplish empathy through multiple perspectives."
+ },
+ "provenance": "Shared by the artist on 2026-12-22. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "AI empathy",
+  "multiple perspectives"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "The statement",
+   "family": "inscription",
+   "box": [
+    20.7,
+    29.5,
+    59.0,
+    34.3
+   ],
+   "reads": "AI allows people to accomplish empathy through multiple perspectives, in serif type with gold accents.",
+   "role": "The claim."
+  },
+  {
+   "id": "the-faces",
+   "name": "The six faces",
+   "family": "figure",
+   "box": [
+    3.2,
+    0.0,
+    94.9,
+    73.4
+   ],
+   "reads": "Six faces in profile, of different ages and origins, around the circles.",
+   "role": "The multiple perspectives."
+  },
+  {
+   "id": "the-elder",
+   "name": "The elder",
+   "family": "figure",
+   "box": [
+    3.2,
+    24.7,
+    23.1,
+    31.1
+   ],
+   "reads": "An older man with white hair and beard in profile, looking left.",
+   "role": "Age among the perspectives."
+  },
+  {
+   "id": "faces-left",
+   "name": "The faces on the left",
+   "family": "figure",
+   "box": [
+    3.2,
+    0.0,
+    23.1,
+    73.4
+   ],
+   "reads": "A young woman at the top, the elder, and a young East Asian woman below, all facing left.",
+   "role": "Looking one way."
+  },
+  {
+   "id": "faces-right",
+   "name": "The faces on the right",
+   "family": "figure",
+   "box": [
+    76.6,
+    0.0,
+    21.5,
+    73.4
+   ],
+   "reads": "A young woman with curly hair, a young man with curly hair and a young woman below, all facing right.",
+   "role": "Looking the other way."
+  },
+  {
+   "id": "the-circles",
+   "name": "The overlapping circles",
+   "family": "geometry",
+   "box": [
+    12.0,
+    11.2,
+    76.6,
+    77.4
+   ],
+   "reads": "Translucent overlapping circles forming a flower-of-life pattern.",
+   "role": "Empathy as the overlap."
+  },
+  {
+   "id": "the-landscapes",
+   "name": "The worlds",
+   "family": "landscape",
+   "box": [
+    29.5,
+    2.4,
+    50.2,
+    23.9
+   ],
+   "reads": "Small glowing scenes inside the circles: mountains, a lake with trees, a valley at sunrise.",
+   "role": "Each perspective's place."
+  },
+  {
+   "id": "the-city",
+   "name": "The city",
+   "family": "architecture",
+   "box": [
+    60.6,
+    15.2,
+    19.1,
+    10.8
+   ],
+   "reads": "A city skyline by the water inside one of the circles.",
+   "role": "The urban perspective."
+  },
+  {
+   "id": "the-earth",
+   "name": "The Earth",
+   "family": "planet",
+   "box": [
+    12.0,
+    70.2,
+    78.1,
+    29.8
+   ],
+   "reads": "The curve of the Earth at night with city lights.",
+   "role": "One shared ground."
+  },
+  {
+   "id": "light-ribbons",
+   "name": "The ribbons of light",
+   "family": "light",
+   "box": [
+    0.0,
+    75.0,
+    100.0,
+    25.0
+   ],
+   "reads": "Ribbons of lavender and gold light wrapping around the Earth.",
+   "role": "Connection, as light."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#FFF4DC",
+   "name": "Dawn white",
+   "where": "the centre and the light"
+  },
+  {
+   "hex": "#E9B865",
+   "name": "Empathy gold",
+   "where": "the word empathy and the glow"
+  },
+  {
+   "hex": "#9C8FD8",
+   "name": "Lavender haze",
+   "where": "the clouds and the ribbons"
+  },
+  {
+   "hex": "#5FA6E0",
+   "name": "Sky blue",
+   "where": "the edges and the Earth's rim"
+  },
+  {
+   "hex": "#8A5A3A",
+   "name": "Skin bronze",
+   "where": "the faces"
+  },
+  {
+   "hex": "#1E1C2A",
+   "name": "Ink",
+   "where": "the text"
+  }
+ ],
+ "relations": [
+  {
+   "type": "surround",
+   "from": "the-faces",
+   "to": "inscription",
+   "note": "Six faces around one sentence, each looking a different way: the multiple perspectives, drawn literally."
+  },
+  {
+   "type": "overlap",
+   "from": "the-circles",
+   "to": "the-faces",
+   "note": "The circles overlap where the faces' fields of view would meet. Empathy as the overlapping part of the diagram."
+  },
+  {
+   "type": "hold",
+   "from": "the-circles",
+   "to": "the-landscapes",
+   "note": "Each circle holds a world: a valley, a lake, a city. Every perspective comes with a place."
+  },
+  {
+   "type": "grounds",
+   "from": "the-earth",
+   "to": "the-circles",
+   "note": "Everything rests on one planet, lit at night, wrapped in ribbons of light."
+  },
+  {
+   "type": "highlights",
+   "from": "inscription",
+   "to": "the-elder",
+   "note": "Gold on 'empathy' and on 'spect' in perspectives: the eye is pointed to the word and to seeing."
+  },
+  {
+   "type": "extends",
+   "from": "inscription",
+   "to": "033/manifesto",
+   "note": "№33: the more perspectives you absorb, the bigger you become. №38 adds what it is for: empathy."
+  },
+  {
+   "type": "recurs",
+   "from": "the-circles",
+   "to": [
+    "005/halo-rings",
+    "022/sacred-nodes"
+   ],
+   "note": "The rings and sacred geometry of №5 and №22, made into a diagram of shared viewpoints."
+  },
+  {
+   "type": "recurs",
+   "from": "the-earth",
+   "to": "022/the-globe",
+   "note": "№22 hacked the planet; №38 shares it."
+  },
+  {
+   "type": "contrasts",
+   "from": "inscription",
+   "to": "034/inscription",
+   "note": "The other face of the AI debate: №34 mocked the detectors; №38 says what AI can do for people."
+  }
+ ],
+ "reading": [
+  "The sincere side of the collection. After the satire, a plain claim: AI allows people to accomplish empathy through multiple perspectives.",
+  "The picture is a diagram of that sentence. Six faces of different ages and origins look out from a ring of overlapping circles; inside the circles are their worlds, a valley, a lake, a city. Where the circles overlap, the worlds share space. Empathy is the overlap.",
+  "Nobody in the picture looks at anybody else. They all look outward, eyes calm. The empathy is not in eye contact but in the arrangement: they are held in one pattern, over one Earth.",
+  "The claim is that AI is the machine for this: it lets one person take many viewpoints, try on many lives, as the artist does across this collection, rabbit, flamingo, hacker, sloth. It is the moral of the Cultural Multiversity (№33): absorb perspectives, and empathy follows."
+ ],
+ "critique": [
+  "Beautiful and balanced, and very close to the standard look of inspirational AI imagery: soft light, diverse profiles, glowing Earth.",
+  "The sentence does all the arguing; the image illustrates rather than tests it.",
+  "'Accomplish empathy' is an unusual phrase, as if empathy were a task; it is the most interesting thing in the text and the picture does not pick it up.",
+  "None of the artist's own symbols appear; without the text it could belong to anyone."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Empathy as an overlap of worlds, made into a diagram."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A thesis about AI and understanding in one sentence and one pattern."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Calm warmth."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Can AI really produce empathy? The claim invites the question."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Whose perspective have you tried on lately?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "An agreeable message, gently put."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Soft, luminous, low-key."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To look from somewhere else."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Balanced, luminous, harmonious."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let one of the faces be the artist's own world, a rabbit, a flamingo, Marsita, so the 'multiple perspectives' include the strange ones too, and empathy is tested rather than just declared."
+ }
+}
