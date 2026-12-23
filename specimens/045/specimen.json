@@ -1,0 +1,315 @@
+{
+ "id": "045",
+ "title": "Rizlas Should Be in First Aid Kits",
+ "declared": "2026-12-23",
+ "declaration": "Specimen №45. Satire. Two paramedics in green uniforms, a sceptical white rabbit with folded arms and a smug flamingo, stand over an open green first aid kit: bandages, plasters, a packet of Rizla rolling papers and a jar of cannabis buds labelled NATURAL PAINKILLER. RIZLAS SHOULD BE IN FIRST AID KITS. Signed Marsita the Ultra. Marsita the Ultra & Planetary Council support the legalisation of cannabis and an end to the war on drugs: treating drug use as a matter of health and personal freedom rather than criminal punishment.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "8bde9a2e91e5da16437e7ad883c1108f9f88125037cff24941d7d75b9f80b45d",
+  "source_format": "webp",
+  "alt": "A square comic illustration on cream paper in green, pink and black with halftone texture. Headline in heavy black capitals: RIZLAS SHOULD BE IN FIRST AID KITS. On the left, a white rabbit in a dark green paramedic uniform with a white cross on the chest and shoulder, a radio and a wristwatch, arms folded, giving a sideways sceptical look. On the right, a pink flamingo in the same uniform, heavy-lidded and smug, beak open, pointing a wing into the kit. Between them an open green first aid case with a white cross on the lid holds rolled bandages, sticking plasters, a blue packet of RIZLA+ rolling papers, another bandage roll and a glass jar of green cannabis buds with a leaf on its label and the words NATURAL PAINKILLER. Bottom right: MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-23. Satire, and a stated position: support for legalisation and an end to the war on drugs. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Rizlas should be in first aid kits",
+  "legalisation",
+  "end the war on drugs",
+  "cannabis",
+  "natural painkiller",
+  "satire"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "The headline",
+   "family": "inscription",
+   "box": [
+    9.6,
+    2.4,
+    78.9,
+    17.5
+   ],
+   "reads": "RIZLAS SHOULD BE IN FIRST AID KITS in heavy black capitals.",
+   "role": "The proposal."
+  },
+  {
+   "id": "first-aid-kit",
+   "name": "The first aid kit",
+   "family": "object",
+   "box": [
+    22.3,
+    35.1,
+    54.2,
+    63.0
+   ],
+   "reads": "An open green first aid case with a white cross on the lid.",
+   "role": "Medicine, officially."
+  },
+  {
+   "id": "rizla-pack",
+   "name": "The rolling papers",
+   "family": "object",
+   "box": [
+    23.9,
+    65.4,
+    24.3,
+    11.6
+   ],
+   "reads": "A blue packet of RIZLA+ rolling papers in its own compartment.",
+   "role": "The proposed addition."
+  },
+  {
+   "id": "painkiller-jar",
+   "name": "Natural painkiller",
+   "family": "object",
+   "box": [
+    49.4,
+    59.8,
+    22.7,
+    27.5
+   ],
+   "reads": "A glass jar of cannabis buds with a leaf on the label: NATURAL PAINKILLER.",
+   "role": "The medicine, labelled as one."
+  },
+  {
+   "id": "bandages",
+   "name": "The bandages",
+   "family": "object",
+   "box": [
+    26.3,
+    51.8,
+    21.5,
+    12.4
+   ],
+   "reads": "Two rolled bandages.",
+   "role": "The ordinary contents, for scale."
+  },
+  {
+   "id": "plasters",
+   "name": "The plasters",
+   "family": "object",
+   "box": [
+    46.7,
+    52.2,
+    22.3,
+    8.0
+   ],
+   "reads": "Sticking plasters in a compartment.",
+   "role": "More ordinary contents."
+  },
+  {
+   "id": "kit-cross",
+   "name": "The cross",
+   "family": "symbol",
+   "box": [
+    41.9,
+    39.5,
+    12.0,
+    11.2
+   ],
+   "reads": "A white cross on the green lid.",
+   "role": "First aid, as a symbol."
+  },
+  {
+   "id": "rabbit-paramedic",
+   "name": "The rabbit paramedic",
+   "family": "figure",
+   "box": [
+    0.0,
+    7.2,
+    27.1,
+    90.9
+   ],
+   "reads": "A white rabbit in a green paramedic uniform, arms folded, sceptical.",
+   "role": "The sceptic in the room."
+  },
+  {
+   "id": "flamingo-paramedic",
+   "name": "The flamingo paramedic",
+   "family": "figure",
+   "box": [
+    65.4,
+    19.1,
+    34.6,
+    78.9
+   ],
+   "reads": "A pink flamingo in a green paramedic uniform, smug, pointing a wing into the kit.",
+   "role": "The advocate."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    80.5,
+    96.9,
+    18.7,
+    2.6
+   ],
+   "reads": "MARSITA THE ULTRA.",
+   "role": "Signed."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#F2E6CC",
+   "name": "Comic cream",
+   "where": "the paper"
+  },
+  {
+   "hex": "#1F6B3A",
+   "name": "Paramedic green",
+   "where": "the uniforms and the kit"
+  },
+  {
+   "hex": "#F07F9E",
+   "name": "Flamingo pink",
+   "where": "the flamingo"
+  },
+  {
+   "hex": "#2E8BD0",
+   "name": "Rizla blue",
+   "where": "the rolling papers"
+  },
+  {
+   "hex": "#8FB03A",
+   "name": "Bud green",
+   "where": "the cannabis"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Cross white",
+   "where": "the first aid crosses"
+  }
+ ],
+ "relations": [
+  {
+   "type": "proposes",
+   "from": "inscription",
+   "to": "first-aid-kit",
+   "note": "The headline argues for a change to the kit, the way health guidance would."
+  },
+  {
+   "type": "sits-beside",
+   "from": "rizla-pack",
+   "to": "bandages",
+   "note": "Rolling papers filed between bandages and plasters: the joke is the calm of the arrangement, as if it had always been there."
+  },
+  {
+   "type": "labels",
+   "from": "painkiller-jar",
+   "to": "first-aid-kit",
+   "note": "NATURAL PAINKILLER: the jar is labelled like medicine, which is the point. The case for legalisation is made as a pharmacy label."
+  },
+  {
+   "type": "presents",
+   "from": "flamingo-paramedic",
+   "to": "painkiller-jar",
+   "note": "The flamingo points at the jar, pleased with itself."
+  },
+  {
+   "type": "doubts",
+   "from": "rabbit-paramedic",
+   "to": "flamingo-paramedic",
+   "note": "The rabbit is not convinced: arms folded, one eyebrow down. The cartoon includes its own sceptic."
+  },
+  {
+   "type": "recurs",
+   "from": "flamingo-paramedic",
+   "to": [
+    "043/flamingo-barista",
+    "040/flamingo-ai",
+    "035/flamingo-surgeon"
+   ],
+   "note": "The flamingo's next job: paramedic. In №35 it was a surgeon with shears; here it is offering pain relief."
+  },
+  {
+   "type": "recurs",
+   "from": "rabbit-paramedic",
+   "to": [
+    "043/the-rabbit",
+    "040/rabbit-artist"
+   ],
+   "note": "The rabbit, in uniform, for once the cautious one."
+  },
+  {
+   "type": "contrasts",
+   "from": "painkiller-jar",
+   "to": "043/suspicion-sprinkle",
+   "note": "№43 sprinkled suspicion on a coffee; №45 offers a jar of relief. The state's ingredient against the artist's."
+  }
+ ],
+ "reading": [
+  "A proposal for the NHS, from the satire department. Two paramedics, a rabbit and a flamingo, open their first aid kit, and between the bandages and the plasters sit a packet of Rizla papers and a jar of buds labelled NATURAL PAINKILLER.",
+  "The joke is in the filing. The papers and the jar are not hidden or glamorised; they are packed as neatly as the bandages, labelled like any medicine. That calm is the argument: once you see it in the kit, the strange thing is that it isn't there.",
+  "The two faces split the audience. The flamingo, smug, points at the jar like a salesman; the rabbit folds his arms, unconvinced. The cartoon puts its own sceptic in the frame and still lands the headline.",
+  "Behind the satire is a stated position: Marsita the Ultra and Planetary Council support legalisation and an end to the war on drugs, treating drug use as a matter of health and personal freedom rather than punishment. Cannabis for pain relief is already prescribed in some countries, the UK included since 2018 for limited cases; the cartoon simply skips the paperwork.",
+  "In the satire section it sits after №42 and №43, on what the state chooses to punish. Here it is the opposite question: what it could choose to allow."
+ ],
+ "critique": [
+  "Clean, funny and well composed: two characters, one kit, one headline.",
+  "The rabbit's sceptical face is the best thing in it; it stops the poster from becoming a simple advert.",
+  "The brand name on the papers makes the joke specific and recognisable, and also ties it to one company's product.",
+  "It argues by charm rather than evidence; as satire it doesn't need to, but a reader looking for the case will find only the joke."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "The arbitrariness of what counts as medicine, shown by one swap."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "Drug policy, medicine and culture in one kit."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A grin."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "It starts the legalisation argument immediately."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 6,
+    "why": "Why is one painkiller in the kit and not another?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "The image of the jar in the kit stays."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Calm comic energy."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To reconsider the rules, perhaps."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clean, warm, well composed."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: give the rabbit the last word, one small thought bubble, so the sceptic and the advocate argue in the frame and the reader is pulled into it."
+ },
+ "sections": [
+  "satire"
+ ]
+}
