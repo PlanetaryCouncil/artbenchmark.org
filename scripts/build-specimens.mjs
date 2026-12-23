@@ -151,7 +151,8 @@ for (const [n, id] of ids.entries()) {
         <p class="eyebrow">Specimen №${num} · declared ${esc(s.declared)} · ${esc(s.symbols.length)} building blocks${(s.sections || []).includes('satire') ? ' · <a href="../../satire/">Satire</a>' : ''}</p>
         <h1>${esc(s.title)}</h1>
         <p class="description">${esc(s.declaration)}</p>
-      </section>
+${(s.links || []).length ? `        <p class="description">Related: ${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} <span aria-hidden="true">↗</span></a>`).join(' · ')}</p>
+` : ''}      </section>
 
       <section class="specimen-grid">
         <figure class="plate">

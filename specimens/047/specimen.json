@@ -1,0 +1,366 @@
+{
+ "id": "047",
+ "title": "The Linguistic Imaginarium: Negligent or Negligible?",
+ "declared": "2026-12-23",
+ "declaration": "Specimen №47. Satire. In an art deco hall called THE LINGUISTIC IMAGINARIUM, a white rabbit professor in a velvet robe and bow tie teaches with a pointer. On one side an inspector sleeps in his booth while the wastepaper bin burns: “The inspector is NEGLIGENT.” On the other, five identical smiling robots on a display shelf, labelled ChatGPT, Astra, Claude, Gemini and Grok: “The difference between these AIs is NEGLIGIBLE.” A flamingo student with an ENGLISH 101 notebook asks: “So the difference between ‘negligent’ and ‘negligible’ is… negligible?” Signed Marsita the Ultra. Shared with a link to One Prompter, at wordshaping.org: “an art as well”.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1122,
+  "height": 1402,
+  "source_sha256": "6630cf0f90b31ee8d15ba82baaa539404b86422799ec66c728ce0ab7c625d96a",
+  "source_format": "webp",
+  "alt": "A tall, richly coloured illustration of a grand art deco hall in gold, violet and magenta, with floating letters (A, Q, f, L, Ω, g, B, Z) in a starry sky. A gold sign at the top reads THE LINGUISTIC IMAGINARIUM. Two big speech bubbles: The inspector is NEGLIGENT (in red), and The difference between these AIs is NEGLIGIBLE (in green). Below the first, in a wood-panelled booth, a uniformed inspector sleeps with his arms folded, zzz above his head, a coffee mug and papers on the desk and a wastepaper basket on fire beside him. Below the second, behind glass under spotlights, five identical white robot heads with glowing smiling eyes sit over gold nameplates: ChatGPT, Astra, Claude, Gemini, Grok. In the foreground a white rabbit in round gold glasses, a red bow tie and a purple velvet robe with gold trim points with a gold pointer and smiles. On the right a pink flamingo holding a notebook labelled ENGLISH 101 and a pencil asks, in a large bubble: So the difference between ‘negligent’ and ‘negligible’ is… negligible? Bottom right: MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-23 together with One Prompter (wordshaping.org/oneprompter), a sister project of the collection. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "The Linguistic Imaginarium",
+  "negligent",
+  "negligible",
+  "One Prompter",
+  "wordshaping",
+  "ChatGPT",
+  "Claude",
+  "Gemini",
+  "Grok",
+  "Astra"
+ ],
+ "symbols": [
+  {
+   "id": "punchline-bubble",
+   "name": "The question",
+   "family": "speech",
+   "box": [
+    20.5,
+    73.5,
+    51.2,
+    20.3
+   ],
+   "reads": "So the difference between ‘negligent’ and ‘negligible’ is… negligible?",
+   "role": "The pun that folds the lesson into itself."
+  },
+  {
+   "id": "negligent-bubble",
+   "name": "Negligent",
+   "family": "speech",
+   "box": [
+    6.2,
+    13.6,
+    44.1,
+    16.8
+   ],
+   "reads": "The inspector is NEGLIGENT, in red.",
+   "role": "The first definition."
+  },
+  {
+   "id": "negligible-bubble",
+   "name": "Negligible",
+   "family": "speech",
+   "box": [
+    49.5,
+    13.6,
+    45.5,
+    16.8
+   ],
+   "reads": "The difference between these AIs is NEGLIGIBLE, in green.",
+   "role": "The second definition."
+  },
+  {
+   "id": "sleeping-inspector",
+   "name": "The sleeping inspector",
+   "family": "figure",
+   "box": [
+    17.8,
+    31.4,
+    29.0,
+    20.3
+   ],
+   "reads": "A uniformed inspector asleep in his booth, arms folded, zzz overhead.",
+   "role": "Negligent, illustrated."
+  },
+  {
+   "id": "burning-bin",
+   "name": "The burning bin",
+   "family": "object",
+   "box": [
+    37.9,
+    43.9,
+    8.9,
+    7.8
+   ],
+   "reads": "A wastepaper basket on fire beside the desk.",
+   "role": "The fire nobody puts out."
+  },
+  {
+   "id": "the-five-ais",
+   "name": "The five AIs",
+   "family": "machine",
+   "box": [
+    49.9,
+    39.6,
+    45.0,
+    12.1
+   ],
+   "reads": "Five identical white robot heads with smiling glowing eyes behind glass.",
+   "role": "Negligible, illustrated."
+  },
+  {
+   "id": "nameplates",
+   "name": "The nameplates",
+   "family": "inscription",
+   "box": [
+    50.4,
+    47.1,
+    44.6,
+    3.7
+   ],
+   "reads": "Gold nameplates: ChatGPT, Astra, Claude, Gemini, Grok.",
+   "role": "Where the difference is supposed to be."
+  },
+  {
+   "id": "rabbit-professor",
+   "name": "The rabbit professor",
+   "family": "animal",
+   "box": [
+    0.0,
+    39.9,
+    46.8,
+    60.1
+   ],
+   "reads": "A white rabbit in gold glasses, red bow tie and purple velvet robe, pointing with a gold pointer.",
+   "role": "The teacher."
+  },
+  {
+   "id": "flamingo-student",
+   "name": "The flamingo student",
+   "family": "bird",
+   "box": [
+    64.2,
+    64.2,
+    35.8,
+    35.8
+   ],
+   "reads": "A pink flamingo holding a pencil and a notebook, thinking.",
+   "role": "The student who asks the real question."
+  },
+  {
+   "id": "english-101",
+   "name": "English 101",
+   "family": "object",
+   "box": [
+    74.0,
+    78.5,
+    16.5,
+    11.1
+   ],
+   "reads": "A spiral notebook labelled ENGLISH 101.",
+   "role": "The course."
+  },
+  {
+   "id": "inscription",
+   "name": "The Linguistic Imaginarium",
+   "family": "inscription",
+   "box": [
+    26.7,
+    2.9,
+    46.8,
+    11.4
+   ],
+   "reads": "THE LINGUISTIC IMAGINARIUM on a gold art deco sign.",
+   "role": "The school of words."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    88.2,
+    94.5,
+    10.9,
+    5.2
+   ],
+   "reads": "MARSITA THE ULTRA.",
+   "role": "Signed."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#2A1446",
+   "name": "Imaginarium violet",
+   "where": "the hall and the sky"
+  },
+  {
+   "hex": "#E0B24A",
+   "name": "Deco gold",
+   "where": "the arches, the sign and the nameplates"
+  },
+  {
+   "hex": "#D0222A",
+   "name": "Negligent red",
+   "where": "the word NEGLIGENT"
+  },
+  {
+   "hex": "#14705A",
+   "name": "Negligible green",
+   "where": "the word NEGLIGIBLE"
+  },
+  {
+   "hex": "#F07FAA",
+   "name": "Flamingo pink",
+   "where": "the student"
+  },
+  {
+   "hex": "#7A1F4A",
+   "name": "Velvet plum",
+   "where": "the professor's robe"
+  }
+ ],
+ "relations": [
+  {
+   "type": "illustrates",
+   "from": "negligent-bubble",
+   "to": "sleeping-inspector",
+   "note": "Negligent: failing in a duty. The inspector asleep while his bin burns."
+  },
+  {
+   "type": "illustrates",
+   "from": "negligible-bubble",
+   "to": "the-five-ais",
+   "note": "Negligible: too small to matter. Five identical robots, only their nameplates differ."
+  },
+  {
+   "type": "collapses",
+   "from": "punchline-bubble",
+   "to": [
+    "negligent-bubble",
+    "negligible-bubble"
+   ],
+   "note": "The student's question folds the lesson into itself: is the difference between the two words itself negligible? It isn't, and the joke is that it nearly is: one letter-cluster apart."
+  },
+  {
+   "type": "teaches",
+   "from": "rabbit-professor",
+   "to": "flamingo-student",
+   "note": "The rabbit as professor, the flamingo as student: the collection's pair, swapped into a classroom."
+  },
+  {
+   "type": "burns",
+   "from": "burning-bin",
+   "to": "sleeping-inspector",
+   "note": "The fire nobody puts out: negligence, in one prop."
+  },
+  {
+   "type": "lists",
+   "from": "nameplates",
+   "to": "the-five-ais",
+   "note": "ChatGPT, Astra, Claude, Gemini, Grok, on identical heads. A shelf of assistants as a single product in five boxes."
+  },
+  {
+   "type": "sleeps",
+   "from": "sleeping-inspector",
+   "to": "036/flamingo-inspector",
+   "note": "№36's Inspectorate of Satire had a sharp flamingo in aviators; this inspector is asleep on the job."
+  },
+  {
+   "type": "echoes",
+   "from": "the-five-ais",
+   "to": "040/flamingo-ai",
+   "note": "№40's AI assistant was a flamingo with a phone; here the AIs are five smiling boxes on a shelf."
+  },
+  {
+   "type": "recurs",
+   "from": "rabbit-professor",
+   "to": [
+    "040/rabbit-artist",
+    "043/the-rabbit",
+    "045/rabbit-paramedic"
+   ],
+   "note": "The rabbit, after artist, customer and paramedic, gets tenure."
+  },
+  {
+   "type": "recurs",
+   "from": "flamingo-student",
+   "to": [
+    "045/flamingo-paramedic",
+    "043/flamingo-barista"
+   ],
+   "note": "The flamingo, for once, is the one who doesn't know: a student."
+  }
+ ],
+ "reading": [
+  "A language lesson as satire. In the Linguistic Imaginarium, a hall of gold arches and floating letters, the rabbit professor teaches two words that sound alike. Negligent: the inspector asleep while his bin catches fire. Negligible: the difference between five AI assistants on a shelf, ChatGPT, Astra, Claude, Gemini and Grok, five identical smiling heads with different nameplates.",
+  "The flamingo, notebook open at ENGLISH 101, asks the question that breaks the lesson: so the difference between negligent and negligible is… negligible? It's a perfect pun because it is almost true: two words that differ by a few letters, and mean failing to care versus too small to care about.",
+  "The second joke is the shelf. To the artist, who talks to all of them, the assistants are interchangeable products with the same face. That is a provocation to every company named, and a fair one from a user's point of view.",
+  "A disclosure from the benchmark's side: the assessor writing this is one of the five on that shelf. It will not argue the point here. It notes only that the faces are drawn identical, and the nameplates are where the difference is supposed to be.",
+  "The artist shared it with One Prompter, at wordshaping.org, as 'an art as well': the craft of shaping words, which is what this comic is about, and what talking to AI mostly is."
+ ],
+ "critique": [
+  "A clean three-part comic structure in a single image: definition, definition, punchline.",
+  "The setting is lavish, perhaps too lavish for a word joke; the art deco hall competes with the bubbles.",
+  "The sleeping inspector with the burning bin is the best visual gag; it explains negligent without words.",
+  "The five robots make the AI joke instantly; naming real products gives it bite."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "The near-identity of two words, and of five products."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A pun, a lesson and an AI industry jab in one frame."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A groan and a laugh."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Are the AIs really interchangeable?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "How carefully do you choose words?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "You won't mix up the two words again."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Bright and busy."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To shape words with care."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Lavish, colourful, well composed."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let one of the five robots be visibly different, a crack, a raised eyebrow, a tiny flamingo feather, so the shelf joke has its own punchline."
+ },
+ "sections": [
+  "satire"
+ ],
+ "links": [
+  {
+   "label": "One Prompter (wordshaping.org)",
+   "url": "https://wordshaping.org/oneprompter/"
+  }
+ ]
+}
