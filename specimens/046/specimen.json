@@ -1,0 +1,305 @@
+{
+ "id": "046",
+ "title": "No Incest, No Inbreeding, Monday – Friday",
+ "declared": "2026-12-23",
+ "declaration": "Specimen №46. Satire. A blue rabbit police officer with glowing red eyes and tentacles for legs points out of a neon poster on a blue lattice. NO INCEST. NO INBREEDING. MONDAY – FRIDAY. Unsigned.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "939c50ae91c4dd3d6197d02e0e535aa1a86d84c48f1138cfdb5d862046f7597e",
+  "source_format": "webp",
+  "alt": "A square neon poster on a deep blue background covered in a fine lattice of lines and hexagons, a glowing pink frame around the upper half. At the top in neon pink capitals: NO INCEST. In the centre a blue rabbit with tall ears, wearing a police cap with a green star badge and a dark uniform jacket with a tie and a matching badge on the pocket, stares out with glowing red-orange eyes and points a furry paw straight at the viewer. Where its legs should be, blue tentacles curl out on both sides. Near the bottom in neon pink: NO INBREEDING, and below it, smaller, in cyan: MONDAY – FRIDAY."
+ },
+ "provenance": "Shared by the artist on 2026-12-23 with the words ‘No incest. No inbreeding.’ No signature in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "No incest",
+  "No inbreeding"
+ ],
+ "symbols": [
+  {
+   "id": "inscription",
+   "name": "No incest",
+   "family": "inscription",
+   "box": [
+    10.2,
+    3.4,
+    75.2,
+    11.6
+   ],
+   "reads": "NO INCEST in neon pink capitals across the top.",
+   "role": "The first rule, and a fair one."
+  },
+  {
+   "id": "inscription-2",
+   "name": "No inbreeding",
+   "family": "inscription",
+   "box": [
+    9.4,
+    82.6,
+    79.0,
+    9.0
+   ],
+   "reads": "NO INBREEDING in the same neon pink, near the bottom.",
+   "role": "The second rule, the same rule said again."
+  },
+  {
+   "id": "weekdays",
+   "name": "Monday – Friday",
+   "family": "inscription",
+   "box": [
+    19.5,
+    91.0,
+    60.5,
+    6.5
+   ],
+   "reads": "MONDAY – FRIDAY in cyan, smaller, like the hours on a parking sign.",
+   "role": "The punchline: opening hours for a moral law. Weekends unregulated."
+  },
+  {
+   "id": "the-rabbit",
+   "name": "The officer rabbit",
+   "family": "animal",
+   "box": [
+    32.2,
+    10.7,
+    36.1,
+    67.4
+   ],
+   "reads": "A blue rabbit in a police cap and dark uniform jacket with a tie, staring straight out.",
+   "role": "The enforcer, cast from the animal most famous for breeding."
+  },
+  {
+   "id": "glowing-eyes",
+   "name": "The glowing eyes",
+   "family": "eye",
+   "box": [
+    44.3,
+    31.0,
+    13.2,
+    4.2
+   ],
+   "reads": "Two eyes glowing red-orange in the rabbit's blue face.",
+   "role": "Menace. The friendly animal is not friendly."
+  },
+  {
+   "id": "cap-badge",
+   "name": "The cap badge",
+   "family": "badge",
+   "box": [
+    47.6,
+    21.7,
+    3.7,
+    3.9
+   ],
+   "reads": "A small green star badge on the peak of the cap.",
+   "role": "Authority."
+  },
+  {
+   "id": "chest-badge",
+   "name": "The chest badge",
+   "family": "badge",
+   "box": [
+    54.6,
+    51.8,
+    4.9,
+    5.4
+   ],
+   "reads": "A matching green star badge on the breast pocket.",
+   "role": "Authority, again."
+  },
+  {
+   "id": "pointing-at-you",
+   "name": "The finger at you",
+   "family": "gesture",
+   "box": [
+    36.6,
+    45.9,
+    12.7,
+    11.3
+   ],
+   "reads": "A furry paw pointing straight out of the poster at the viewer.",
+   "role": "The recruiting-poster point: this means you."
+  },
+  {
+   "id": "tentacles",
+   "name": "The tentacles",
+   "family": "figure",
+   "box": [
+    7.8,
+    35.2,
+    84.0,
+    45.9
+   ],
+   "reads": "Eight or more blue tentacles curling out from under the jacket where legs should be.",
+   "role": "The officer is more than a rabbit: the long arms of enforcement."
+  },
+  {
+   "id": "neon-frame",
+   "name": "The neon frame",
+   "family": "field",
+   "box": [
+    2.9,
+    1.0,
+    94.2,
+    40.0
+   ],
+   "reads": "A thin glowing pink line framing the upper half of the poster.",
+   "role": "Signage: this is an official notice."
+  },
+  {
+   "id": "the-lattice",
+   "name": "The lattice",
+   "family": "field",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "reads": "A fine pattern of blue lines and hexagons covering the whole background.",
+   "role": "A blueprint, a net, a system. The rules have a structure behind them."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#1F2FB0",
+   "name": "Lattice blue",
+   "where": "the background"
+  },
+  {
+   "hex": "#F04FC8",
+   "name": "Neon pink",
+   "where": "NO INCEST, NO INBREEDING and the frame"
+  },
+  {
+   "hex": "#3FD3E6",
+   "name": "Notice cyan",
+   "where": "MONDAY – FRIDAY and the rabbit's fur"
+  },
+  {
+   "hex": "#FF5A1F",
+   "name": "Ember",
+   "where": "the eyes"
+  },
+  {
+   "hex": "#8FD0A0",
+   "name": "Badge green",
+   "where": "the two badges"
+  }
+ ],
+ "relations": [
+  {
+   "type": "repeats",
+   "from": "inscription-2",
+   "to": "inscription",
+   "note": "Two rules that are nearly one rule. The repetition is the tone of a notice that expects to be ignored."
+  },
+  {
+   "type": "undoes",
+   "from": "weekdays",
+   "to": "inscription",
+   "note": "MONDAY – FRIDAY turns a taboo into a parking restriction. Everything above it is serious until the last line, and the last line is small, the way the catch always is."
+  },
+  {
+   "type": "enforces",
+   "from": "the-rabbit",
+   "to": "inscription",
+   "note": "The rabbit, the animal that stands for breeding, is the one enforcing a rule about it."
+  },
+  {
+   "type": "addresses",
+   "from": "pointing-at-you",
+   "to": "weekdays",
+   "note": "The finger says: you. The hours say: but only on weekdays."
+  },
+  {
+   "type": "extends",
+   "from": "tentacles",
+   "to": "the-rabbit",
+   "note": "Under the uniform the officer has tentacles: a reach longer than a rabbit's."
+  },
+  {
+   "type": "echoes",
+   "from": "tentacles",
+   "to": "009/octopus-executive",
+   "note": "The collection's octopus returns, this time inside a police uniform."
+  },
+  {
+   "type": "echoes",
+   "from": "cap-badge",
+   "to": "036/cap-badge",
+   "note": "Another badge for another department: the Inspector of Satire had one too."
+  }
+ ],
+ "reading": [
+  "A public notice in the style of a police poster. Neon pink on blue: NO INCEST, NO INBREEDING. A rabbit in uniform points at you, eyes glowing. The rule is one almost every culture agrees on, and the poster says it twice.",
+  "Then the last line, small and in another colour: MONDAY – FRIDAY. It is the grammar of a parking sign or a shop door, and it turns a moral absolute into a restriction with hours. The weekend is left open, and the reader fills it in.",
+  "The cast does the rest. The enforcer is a rabbit, the animal proverbial for breeding, and under the jacket it has tentacles: a regulator with very long arms, and a hint that the officer is not quite what it says it is.",
+  "The target, as the Inspectorate reads it: rules that sound absolute and come with opening hours. Bureaucracy that can turn anything, even a taboo, into a timetable."
+ ],
+ "critique": [
+  "The joke is in one line, and the poster gives it the right place: last, smaller, in a different colour, like the small print it parodies.",
+  "The rabbit as the officer is a good second joke and costs nothing.",
+  "The tentacles are striking but pull the eye away from the punchline, and their meaning is left open. The octopus is an old cartoon symbol for a power with long reach, and it has a dark history in propaganda; here it reads as the reach of the rules, not a group of people.",
+  "The texture is generic AI neon; the lattice fills the space rather than saying something."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "How rules with exceptions empty themselves, shown with three words."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 6,
+    "why": "Taboo, law and bureaucracy in one sign."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "A snort, and a little unease from the eyes."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "‘What happens at the weekend?’ is the conversation it starts."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 5,
+    "why": "On which rules are absolute and which only look it."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "‘Monday – Friday’ will attach itself to the next sign you read."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Loud neon, a direct stare and a pointing paw."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 3,
+    "why": "Little to do, which is right for the joke."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Striking and a little disturbing; the tentacles crowd it."
+   }
+  ],
+  "overall": 6,
+  "overall_label": "Nice",
+  "to_reach_next": "To reach 7: make the small print smaller still, and let the tentacles hold something that says why they are there, so the second image serves the first joke instead of competing with it."
+ },
+ "sections": [
+  "satire"
+ ]
+}
