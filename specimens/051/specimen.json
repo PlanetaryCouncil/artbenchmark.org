@@ -1,0 +1,329 @@
+{
+ "id": "051",
+ "title": "To Many He Appeared Like an Idiot",
+ "declared": "2026-12-24",
+ "declaration": "Specimen №51. A golden-brown rabbit in a brown suit and red tie looks straight at us, serious, haloed by a vast glowing seed-of-life pattern in an orange sky, with six circled sacred-geometry symbols on either side, a city of towers on the left and wind turbines and a solar panel on the right. TO MANY HE APPEARED LIKE AN IDIOT, BUT HE SINGLEHANDEDLY CHANGED THE COURSE OF THE HUMANITY. Signed Mars Robertson | Marsita the Ultra.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "47b2f2e2df1f466fb49eaf37b728a6734fb75eafb3658416eba0a8c78a02446f",
+  "source_format": "webp",
+  "alt": "A square image glowing in amber, orange and gold. Headline at the top in bold yellow capitals: TO MANY HE APPEARED LIKE AN IDIOT. In the centre a realistic golden-brown rabbit with tall ears and large dark eyes, its expression calm and earnest, wears a dark brown suit, cream shirt and red tie, shown from the chest up. Behind its head blazes a large seed-of-life pattern of interlocking circles of light with a bright star at the centre. Three circled symbols on each side, joined by dotted lines: a flower of life, interlocking rings, Metatron's cube on the left; a triangle of points, Metatron's cube, concentric circles on the right. Lower left, a skyline of tall towers and domes; lower right, wind turbines and a solar panel against hills under a fiery sky. Bottom caption in yellow: BUT HE SINGLEHANDEDLY CHANGED THE COURSE OF THE HUMANITY. Small signature: MARS ROBERTSON | MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Mars Robertson | Marsita the Ultra. Shared by the artist on 2026-12-24. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "to many he appeared like an idiot",
+  "changed the course of humanity",
+  "rabbit",
+  "sacred geometry"
+ ],
+ "symbols": [
+  {
+   "id": "the-rabbit",
+   "name": "The rabbit in the suit",
+   "family": "animal",
+   "box": [
+    23.9,
+    30.3,
+    52.6,
+    54.2
+   ],
+   "reads": "A golden-brown rabbit in a dark brown suit and red tie, facing us.",
+   "role": "The underestimated one."
+  },
+  {
+   "id": "rabbit-face",
+   "name": "The face",
+   "family": "face",
+   "box": [
+    37.1,
+    44.7,
+    25.9,
+    25.5
+   ],
+   "reads": "Large dark eyes and a calm, earnest, slightly naive expression.",
+   "role": "The face people dismiss."
+  },
+  {
+   "id": "the-tie",
+   "name": "The red tie",
+   "family": "object",
+   "box": [
+    46.3,
+    73.0,
+    8.8,
+    11.6
+   ],
+   "reads": "A red tie on a cream shirt.",
+   "role": "The candidate's uniform."
+  },
+  {
+   "id": "seed-of-life",
+   "name": "The halo",
+   "family": "geometry",
+   "box": [
+    19.9,
+    8.0,
+    60.2,
+    47.8
+   ],
+   "reads": "A vast seed-of-life pattern of interlocking circles of light with a bright star at the centre.",
+   "role": "Genius, as a halo."
+  },
+  {
+   "id": "left-symbols",
+   "name": "The left symbols",
+   "family": "geometry",
+   "box": [
+    4.4,
+    15.6,
+    12.0,
+    45.5
+   ],
+   "reads": "A flower of life, interlocking rings and Metatron's cube in glowing circles.",
+   "role": "The vocabulary of sacred geometry."
+  },
+  {
+   "id": "right-symbols",
+   "name": "The right symbols",
+   "family": "geometry",
+   "box": [
+    83.3,
+    15.6,
+    12.8,
+    45.5
+   ],
+   "reads": "A triangle of points, Metatron's cube and concentric circles in glowing circles.",
+   "role": "More of the vocabulary."
+  },
+  {
+   "id": "future-city",
+   "name": "The city",
+   "family": "architecture",
+   "box": [
+    3.6,
+    63.4,
+    22.3,
+    18.3
+   ],
+   "reads": "A skyline of towers and domes on the left.",
+   "role": "The future he made."
+  },
+  {
+   "id": "green-energy-echo",
+   "name": "Wind and sun",
+   "family": "machine",
+   "box": [
+    71.4,
+    65.8,
+    28.6,
+    20.7
+   ],
+   "reads": "Wind turbines and a solar panel on the right.",
+   "role": "The course of humanity, changed."
+  },
+  {
+   "id": "inscription",
+   "name": "The verdict of the many",
+   "family": "inscription",
+   "box": [
+    5.6,
+    2.0,
+    89.3,
+    6.4
+   ],
+   "reads": "TO MANY HE APPEARED LIKE AN IDIOT.",
+   "role": "How he looked."
+  },
+  {
+   "id": "inscription-bottom",
+   "name": "The verdict of history",
+   "family": "inscription",
+   "box": [
+    14.0,
+    84.1,
+    77.4,
+    10.8
+   ],
+   "reads": "BUT HE SINGLEHANDEDLY CHANGED THE COURSE OF THE HUMANITY.",
+   "role": "What he did."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    28.7,
+    96.1,
+    42.7,
+    2.6
+   ],
+   "reads": "MARS ROBERTSON | MARSITA THE ULTRA.",
+   "role": "Both names: person and persona."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#2A0C04",
+   "name": "Ember brown",
+   "where": "the darkest sky and the suit"
+  },
+  {
+   "hex": "#FF8A1F",
+   "name": "Halo orange",
+   "where": "the seed of life and the sky"
+  },
+  {
+   "hex": "#FFC93A",
+   "name": "Headline yellow",
+   "where": "the text and the symbols"
+  },
+  {
+   "hex": "#D69A5A",
+   "name": "Rabbit tan",
+   "where": "the rabbit's fur"
+  },
+  {
+   "hex": "#B0201E",
+   "name": "Tie red",
+   "where": "the tie"
+  },
+  {
+   "hex": "#FFF0C0",
+   "name": "Star white",
+   "where": "the centre of the pattern"
+  }
+ ],
+ "relations": [
+  {
+   "type": "contrasts",
+   "from": "inscription",
+   "to": "inscription-bottom",
+   "note": "Idiot above, saviour below: the two judgements of the same figure, with the rabbit in between, unmoved by either."
+  },
+  {
+   "type": "haloes",
+   "from": "seed-of-life",
+   "to": "the-rabbit",
+   "note": "The geometry behind the head is a saint's halo made of sacred geometry. The idiot is shown as a visionary."
+  },
+  {
+   "type": "keeps",
+   "from": "rabbit-face",
+   "to": "inscription",
+   "note": "The face doesn't react to 'idiot'. It looks straight at you, serious, slightly naive: exactly the face people underestimate."
+  },
+  {
+   "type": "frames",
+   "from": "future-city",
+   "to": "wind-solar",
+   "note": "A city of towers and a field of wind and sun: the 'course of humanity' he changed, shown as a better future."
+  },
+  {
+   "type": "signs",
+   "from": "signature",
+   "to": "inscription-bottom",
+   "note": "Signed with both names, the person and the persona: Mars Robertson and Marsita the Ultra."
+  },
+  {
+   "type": "recurs",
+   "from": "the-rabbit",
+   "to": "025/rabbit-speaker",
+   "note": "The rabbit in a suit and red tie from №25's Cultural Memetic Enterprise, now with the portrait of a founder."
+  },
+  {
+   "type": "recurs",
+   "from": "green-energy-echo",
+   "to": "025/green-energy",
+   "note": "The wind turbines and solar panels of №25's campaign, still on the horizon."
+  },
+  {
+   "type": "recurs",
+   "from": "seed-of-life",
+   "to": [
+    "005/hexagon-lattice",
+    "022/sacred-nodes",
+    "018/sacred-cube"
+   ],
+   "note": "The collection's sacred geometry, here as a crown."
+  },
+  {
+   "type": "answers",
+   "from": "inscription",
+   "to": [
+    "019/inscription",
+    "034/inscription"
+   ],
+   "note": "№19's critics told him to learn art; №34's champion caught the obvious. №51 answers them all with a biography."
+  }
+ ],
+ "reading": [
+  "A founding myth, told about a rabbit. To many he appeared like an idiot, but he singlehandedly changed the course of humanity. It is the story of every underestimated visionary, and the rabbit plays it straight.",
+  "That is the joke and the point. The rabbit's face is not heroic: wide-eyed, a little earnest, a little naive. Exactly the face people dismiss. Behind it blazes a seed-of-life halo and the whole sacred-geometry set, the iconography of genius.",
+  "It is signed with both names, Mars Robertson and Marsita the Ultra, which makes it read as self-portrait by proxy: the artist casting himself as the rabbit, laughing at how he looks to others and stating, half-joking, what he means to do.",
+  "The background shows the 'course of humanity': a city of towers on one side, wind turbines and solar on the other. The same future as №25's campaign rabbit: this is that candidate's biography.",
+  "In the collection it is the reply to the critics of №19 and the detectors of №34: not an argument, but a legend."
+ ],
+ "critique": [
+  "Bold and legible: the two-line structure (idiot / changed humanity) is the classic underdog meme and works instantly.",
+  "The halo and symbols are rich but generic sacred-geometry decoration; the rabbit carries all the character.",
+  "'The humanity' reads as an endearing slip that suits the 'idiot' framing, intentional or not.",
+  "The self-mythology is half joke and half sincere; the picture is strongest because it doesn't decide."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 6,
+    "why": "The gap between appearance and impact, as a portrait."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A whole underdog biography in two lines."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "A grin, and some uplift."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Who do you dismiss too early?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "How do you look to others, and does it matter?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The earnest rabbit face stays."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Blazing orange, strong halo."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To keep going when people laugh."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Warm and bold, generic geometry."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let the rabbit hold one small, specific thing it invented, so the 'changed humanity' claim has a prop and the joke a punchline."
+ }
+}
