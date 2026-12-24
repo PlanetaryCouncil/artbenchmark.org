@@ -1,0 +1,366 @@
+{
+ "id": "050",
+ "title": "May Contain Marsita the Ultra",
+ "declared": "2026-12-24",
+ "declaration": "Specimen №50. A wide neon panorama: a lone figure in a long coat walks down a glowing road of light into a vast spiral portal, while a white rabbit made of fur and light threads watches from the left. Around the portal, curved panels open like pages or petals onto other worlds: castles on cliffs, black holes, cloudscapes, floating islands, a sky on fire. An eye looks out of the vortex. Code rains at the edges, galaxies turn, crystal polyhedra float. At the bottom, a small warning label: ⚠ MAY CONTAIN MARSITA THE ULTRA.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1670,
+  "height": 942,
+  "source_sha256": "b96ac72d1183bce1499b1e3256dd36c2162993823e0b27440c7d6c5928266cf0",
+  "source_format": "webp",
+  "alt": "A wide, densely detailed neon image. At the centre a huge spiral tunnel of blue, violet and pink light opens into darkness, with a white light where a glowing road meets it. A small dark figure in a long coat walks along the reflective road towards the portal, mirrored on its surface. A vertical beam of light runs down the centre; an eye looks out from the swirl. On the left, a large white rabbit with blue eyes, its fur dissolving into threads of cyan and green light, sits watching. Curved translucent panels fan out on both sides like the pages of a book or the petals of a flower, each holding a different world: green cliffs with waterfalls and a castle, black holes and planets, cloudscapes, a magenta castle, floating islands, an orange sky with spires. Green code rains at the far edges, spiral galaxies glow in the corners, crystal icosahedra and bubbles float, floating islands with waterfalls line the road. At the bottom centre, in small spaced capitals with a warning triangle: MAY CONTAIN MARSITA THE ULTRA."
+ },
+ "provenance": "Shared by the artist on 2026-12-24. Signed by its warning label: May contain Marsita the Ultra. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "May contain Marsita the Ultra",
+  "portal",
+  "white rabbit",
+  "multiverse"
+ ],
+ "symbols": [
+  {
+   "id": "the-vortex",
+   "name": "The portal",
+   "family": "portal",
+   "box": [
+    28.1,
+    19.1,
+    44.3,
+    55.2
+   ],
+   "reads": "A huge spiral tunnel of blue, violet and pink light opening into darkness.",
+   "role": "The way in, to every world at once."
+  },
+  {
+   "id": "the-wanderer",
+   "name": "The traveller",
+   "family": "figure",
+   "box": [
+    48.2,
+    63.7,
+    6.0,
+    26.5
+   ],
+   "reads": "A small dark figure in a long coat walking towards the portal, reflected on the road.",
+   "role": "The one who goes."
+  },
+  {
+   "id": "white-rabbit",
+   "name": "The white rabbit",
+   "family": "animal",
+   "box": [
+    23.4,
+    44.1,
+    20.1,
+    39.3
+   ],
+   "reads": "A white rabbit with blue eyes, its fur dissolving into threads of cyan and green light.",
+   "role": "The guide, watching from the threshold."
+  },
+  {
+   "id": "the-eye",
+   "name": "The eye",
+   "family": "eye",
+   "box": [
+    40.7,
+    35.6,
+    5.4,
+    6.9
+   ],
+   "reads": "An eye looking out from the swirl.",
+   "role": "The portal looks back."
+  },
+  {
+   "id": "the-worlds",
+   "name": "The worlds",
+   "family": "landscape",
+   "box": [
+    13.2,
+    0.0,
+    75.4,
+    69.0
+   ],
+   "reads": "Curved translucent panels fanning out like pages or petals, each holding a different world.",
+   "role": "The multiverse, as a book."
+  },
+  {
+   "id": "castle-world",
+   "name": "The castle world",
+   "family": "landscape",
+   "box": [
+    18.0,
+    4.2,
+    10.2,
+    40.3
+   ],
+   "reads": "Green cliffs with waterfalls and a spired castle in the first panel.",
+   "role": "One page."
+  },
+  {
+   "id": "black-hole-world",
+   "name": "The black hole world",
+   "family": "space",
+   "box": [
+    28.1,
+    4.2,
+    13.2,
+    38.2
+   ],
+   "reads": "Black holes and planets in a blue panel.",
+   "role": "Another page."
+  },
+  {
+   "id": "magenta-castle",
+   "name": "The magenta castle",
+   "family": "landscape",
+   "box": [
+    63.5,
+    9.6,
+    10.8,
+    25.5
+   ],
+   "reads": "A castle in a magenta world.",
+   "role": "Another page."
+  },
+  {
+   "id": "light-road",
+   "name": "The road of light",
+   "family": "road",
+   "box": [
+    33.5,
+    67.9,
+    32.3,
+    32.1
+   ],
+   "reads": "A glowing reflective road leading to the portal.",
+   "role": "The path, lit."
+  },
+  {
+   "id": "the-beam",
+   "name": "The central beam",
+   "family": "light",
+   "box": [
+    50.3,
+    0.0,
+    2.7,
+    99.8
+   ],
+   "reads": "A vertical beam of light down the centre.",
+   "role": "The axis of every world."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code rain",
+   "family": "code",
+   "box": [
+    0.0,
+    0.0,
+    13.2,
+    74.3
+   ],
+   "reads": "Green code raining at the left edge.",
+   "role": "The simulation, still running."
+  },
+  {
+   "id": "floating-islands",
+   "name": "The floating islands",
+   "family": "land",
+   "box": [
+    68.9,
+    63.7,
+    31.1,
+    36.3
+   ],
+   "reads": "Floating islands with waterfalls and bridges along the road.",
+   "role": "The way, made of fragments."
+  },
+  {
+   "id": "warning-label",
+   "name": "May contain Marsita the Ultra",
+   "family": "inscription",
+   "box": [
+    33.5,
+    90.2,
+    32.9,
+    4.5
+   ],
+   "reads": "A warning triangle and MAY CONTAIN MARSITA THE ULTRA in small spaced capitals.",
+   "role": "The signature as an allergy warning."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#05050F",
+   "name": "Void black",
+   "where": "the background"
+  },
+  {
+   "hex": "#2EE8F0",
+   "name": "Portal cyan",
+   "where": "the tunnel and the rabbit's threads"
+  },
+  {
+   "hex": "#C04BFF",
+   "name": "Vortex violet",
+   "where": "the spiral and the panels"
+  },
+  {
+   "hex": "#FF3FA8",
+   "name": "World pink",
+   "where": "the magenta panel and the light"
+  },
+  {
+   "hex": "#5BFF6A",
+   "name": "Code green",
+   "where": "the code rain and the left panel"
+  },
+  {
+   "hex": "#FFA02E",
+   "name": "Sky orange",
+   "where": "the right-most world"
+  }
+ ],
+ "relations": [
+  {
+   "type": "walks",
+   "from": "the-wanderer",
+   "to": "the-vortex",
+   "note": "One small figure walks into the largest opening in the collection. The road is lit; the decision is made."
+  },
+  {
+   "type": "watches",
+   "from": "white-rabbit",
+   "to": "the-wanderer",
+   "note": "The rabbit doesn't lead this time; it sits back and watches the traveller go in alone."
+  },
+  {
+   "type": "opens",
+   "from": "the-worlds",
+   "to": "the-vortex",
+   "note": "The panels open around the portal like pages of a book: every world is a page, and the tunnel is the spine."
+  },
+  {
+   "type": "looks-back",
+   "from": "the-eye",
+   "to": "the-wanderer",
+   "note": "An eye in the vortex looks out at whoever looks in."
+  },
+  {
+   "type": "labels",
+   "from": "warning-label",
+   "to": "the-worlds",
+   "note": "After all that spectacle, a supermarket warning: may contain Marsita the Ultra. Like 'may contain nuts': an allergy notice for the multiverse."
+  },
+  {
+   "type": "recurs",
+   "from": "the-wanderer",
+   "to": "029/the-wanderer",
+   "note": "№29's figure stood on an island facing the portal. Here the same coat walks into it."
+  },
+  {
+   "type": "recurs",
+   "from": "the-vortex",
+   "to": [
+    "029/the-portal",
+    "012/wormhole",
+    "003/rabbit-hole"
+   ],
+   "note": "The collection's openings, from the rabbit hole of №3 to the wormhole of №12 and the portal of №29: this one has a road to it."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "012/white-rabbit",
+    "015/white-rabbit",
+    "001/white-rabbit"
+   ],
+   "note": "The white rabbit in its original role, the guide at the threshold, made of the same light threads as №15."
+  },
+  {
+   "type": "echoes",
+   "from": "warning-label",
+   "to": [
+    "048/warning-banner",
+    "036/slop-line",
+    "023/the-promises"
+   ],
+   "note": "The collection's labels and disclaimers: satire, slop, AI psychosis, and now an allergy warning for the artist himself."
+  },
+  {
+   "type": "signs",
+   "from": "warning-label",
+   "to": "018/signature",
+   "note": "The signature as a warning: the artist is an ingredient, possibly present in every world."
+  }
+ ],
+ "reading": [
+  "The fiftieth specimen, and a summary of the collection's oldest story. A figure walks down a road of light into a portal; the white rabbit watches from the side; around them, every world the collection has visited opens like the pages of a book.",
+  "The composition is a flower, or a book. The panels fan out symmetrically on both sides of a vertical beam, each one a different world: castles, black holes, clouds, floating islands, a burning sky. The portal is the centre where they all meet. Choose any page; the road leads to all of them.",
+  "This time the traveller doesn't need a guide. In №29 the same coated figure stood on an island in a storm, facing the portal; here it walks in, on a lit road, and the rabbit stays behind and watches. The red pill has been taken.",
+  "And then the label, the best joke in it: ⚠ MAY CONTAIN MARSITA THE ULTRA. An allergy warning, like 'may contain nuts', at the bottom of a multiverse. The artist signs the work by admitting he might be in any of these worlds, as an ingredient.",
+  "It is the collection's most complete image of its own mythology: the rabbit, the portal, the code, the geometry, the eye, the many worlds, and a signature that is also a disclaimer."
+ ],
+ "critique": [
+  "Spectacular and coherent: the symmetry holds an enormous amount of detail together.",
+  "Everything glows at once; the eye rests only on the portal's black centre and the tiny figure, which is right, but the side panels compete hard.",
+  "The rabbit is beautifully rendered, with its fur dissolving into threads of light.",
+  "The label is the signature move of the collection: a huge image undercut by one small, dry line."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "A multiverse made visible as pages of one book."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "The collection's whole mythology in one panorama."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Awe, then a grin at the label."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "More wonder than argument."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Which page would you walk into?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 6,
+    "why": "The label sticks."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Overwhelming neon energy."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "Take the road."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Spectacular, symmetrical, crowded."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: dim the side panels a stop, so the traveller, the rabbit and the label read first, and the worlds become the frame rather than the competition."
+ }
+}
