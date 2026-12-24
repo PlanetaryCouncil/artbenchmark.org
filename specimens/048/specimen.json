@@ -1,0 +1,343 @@
+{
+ "id": "048",
+ "title": "New Baseline of Human Intelligence",
+ "declared": "2026-12-24",
+ "declaration": "Specimen №48. Satire. A column of five glowing heads rises on a beam of light, each more radiant than the last, beside a five-tier scale: I SUPER GENIUS, II ULTRA GENIUS, III HYPER GENIUS, IV META GENIUS, V OMEGA GENIUS, under the title NEW BASELINE OF HUMAN INTELLIGENCE. Then a yellow warning strip: BEWARE OF CONSCIOUS AND UNCONSCIOUS BIASES. AI PSYCHOSIS CAN HAVE SERIOUS CONSEQUENCES. Issued by Planetary Council, Ministry of AI Literacy, with a red octopus mark. The artist's note: “in the age of AI everyone is super genius.”",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1122,
+  "height": 1402,
+  "source_sha256": "2e35d16d4f23d702516eb4fdc69915f6126ad6322844219ab6c037751bd11b7e",
+  "source_format": "webp",
+  "alt": "A tall poster on black. Title in glowing white capitals: NEW BASELINE OF HUMAN INTELLIGENCE. On the left, five translucent glowing human heads rise one above another along a vertical beam of light, in neon blue, violet and pink: at the top a profile with a visible glowing brain, then a face wrapped in light, a face inside a wireframe cube with mirrored profiles, a face in a ring of light with mirrored profiles, and at the bottom a large radiant face with closed eyes and a burst of light at the crown, surrounded by flowing light and pixels. On the right, a scale in white and cyan: I SUPER GENIUS, II ULTRA GENIUS, III HYPER GENIUS, IV META GENIUS, V OMEGA GENIUS. At the bottom a yellow hazard strip with a warning triangle: BEWARE OF CONSCIOUS AND UNCONSCIOUS BIASES / AI PSYCHOSIS CAN HAVE SERIOUS CONSEQUENCES. Footer: PLANETARY COUNCIL • MINISTRY OF AI LITERACY and a small red octopus."
+ },
+ "provenance": "Shared by the artist on 2026-12-24. Issued in the image under Planetary Council, Ministry of AI Literacy. Satire. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "new baseline of human intelligence",
+  "super genius",
+  "omega genius",
+  "AI psychosis",
+  "Ministry of AI Literacy",
+  "everyone is a genius"
+ ],
+ "symbols": [
+  {
+   "id": "genius-scale",
+   "name": "The genius scale",
+   "family": "inscription",
+   "box": [
+    37.4,
+    12.8,
+    60.6,
+    52.1
+   ],
+   "reads": "I SUPER GENIUS, II ULTRA GENIUS, III HYPER GENIUS, IV META GENIUS, V OMEGA GENIUS.",
+   "role": "The inflated scale: the floor is the old ceiling."
+  },
+  {
+   "id": "super-tier",
+   "name": "I Super Genius",
+   "family": "inscription",
+   "box": [
+    37.4,
+    13.2,
+    60.6,
+    6.4
+   ],
+   "reads": "I SUPER GENIUS, the first tier.",
+   "role": "The new baseline."
+  },
+  {
+   "id": "omega-tier",
+   "name": "V Omega Genius",
+   "family": "inscription",
+   "box": [
+    38.3,
+    58.1,
+    59.7,
+    6.8
+   ],
+   "reads": "V OMEGA GENIUS, the last tier.",
+   "role": "Where the prefixes run out."
+  },
+  {
+   "id": "the-ascent",
+   "name": "The column of heads",
+   "family": "figure",
+   "box": [
+    5.3,
+    8.9,
+    32.5,
+    73.1
+   ],
+   "reads": "Five glowing translucent heads rising along a beam of light.",
+   "role": "Self-upgrading, as a stairway."
+  },
+  {
+   "id": "top-head",
+   "name": "The brain head",
+   "family": "figure",
+   "box": [
+    12.5,
+    8.9,
+    20.1,
+    13.2
+   ],
+   "reads": "A profile with a visible glowing brain at the top of the column.",
+   "role": "Tier one: the brain shown."
+  },
+  {
+   "id": "cube-head",
+   "name": "The cube head",
+   "family": "figure",
+   "box": [
+    8.0,
+    31.0,
+    27.2,
+    12.1
+   ],
+   "reads": "A face inside a wireframe cube with mirrored profiles.",
+   "role": "Thinking in more dimensions."
+  },
+  {
+   "id": "omega-face",
+   "name": "The omega face",
+   "family": "face",
+   "box": [
+    9.4,
+    58.8,
+    28.5,
+    22.1
+   ],
+   "reads": "A large radiant face with closed eyes and a burst of light at the crown.",
+   "role": "The top rank, at the bottom."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    8.9,
+    0.7,
+    85.6,
+    7.5
+   ],
+   "reads": "NEW BASELINE OF HUMAN INTELLIGENCE in glowing white capitals.",
+   "role": "The claim."
+  },
+  {
+   "id": "warning-banner",
+   "name": "The warning",
+   "family": "inscription",
+   "box": [
+    0.0,
+    83.1,
+    100.0,
+    11.2
+   ],
+   "reads": "A yellow hazard strip: BEWARE OF CONSCIOUS AND UNCONSCIOUS BIASES / AI PSYCHOSIS CAN HAVE SERIOUS CONSEQUENCES.",
+   "role": "The turn: a health warning."
+  },
+  {
+   "id": "footer-mark",
+   "name": "Ministry of AI Literacy",
+   "family": "inscription",
+   "box": [
+    5.3,
+    94.5,
+    80.2,
+    5.0
+   ],
+   "reads": "PLANETARY COUNCIL • MINISTRY OF AI LITERACY.",
+   "role": "The issuing ministry."
+  },
+  {
+   "id": "octopus-mark",
+   "name": "The octopus seal",
+   "family": "animal",
+   "box": [
+    86.9,
+    94.3,
+    8.5,
+    5.4
+   ],
+   "reads": "A small red octopus.",
+   "role": "The ministry's emblem."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#03030A",
+   "name": "Void black",
+   "where": "the background"
+  },
+  {
+   "hex": "#2EE8F0",
+   "name": "Tier cyan",
+   "where": "the roman numerals and the light"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Genius white",
+   "where": "the scale and the title"
+  },
+  {
+   "hex": "#B04BFF",
+   "name": "Mind violet",
+   "where": "the heads and the light streams"
+  },
+  {
+   "hex": "#FF5FB0",
+   "name": "Neon pink",
+   "where": "the light around the faces"
+  },
+  {
+   "hex": "#FFE81A",
+   "name": "Hazard yellow",
+   "where": "the warning strip"
+  }
+ ],
+ "relations": [
+  {
+   "type": "inflates",
+   "from": "genius-scale",
+   "to": "inscription",
+   "note": "Super, ultra, hyper, meta, omega: the scale starts where geniuses used to end. The baseline is the top of the old chart."
+  },
+  {
+   "type": "ascends",
+   "from": "the-ascent",
+   "to": "genius-scale",
+   "note": "Five heads climbing the beam, matched to five tiers: the visual stairway of self-upgrading."
+  },
+  {
+   "type": "crowns",
+   "from": "omega-face",
+   "to": "super-tier",
+   "note": "The brightest face sits at the bottom, at Omega; the order of the column runs opposite to the list. Ascent and descent at once."
+  },
+  {
+   "type": "undercuts",
+   "from": "warning-banner",
+   "to": "genius-scale",
+   "note": "After the hype, the hazard tape: beware of biases, AI psychosis can have serious consequences. The poster mocks the scale and then warns about believing it."
+  },
+  {
+   "type": "issues",
+   "from": "footer-mark",
+   "to": "warning-banner",
+   "note": "The Ministry of AI Literacy, a new department of the satire government, issues the warning."
+  },
+  {
+   "type": "joins",
+   "from": "footer-mark",
+   "to": [
+    "037/rim-title",
+    "036/inscription",
+    "024/the-name"
+   ],
+   "note": "A new ministry for the bureaucracy: after the Slop Regulatoin Authority, the Inspectorate and the Departments of Satire, a Ministry of AI Literacy."
+  },
+  {
+   "type": "recurs",
+   "from": "octopus-mark",
+   "to": "009/octopus-executive",
+   "note": "The octopus of №9, shrunk to a red seal: the ministry's emblem."
+  },
+  {
+   "type": "recurs",
+   "from": "omega-face",
+   "to": [
+    "033/mind-burst",
+    "039/the-spark"
+   ],
+   "note": "The burst at the crown of №33's open head and the bright point of №39, now a rank."
+  },
+  {
+   "type": "echoes",
+   "from": "genius-scale",
+   "to": "034/gold-medal",
+   "note": "№34 awarded Captain Obvious a gold medal; №48 awards everyone Super Genius at minimum."
+  },
+  {
+   "type": "echoes",
+   "from": "warning-banner",
+   "to": [
+    "036/slop-line",
+    "023/the-promises"
+   ],
+   "note": "The collection's labels and disclaimers: this one is a health warning."
+  }
+ ],
+ "reading": [
+  "A rating system for the age of AI. Everyone starts at Super Genius and climbs: Ultra, Hyper, Meta, Omega. The artist's note says it straight: in the age of AI, everyone is a super genius.",
+  "The satire is the inflation. Super genius used to be the top of the scale; here it is the floor. When everyone has an assistant that can write, code and explain anything, everyone feels like a genius, and the vocabulary runs out of prefixes.",
+  "The column of glowing heads is the self-image: heads wrapped in light, multiplied in cubes and rings, crowned with bursts. It is every 'awakened mind' poster at once, which is the point.",
+  "Then the turn, in yellow hazard tape: beware of conscious and unconscious biases; AI psychosis can have serious consequences. The poster mocks the inflation and then names its real risk: people who come to believe what the chatbot says about their genius. The joke has a public-health warning attached.",
+  "It is issued by a new institution, the Ministry of AI Literacy, with a red octopus for a seal. The satire government keeps growing, and this ministry is the first with a serious brief."
+ ],
+ "critique": [
+  "The structure is strong: hype, then warning. Without the yellow strip it would be the thing it mocks.",
+  "The heads are generic 'cosmic mind' imagery; that is deliberate, but the left half could belong to any wellness poster.",
+  "The scale is clean and readable; the empty right column of GENIUS repeated five times is a good typographic joke.",
+  "The warning is sincere and important; it is the most responsible line in the satire section."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "The inflation of self-image in the AI age, made visible as a scale."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "A cultural mood and a real risk in one poster."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "A smirk, then a pause."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Is AI making us smarter, or just making us feel smarter?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Where would you put yourself on the scale, and why?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "'Super genius' sounds like the floor now."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Bright, but the column is calm."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To keep checking your own biases."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Clean scale, generic heads."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: make one of the five heads the artist's own figure, a rabbit or Marsita, quietly unimpressed at the top, so the satire has a face that isn't buying it."
+ },
+ "sections": [
+  "satire"
+ ]
+}
