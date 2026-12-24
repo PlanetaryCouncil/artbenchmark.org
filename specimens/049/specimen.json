@@ -1,0 +1,343 @@
+{
+ "id": "049",
+ "title": "The “My Uncle Had a Bazooka in Vietnam” Argument",
+ "declared": "2026-12-24",
+ "declaration": "Specimen №49. Satire. Two men at a round café table with mugs of coffee. A young man in glasses and a green sweater holds out a document with one line highlighted: “What about this factual point?” An older man with a moustache in a red sweater, smiling contentedly, answers by holding up a framed portrait of a soldier in the jungle with a bazooka on his shoulder: “My uncle had a bazooka in Vietnam.” THE “MY UNCLE HAD A BAZOOKA IN VIETNAM” ARGUMENT. Ministry of Memes and Better Propaganda.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "c1131a926a6889b21986e8d2753d6c2d8f7086bfddb8941ed0aa7ef6b9cbcb58",
+  "source_format": "webp",
+  "alt": "A square illustration in a warm, finely inked style on cream. Headline in heavy black serif capitals: THE “MY UNCLE HAD A BAZOOKA IN VIETNAM” ARGUMENT, between two olive rules. At a round wooden table with two coffee mugs, one printed with an olive sprig, sit two men. On the left a young man with curly brown hair, round glasses and a green sweater over a collared shirt holds a printed page with a line highlighted in yellow and gestures with an open hand; his bubble: What about this factual point? On the right an older man with grey hair and a big moustache, in a red sweater, smiles with self-satisfied calm and holds up a large ornate gilt-framed painting of a moustached soldier in jungle fatigues and a bush hat, a bazooka on his shoulder, among palm trees; his bubble: My uncle had a bazooka in Vietnam. Footer between olive rules: MINISTRY OF MEMES AND BETTER PROPAGANDA."
+ },
+ "provenance": "Shared by the artist on 2026-12-24. Issued in the image under the Ministry of Memes and Better Propaganda. Satire. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "my uncle had a bazooka in Vietnam",
+  "argument",
+  "anecdote",
+  "non sequitur",
+  "Ministry of Memes and Better Propaganda"
+ ],
+ "symbols": [
+  {
+   "id": "the-uncle",
+   "name": "The nephew of the bazooka",
+   "family": "figure",
+   "box": [
+    46.3,
+    31.9,
+    37.5,
+    53.4
+   ],
+   "reads": "An older man with grey hair and a big moustache in a red sweater, smiling contentedly.",
+   "role": "Total confidence, no relevance."
+  },
+  {
+   "id": "the-portrait",
+   "name": "The portrait",
+   "family": "object",
+   "box": [
+    60.6,
+    18.7,
+    38.7,
+    52.2
+   ],
+   "reads": "A large gilt-framed painting of a moustached soldier in jungle fatigues with a bazooka on his shoulder.",
+   "role": "The argument, framed."
+  },
+  {
+   "id": "bazooka",
+   "name": "The bazooka",
+   "family": "object",
+   "box": [
+    70.2,
+    29.5,
+    21.9,
+    18.7
+   ],
+   "reads": "A bazooka resting on the painted soldier's shoulder.",
+   "role": "The punchline, in metal."
+  },
+  {
+   "id": "bazooka-bubble",
+   "name": "My uncle had a bazooka",
+   "family": "speech",
+   "box": [
+    43.1,
+    19.1,
+    27.5,
+    14.8
+   ],
+   "reads": "My uncle had a bazooka in Vietnam.",
+   "role": "The reply that answers nothing."
+  },
+  {
+   "id": "the-student",
+   "name": "The young man with the fact",
+   "family": "figure",
+   "box": [
+    1.6,
+    33.5,
+    41.9,
+    51.8
+   ],
+   "reads": "A young man with curly hair, round glasses and a green sweater, holding a page and gesturing.",
+   "role": "Homework, unrewarded."
+  },
+  {
+   "id": "factual-bubble",
+   "name": "What about this factual point?",
+   "family": "speech",
+   "box": [
+    16.7,
+    22.3,
+    25.9,
+    15.6
+   ],
+   "reads": "What about this factual point?",
+   "role": "The question."
+  },
+  {
+   "id": "the-document",
+   "name": "The highlighted page",
+   "family": "object",
+   "box": [
+    21.9,
+    47.4,
+    12.8,
+    19.1
+   ],
+   "reads": "A printed page with one line highlighted in yellow.",
+   "role": "The fact, small and flat."
+  },
+  {
+   "id": "olive-mug",
+   "name": "The olive mug",
+   "family": "object",
+   "box": [
+    17.1,
+    66.6,
+    10.4,
+    9.6
+   ],
+   "reads": "A coffee mug printed with an olive sprig.",
+   "role": "A peace offering."
+  },
+  {
+   "id": "plain-mug",
+   "name": "The plain mug",
+   "family": "object",
+   "box": [
+    62.6,
+    66.6,
+    10.4,
+    9.2
+   ],
+   "reads": "A plain white coffee mug.",
+   "role": "The other side of the table."
+  },
+  {
+   "id": "the-table",
+   "name": "The table",
+   "family": "object",
+   "box": [
+    4.8,
+    68.6,
+    92.9,
+    17.4
+   ],
+   "reads": "A round wooden café table.",
+   "role": "Neutral ground."
+  },
+  {
+   "id": "inscription",
+   "name": "The headline",
+   "family": "inscription",
+   "box": [
+    10.4,
+    3.2,
+    79.7,
+    13.2
+   ],
+   "reads": "THE “MY UNCLE HAD A BAZOOKA IN VIETNAM” ARGUMENT.",
+   "role": "The name of the argument."
+  },
+  {
+   "id": "ministry",
+   "name": "Ministry of Memes and Better Propaganda",
+   "family": "inscription",
+   "box": [
+    13.6,
+    89.7,
+    73.4,
+    4.8
+   ],
+   "reads": "MINISTRY OF MEMES AND BETTER PROPAGANDA between olive rules.",
+   "role": "The issuing ministry."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#F5EEDF",
+   "name": "Café cream",
+   "where": "the background"
+  },
+  {
+   "hex": "#4E6A3A",
+   "name": "Sweater olive",
+   "where": "the young man's sweater and the rules"
+  },
+  {
+   "hex": "#A3352C",
+   "name": "Sweater red",
+   "where": "the older man's sweater"
+  },
+  {
+   "hex": "#B88A3A",
+   "name": "Frame gilt",
+   "where": "the portrait's frame"
+  },
+  {
+   "hex": "#6E7A4A",
+   "name": "Jungle green",
+   "where": "the painting"
+  },
+  {
+   "hex": "#F4D23A",
+   "name": "Highlighter yellow",
+   "where": "the highlighted line"
+  }
+ ],
+ "relations": [
+  {
+   "type": "asks",
+   "from": "factual-bubble",
+   "to": "the-document",
+   "note": "A fact, on paper, with the key line highlighted. The young man has done his homework."
+  },
+  {
+   "type": "answers",
+   "from": "bazooka-bubble",
+   "to": "factual-bubble",
+   "note": "The reply has nothing to do with the question. It is not even an anecdote about the topic: it is an uncle, and a bazooka."
+  },
+  {
+   "type": "displays",
+   "from": "the-uncle",
+   "to": "the-portrait",
+   "note": "He doesn't just mention his uncle; he brings the portrait, in a gilt frame. The argument is ceremonial."
+  },
+  {
+   "type": "outweighs",
+   "from": "the-portrait",
+   "to": "the-document",
+   "note": "A sheet of A4 against a framed oil painting: the fact is small and flat, the anecdote is large and gilded. The picture shows why the anecdote wins in conversation."
+  },
+  {
+   "type": "contrasts",
+   "from": "olive-mug",
+   "to": "plain-mug",
+   "note": "An olive branch on the young man's mug, a plain mug for the uncle's nephew: peace offering on one side, artillery on the other."
+  },
+  {
+   "type": "issues",
+   "from": "ministry",
+   "to": "inscription",
+   "note": "The Ministry of Memes and Better Propaganda, a new department of the satire government, names the argument like a field guide."
+  },
+  {
+   "type": "joins",
+   "from": "ministry",
+   "to": [
+    "048/footer-mark",
+    "037/rim-title",
+    "024/the-name"
+   ],
+   "note": "Another ministry: after AI Literacy (№48), the Slop Regulatoin Authority and the Departments of Satire, a Ministry of Memes and Better Propaganda."
+  },
+  {
+   "type": "echoes",
+   "from": "factual-bubble",
+   "to": "006/speech-bubble",
+   "note": "The collection's speech bubbles keep staging arguments; this one names a type of argument."
+  },
+  {
+   "type": "echoes",
+   "from": "the-portrait",
+   "to": "013/inscription",
+   "note": "Make Truth Great Again; here truth meets its oldest rival, the family story."
+  }
+ ],
+ "reading": [
+  "A field guide to a type of argument. Someone presents a fact, with the line highlighted; the other person answers with something that has nothing to do with it, but is very important to them: my uncle had a bazooka in Vietnam.",
+  "The best decision in the picture is the scale. The fact is a sheet of paper; the uncle is a large framed painting in gold. That is how these arguments feel from the inside: the anecdote has a frame, a face and a family, and the fact is a page.",
+  "The older man is not angry. He is pleased, calm, sure he has won. The young man is not winning either, only puzzled. Nobody is persuaded; the conversation simply changes subject to a war.",
+  "The name works because it is specific. Everyone recognises the pattern without needing the logic textbook: an irrelevant appeal to personal authority, delivered with total confidence.",
+  "It is issued by the Ministry of Memes and Better Propaganda, another department of the satire government. 'Better propaganda' is the joke and the brief: if arguments are won by framed portraits, make better portraits."
+ ],
+ "critique": [
+  "The best-drawn of the recent satire pieces: warm, precise inking, readable faces, perfect props.",
+  "The joke needs no explanation, and the picture gives none, which is right.",
+  "Gentle rather than sharp: it laughs with the uncle almost as much as at him.",
+  "The headline is long; it is the name of the argument, so it has to be."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The real mechanics of a failed argument: size beats relevance."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "A whole type of fallacy, named and drawn in one scene."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Warm recognition."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Everyone has been at this table, on one side or the other."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Which side were you on last time?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "You will hear 'my uncle had a bazooka' in every argument now."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 5,
+    "why": "Quiet by design."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To bring a better frame, perhaps."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Beautifully drawn and composed."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: let the young man answer back with an even bigger frame, so the joke becomes the arms race of anecdotes it implies."
+ },
+ "sections": [
+  "satire"
+ ]
+}
