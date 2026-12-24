@@ -339,5 +339,15 @@
  },
  "sections": [
   "satire"
+ ],
+ "extras": [
+  {
+   "heading": "A happy accident: make another one",
+   "file": "extra-grandad.jpg",
+   "width": 1400,
+   "height": 1400,
+   "alt": "A companion cartoon in the same style: THE “MY GRANDAD SMOKED 40 A DAY AND LIVED TO 95” ARGUMENT. At the same café table a young woman doctor in a white coat holds up a printed study with a bar chart and says: Here is a study of 50,000 smokers. An older woman with silver curls in a cardigan smiles and holds up a large gilt-framed portrait of a beaming old man in a flat cap, cigarette in hand, behind a birthday cake with candles reading 95, and says: My grandad smoked 40 a day and lived to 95. Footer: MINISTRY OF MEMES AND BETTER PROPAGANDA.",
+   "caption": "Made by accident. When the artist said “make another one”, he meant: upload another specimen. The AI assessor took it as “make another meme”, and made this companion in the same style. The artist liked it and kept it here, not as a specimen and not scored. And to be clear: this is satire about a bad argument, not health advice. Smoking kills; one grandad is not a study, which is the whole joke."
+  }
  ]
 }

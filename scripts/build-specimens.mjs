@@ -81,12 +81,22 @@ for (const [n, id] of ids.entries()) {
         </ul>
       </section>
 ` : '';
-  const pager = (prev || next) ? `
+  // Optional extras: companion images shown in full on the page, not scored and not taken apart.
+  const extras = (s.extras || []).map((e, i) => `
+      <section aria-labelledby="extra-${i}-title">
+        <div class="figure-heading"><h2 id="extra-${i}-title">${esc(e.heading)}</h2><span>not scored</span></div>
+        <figure style="margin:0">
+          <img src="${esc(e.file)}" width="${e.width}" height="${e.height}" alt="${esc(e.alt)}" loading="lazy" style="display:block;width:100%;max-width:640px;height:auto">
+          <figcaption class="section-note">${esc(e.caption)}</figcaption>
+        </figure>
+      </section>
+`).join('');
+  const pager = extras + ((prev || next) ? `
       <nav class="pager" aria-label="Specimens">
         ${prev ? `<a href="${R}specimens/${prev}/">← №${label(prev)} · ${esc(all[prev].title)}</a>` : '<span></span>'}
         ${next ? `<a href="${R}specimens/${next}/">№${label(next)} · ${esc(all[next].title)} →</a>` : '<span></span>'}
       </nav>
-` : '';
+` : '');
   const cards = s.symbols.map((x, i) => `
           <li class="block" id="${esc(x.id)}" data-id="${esc(x.id)}">
             <img src="blocks/${esc(x.id)}.jpg" alt="" loading="lazy">
