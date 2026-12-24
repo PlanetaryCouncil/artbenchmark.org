@@ -295,6 +295,7 @@
   "The artist shared it with One Prompter, at wordshaping.org, as 'an art as well': the craft of shaping words, which is what this comic is about, and what talking to AI mostly is."
  ],
  "critique": [
+  "Reassessed on the artist's own reflection: this is wordsmithing more than art. A playful, cheeky pun from the One Prompter side of the practice, illustrated; the image serves the sentence and adds little to it. Lowered from 7 to 5.",
   "A clean three-part comic structure in a single image: definition, definition, punchline.",
   "The setting is lavish, perhaps too lavish for a word joke; the art deco hall competes with the bubbles.",
   "The sleeping inspector with the burning bin is the best visual gag; it explains negligent without words.",
@@ -306,53 +307,53 @@
   "criteria": [
    {
     "criterion": "Make the invisible visible",
-    "score": 6,
-    "why": "The near-identity of two words, and of five products."
+    "score": 4,
+    "why": "Two similar words; little that was hidden becomes visible."
    },
    {
     "criterion": "Compress complexity",
-    "score": 8,
-    "why": "A pun, a lesson and an AI industry jab in one frame."
+    "score": 6,
+    "why": "A neat pun, compressed well, and not much more."
    },
    {
     "criterion": "Generate emotion",
-    "score": 7,
-    "why": "A groan and a laugh."
+    "score": 5,
+    "why": "A small grin."
    },
    {
     "criterion": "Spark discussion",
-    "score": 7,
-    "why": "Are the AIs really interchangeable?"
+    "score": 5,
+    "why": "The AI shelf jab gets a reaction; the pun does not start a conversation."
    },
    {
     "criterion": "Force a reflection",
-    "score": 7,
-    "why": "How carefully do you choose words?"
+    "score": 4,
+    "why": "It doesn't ask much of you."
    },
    {
     "criterion": "Reprogram your brain",
-    "score": 7,
-    "why": "You won't mix up the two words again."
+    "score": 5,
+    "why": "You may remember the two words; that is all."
    },
    {
     "criterion": "Fill the room with energy",
-    "score": 7,
-    "why": "Bright and busy."
+    "score": 5,
+    "why": "Busy rather than charged."
    },
    {
     "criterion": "Inspire you to do something",
-    "score": 6,
-    "why": "To shape words with care."
+    "score": 4,
+    "why": "Little."
    },
    {
     "criterion": "Be visually pleasing (or disturbing)",
-    "score": 8,
-    "why": "Lavish, colourful, well composed."
+    "score": 6,
+    "why": "Lavish setting, generic execution."
    }
   ],
-  "overall": 7,
-  "overall_label": "Really good",
-  "to_reach_next": "To reach 8: let one of the five robots be visibly different, a crack, a raised eyebrow, a tiny flamingo feather, so the shelf joke has its own punchline."
+  "overall": 5,
+  "overall_label": "Acceptable",
+  "to_reach_next": "To reach 6: drop the lavish hall and keep the wordplay at the scale of a word joke, one panel, one pun, and let the image carry an idea of its own rather than illustrating the sentence."
  },
  "sections": [
   "satire"
