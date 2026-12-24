@@ -1,0 +1,346 @@
+{
+ "id": "018b",
+ "title": "Lush Thoughts",
+ "declared": "2026-12-24",
+ "declaration": "Specimen №18B, a companion to №18, Marsita the Ultra. A white rabbit sits cross-legged in meditation, eyes closed, smiling, a red heart glowing in its chest and a small sun in each hand, inside rings of golden and violet light; the top of its head is open like a bowl and from it grows a jungle, palms, rainforest trees, hanging vines and red flowers. LUSH THOUGHTS. Signed Marsita the Ultra. The artist's note: inspired by a piece and a conversation with a friend, about lush thoughts, cuddles and snuggles.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "bab9045ce2038d29dbf759df26ec09aff9255bf0447d1609f3e503552a1c61ab",
+  "source_format": "webp",
+  "alt": "A square image on a deep violet starry sky with distant spiral galaxies. Title in thin spaced white capitals: LUSH THOUGHTS. A slender white furry rabbit with long pink-lined ears spread wide sits cross-legged in meditation, facing us, eyes closed with a gentle smile. Its body glows violet with golden lines of light; a red heart shines at the centre of its chest. Each hand, held in a mudra on the knee, holds a small glowing golden sun inside concentric rings. The top of its head is open like a white bowl, and from it rises a dense green jungle: broad tropical leaves, rainforest trees with spreading canopies, hanging vines trailing down past one ear, and bright red flowers. Concentric rings of orange and violet light spread on the ground beneath it. At the bottom in small spaced capitals: MARSITA THE ULTRA."
+ },
+ "provenance": "Signed in the image: Marsita the Ultra. Shared by the artist on 2026-12-24 as a companion to №18. Inspired by an earlier piece and a conversation with a friend about lush thoughts, cuddles and snuggles. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Lush Thoughts",
+  "cuddles",
+  "snuggles",
+  "companion to Marsita the Ultra",
+  "white rabbit",
+  "meditation"
+ ],
+ "symbols": [
+  {
+   "id": "the-rabbit",
+   "name": "The meditating rabbit",
+   "family": "figure",
+   "box": [
+    6.4,
+    23.9,
+    89.3,
+    65.0
+   ],
+   "reads": "A white furry rabbit sitting cross-legged in meditation, glowing violet and gold.",
+   "role": "The thinker at rest."
+  },
+  {
+   "id": "jungle-mind",
+   "name": "The jungle mind",
+   "family": "plant",
+   "box": [
+    5.6,
+    4.8,
+    82.9,
+    32.3
+   ],
+   "reads": "A rainforest growing from the open head: palms, canopy trees, hanging vines and red flowers.",
+   "role": "Lush thoughts."
+  },
+  {
+   "id": "open-head",
+   "name": "The open head",
+   "family": "body",
+   "box": [
+    33.5,
+    29.1,
+    22.7,
+    19.5
+   ],
+   "reads": "The top of the head open like a white bowl, the face beneath.",
+   "role": "The mind as a pot."
+  },
+  {
+   "id": "calm-face",
+   "name": "The smile",
+   "family": "face",
+   "box": [
+    36.3,
+    34.3,
+    19.5,
+    14.4
+   ],
+   "reads": "Closed eyes and a small contented smile.",
+   "role": "Ease under all the growth."
+  },
+  {
+   "id": "red-flowers",
+   "name": "The red flowers",
+   "family": "plant",
+   "box": [
+    42.7,
+    14.0,
+    19.1,
+    19.9
+   ],
+   "reads": "Bright red flowers among the leaves.",
+   "role": "The warm thoughts in the green."
+  },
+  {
+   "id": "the-ears",
+   "name": "The ears",
+   "family": "body",
+   "box": [
+    4.8,
+    23.9,
+    90.9,
+    20.7
+   ],
+   "reads": "Long white ears with pink insides spread wide like wings.",
+   "role": "Listening, open."
+  },
+  {
+   "id": "radiant-heart",
+   "name": "The heart",
+   "family": "heart",
+   "box": [
+    44.3,
+    53.0,
+    11.2,
+    9.6
+   ],
+   "reads": "A glowing red heart at the centre of the chest.",
+   "role": "Kept from №18: the heart at the centre."
+  },
+  {
+   "id": "hand-suns",
+   "name": "The hand-suns",
+   "family": "light",
+   "box": [
+    15.2,
+    55.0,
+    70.2,
+    11.2
+   ],
+   "reads": "A small glowing sun held in each hand, inside concentric rings.",
+   "role": "Kept from №18: a sun in each hand."
+  },
+  {
+   "id": "ripple-pools",
+   "name": "The rings below",
+   "family": "light",
+   "box": [
+    12.8,
+    82.9,
+    75.0,
+    11.6
+   ],
+   "reads": "Concentric rings of orange and violet light on the ground.",
+   "role": "Kept from №18: the ripples spreading out."
+  },
+  {
+   "id": "inscription",
+   "name": "Lush thoughts",
+   "family": "inscription",
+   "box": [
+    13.6,
+    0.8,
+    73.4,
+    4.1
+   ],
+   "reads": "LUSH THOUGHTS in thin spaced white capitals.",
+   "role": "The title."
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "family": "signature",
+   "box": [
+    31.1,
+    95.5,
+    37.9,
+    2.7
+   ],
+   "reads": "MARSITA THE ULTRA in small spaced capitals.",
+   "role": "Signed."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#170A3A",
+   "name": "Night violet",
+   "where": "the sky"
+  },
+  {
+   "hex": "#F6F0FA",
+   "name": "Fur white",
+   "where": "the rabbit"
+  },
+  {
+   "hex": "#3E9A2E",
+   "name": "Jungle green",
+   "where": "the leaves and the trees"
+  },
+  {
+   "hex": "#E5232E",
+   "name": "Flower red",
+   "where": "the flowers and the heart"
+  },
+  {
+   "hex": "#FFB43A",
+   "name": "Ring gold",
+   "where": "the hand-suns and the rings"
+  },
+  {
+   "hex": "#A04BE8",
+   "name": "Aura violet",
+   "where": "the body's glow and the outer rings"
+  }
+ ],
+ "relations": [
+  {
+   "type": "grows",
+   "from": "jungle-mind",
+   "to": "open-head",
+   "note": "The head is a pot and the mind is a rainforest: thoughts as something that grows, not something that runs."
+  },
+  {
+   "type": "roots",
+   "from": "jungle-mind",
+   "to": "radiant-heart",
+   "note": "Vines trail down from the head towards the heart: the lush thoughts and the warm heart are one plant."
+  },
+  {
+   "type": "softens",
+   "from": "calm-face",
+   "to": "jungle-mind",
+   "note": "Eyes closed, a small smile under all that growth: the thoughts are lush, and the thinker is at ease."
+  },
+  {
+   "type": "mirrors",
+   "from": "the-rabbit",
+   "to": "018/marsita",
+   "note": "The same pose as №18, cross-legged, facing us, hands on the knees. Marsita's alien violet figure becomes a soft white rabbit."
+  },
+  {
+   "type": "mirrors",
+   "from": "hand-suns",
+   "to": "018/hand-suns",
+   "note": "A small sun in each hand, exactly as in №18."
+  },
+  {
+   "type": "mirrors",
+   "from": "radiant-heart",
+   "to": "018/radiant-heart",
+   "note": "The red heart in the chest of №18, kept."
+  },
+  {
+   "type": "mirrors",
+   "from": "ripple-pools",
+   "to": "018/ripple-pools",
+   "note": "The rings on the ground spread under the figure again."
+  },
+  {
+   "type": "replaces",
+   "from": "jungle-mind",
+   "to": [
+    "018/the-antlers",
+    "018/sacred-cube"
+   ],
+   "note": "Where №18 wore antlers of light and a cube of geometry, №18B wears a jungle. Power turns into growth; geometry turns into leaves."
+  },
+  {
+   "type": "recurs",
+   "from": "open-head",
+   "to": [
+    "033/open-crown",
+    "034/cosmic-head"
+   ],
+   "note": "The open head of №33, which poured out light, and of №34's AI, which poured out a galaxy, here pours out a rainforest."
+  },
+  {
+   "type": "recurs",
+   "from": "the-rabbit",
+   "to": [
+    "012/white-rabbit",
+    "041/the-rabbit",
+    "040/rabbit-artist"
+   ],
+   "note": "The collection's white rabbit, at its most tender."
+  },
+  {
+   "type": "echoes",
+   "from": "radiant-heart",
+   "to": "039/the-heart",
+   "note": "№39's heart and brain shared one field; here the heart and the head share one plant."
+  }
+ ],
+ "reading": [
+  "A companion to №18, and its softer twin. Marsita the Ultra sat in meditation with antlers of light, a cube over its head and fire all around; here the same pose belongs to a white rabbit, and from the top of its open head grows a jungle.",
+  "Lush thoughts, literally. The mind is drawn as a rainforest in a bowl: palms, canopies, vines hanging past the ear, red flowers. Not racing thoughts, not code, not a signal: thoughts that grow, slowly, green, and keep growing.",
+  "Everything else is kept from №18: the red heart in the chest, a small sun in each hand, the rings spreading on the ground. The change is at the top. Where №18 had power, antlers and geometry, №18B has growth. The high energy image becomes a tender one.",
+  "The artist says it was inspired by an earlier piece and a conversation with a friend about lush thoughts, cuddles and snuggles. You can see it: the rabbit's smile is not the serenity of a saint but the contentment of someone thinking of someone. The fur looks soft enough to hold.",
+  "Together, №18 and №18B are the two faces of the same practice: stillness as power, and stillness as warmth."
+ ],
+ "critique": [
+  "One of the most beautiful images in the collection: a perfect symmetry, a glowing palette, and a single strong idea at the top.",
+  "The jungle is so dense it nearly outweighs the figure; the face, the best part, is small under it.",
+  "The rabbit's face is slightly feline; it reads as rabbit by the ears more than by the face.",
+  "As a companion it works perfectly: change one thing, keep the rest, and the meaning moves."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Thoughts as living growth, made visible."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A practice and a feeling in one pose."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 9,
+    "why": "Tenderness, plainly."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Little to argue with."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What grows in your head when you think of someone?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "After it, a busy mind can look like a garden."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Glowing, but gentle."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To slow down and let things grow."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Symmetrical, luminous, beautiful."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: let the face be a little larger and unmistakably rabbit, so the contentment under the jungle is the first thing you see."
+ }
+}

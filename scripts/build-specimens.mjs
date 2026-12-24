@@ -24,7 +24,9 @@ const meter = n => `<span class="meter" role="img" aria-label="${n} of 11">${
   Array.from({ length: 11 }, (_, i) => `<i${i < n ? ' class="on"' : ''}></i>`).join('')}</span>`;
 
 const ids = (await readdir(dir, { withFileTypes: true }))
-  .filter(d => d.isDirectory() && /^\d{3,}$/.test(d.name)).map(d => d.name).sort();
+  .filter(d => d.isDirectory() && /^\d{3,}[a-z]?$/.test(d.name)).map(d => d.name).sort();
+// A companion piece takes its parent's number plus a letter: 018b is shown as №18B.
+const label = id => String(Number(id.replace(/[a-z]$/, ''))) + (id.match(/[a-z]$/)?.[0].toUpperCase() ?? '');
 
 const lexicon = {};
 const all = {};
@@ -49,16 +51,16 @@ for (const [n, id] of ids.entries()) {
   const byId = Object.fromEntries(s.symbols.map(x => [x.id, x]));
   // "face" → plain word; "crown" → this specimen's symbol; "001/crossed-arms" → link to another specimen.
   const name = v => {
-    const m = /^(\d{3,})\/(.+)$/.exec(v);
+    const m = /^(\d{3,}[a-z]?)\/(.+)$/.exec(v);
     if (!m) return esc(byId[v]?.name ?? v);
     const other = all[m[1]]?.symbols.find(x => x.id === m[2]);
     if (!other) throw new Error(`specimens/${id}: relation points at missing ${v}`);
-    return `<a href="${R}specimens/${m[1]}/#${esc(m[2])}">№${Number(m[1])} · ${esc(other.name)}</a>`;
+    return `<a href="${R}specimens/${m[1]}/#${esc(m[2])}">№${label(m[1])} · ${esc(other.name)}</a>`;
   };
   const prev = ids[n - 1], next = ids[n + 1];
   const R = '../../'; // from specimens/NNN/ back to the site root
   const url = `${SITE}/specimens/${id}/`;
-  const num = String(Number(id));
+  const num = label(id);
 
   // Largest first, so smaller outlines sit on top and stay hoverable.
   const hot = [...s.symbols].sort((a, b) => b.box[2] * b.box[3] - a.box[2] * a.box[3]).map(x => {
@@ -69,7 +71,7 @@ for (const [n, id] of ids.entries()) {
   const alsoIn = x => {
     const others = lexicon[x.id].seen_in.filter(o => o.specimen !== id);
     return others.length ? `\n              <p class="also">Also in ${others.map(o =>
-      `<a href="${R}specimens/${o.specimen}/#${esc(x.id)}">№${Number(o.specimen)}</a>`).join(', ')}</p>` : '';
+      `<a href="${R}specimens/${o.specimen}/#${esc(x.id)}">№${label(o.specimen)}</a>`).join(', ')}</p>` : '';
   };
   const palette = s.palette?.length ? `
       <section aria-labelledby="palette-title">
@@ -81,8 +83,8 @@ for (const [n, id] of ids.entries()) {
 ` : '';
   const pager = (prev || next) ? `
       <nav class="pager" aria-label="Specimens">
-        ${prev ? `<a href="${R}specimens/${prev}/">← №${Number(prev)} · ${esc(all[prev].title)}</a>` : '<span></span>'}
-        ${next ? `<a href="${R}specimens/${next}/">№${Number(next)} · ${esc(all[next].title)} →</a>` : '<span></span>'}
+        ${prev ? `<a href="${R}specimens/${prev}/">← №${label(prev)} · ${esc(all[prev].title)}</a>` : '<span></span>'}
+        ${next ? `<a href="${R}specimens/${next}/">№${label(next)} · ${esc(all[next].title)} →</a>` : '<span></span>'}
       </nav>
 ` : '';
   const cards = s.symbols.map((x, i) => `
@@ -236,7 +238,7 @@ const tile = (id, R) => {
   return `
         <li><a href="${R}specimens/${id}/">
           <img src="${R}specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
-          <span class="block-meta">№${Number(id)} · ${esc(s.declared)} · ${s.symbols.length} blocks</span>
+          <span class="block-meta">№${label(id)} · ${esc(s.declared)} · ${s.symbols.length} blocks</span>
           <strong>${esc(s.title)}</strong>
           <span class="tile-score">${meter(s.benchmark.overall)}<b>${s.benchmark.overall}</b> ${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</span>
         </a></li>`;
@@ -244,7 +246,7 @@ const tile = (id, R) => {
 const tiles = [...ids].reverse().map(id => tile(id, R)).join('');
 const recurring = Object.entries(lexicon).filter(([, v]) => v.seen_in.length > 1)
   .sort((a, b) => b[1].seen_in.length - a[1].seen_in.length)
-  .map(([k, v]) => `<li><a href="${R}${v.seen_in[0].block.replace(/blocks\/.*$/, '')}#${esc(k)}"><img src="${R}${esc(v.seen_in.at(-1).block)}" alt="" loading="lazy"><span>${esc(v.name)}<em>${v.seen_in.map(o => '№' + Number(o.specimen)).join(' · ')}</em></span></a></li>`).join('\n          ');
+  .map(([k, v]) => `<li><a href="${R}${v.seen_in[0].block.replace(/blocks\/.*$/, '')}#${esc(k)}"><img src="${R}${esc(v.seen_in.at(-1).block)}" alt="" loading="lazy"><span>${esc(v.name)}<em>${v.seen_in.map(o => '№' + label(o.specimen)).join(' · ')}</em></span></a></li>`).join('\n          ');
 await writeFile(join(dir, 'index.html'), `<!doctype html>
 <html lang="en">
 <head>
