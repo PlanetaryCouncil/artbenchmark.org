@@ -1,0 +1,338 @@
+{
+ "id": "052",
+ "title": "Four Pink Flamingos of Late-Stage System Collapse",
+ "declared": "2026-12-25",
+ "declaration": "Specimen №52. Satire. Four identical pink flamingos ride four muscular horses straight at us through a crimson wasteland of ruins, flying rubble and a pink moon, each carrying a tattered banner: IRONY, SARCASM, CYNICISM, SATIRE. FOUR PINK FLAMINGOS OF LATE-STAGE SYSTEM COLLAPSE. At the bottom: BOMBING = LEGAL. STOPPING THE BOMBS = TERRORISM. The artist shared it with a commentary by Gemini, summarised in the reading.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1024,
+  "height": 1024,
+  "source_sha256": "d87a5e226501f225c13b8ab8e2d446724bd0c33917582173c779ca609a632e83",
+  "source_format": "webp",
+  "alt": "A square image in monochrome crimson, magenta and black, like heavy-metal album art. Title in jagged pink capitals: FOUR PINK FLAMINGOS / OF LATE-STAGE SYSTEM COLLAPSE. Four identical shaggy pink flamingos, deadpan, sit on four muscular pinkish horses galloping straight towards the viewer in a line, each flamingo holding a lance with a ragged pink banner: IRONY, SARCASM, CYNICISM, SATIRE. Behind them, ruined gothic towers, a dark sky and a large pink moon; dark rocks fly through the air and the ground is torn. At the bottom in pink capitals: BOMBING = LEGAL / STOPPING THE BOMBS = TERRORISM."
+ },
+ "provenance": "Shared by the artist on 2026-12-25, with a commentary written by Gemini (Google's AI), summarised in the reading. Satire. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "four pink flamingos",
+  "four horsemen",
+  "late-stage system collapse",
+  "irony",
+  "sarcasm",
+  "cynicism",
+  "satire",
+  "bombing = legal"
+ ],
+ "symbols": [
+  {
+   "id": "the-riders",
+   "name": "The four riders",
+   "family": "figure",
+   "box": [
+    8.8,
+    18.6,
+    85.0,
+    66.4
+   ],
+   "reads": "Four identical pink flamingos on four muscular horses charging straight at the viewer.",
+   "role": "The Four Horsemen, as flamingos."
+  },
+  {
+   "id": "rider-irony",
+   "name": "Irony",
+   "family": "figure",
+   "box": [
+    8.8,
+    18.6,
+    23.4,
+    66.4
+   ],
+   "reads": "The first flamingo rider, banner IRONY.",
+   "role": "Saying the opposite."
+  },
+  {
+   "id": "rider-sarcasm",
+   "name": "Sarcasm",
+   "family": "figure",
+   "box": [
+    29.3,
+    18.6,
+    23.4,
+    66.4
+   ],
+   "reads": "The second flamingo rider, banner SARCASM.",
+   "role": "Saying it with a sneer."
+  },
+  {
+   "id": "rider-cynicism",
+   "name": "Cynicism",
+   "family": "figure",
+   "box": [
+    48.8,
+    18.6,
+    23.4,
+    66.4
+   ],
+   "reads": "The third flamingo rider, banner CYNICISM.",
+   "role": "Believing nothing."
+  },
+  {
+   "id": "satire-rider",
+   "name": "Satire",
+   "family": "figure",
+   "box": [
+    70.3,
+    18.6,
+    23.4,
+    66.4
+   ],
+   "reads": "The fourth flamingo rider, banner SATIRE.",
+   "role": "The collection's own medium, riding with the rest."
+  },
+  {
+   "id": "the-banners",
+   "name": "The banners",
+   "family": "inscription",
+   "box": [
+    9.3,
+    18.1,
+    83.5,
+    17.1
+   ],
+   "reads": "Four ragged pink banners: IRONY, SARCASM, CYNICISM, SATIRE.",
+   "role": "The four ways of not saying it straight."
+  },
+  {
+   "id": "inscription",
+   "name": "The title",
+   "family": "inscription",
+   "box": [
+    11.7,
+    2.0,
+    76.2,
+    13.2
+   ],
+   "reads": "FOUR PINK FLAMINGOS / OF LATE-STAGE SYSTEM COLLAPSE in jagged pink capitals.",
+   "role": "The apocalypse, renamed."
+  },
+  {
+   "id": "blood-moon",
+   "name": "The pink moon",
+   "family": "sky",
+   "box": [
+    76.2,
+    14.6,
+    17.1,
+    11.2
+   ],
+   "reads": "A large pink moon in a dark sky.",
+   "role": "An omen, in pink."
+  },
+  {
+   "id": "the-ruins",
+   "name": "The ruins",
+   "family": "architecture",
+   "box": [
+    0.0,
+    35.2,
+    9.3,
+    33.2
+   ],
+   "reads": "Ruined gothic towers at the edges.",
+   "role": "The collapsing system."
+  },
+  {
+   "id": "the-debris",
+   "name": "The debris",
+   "family": "land",
+   "box": [
+    0.0,
+    62.5,
+    100.0,
+    26.4
+   ],
+   "reads": "Dark rocks flying through the air over torn ground.",
+   "role": "Collapse, in motion."
+  },
+  {
+   "id": "the-caption",
+   "name": "The caption",
+   "family": "inscription",
+   "box": [
+    11.2,
+    89.8,
+    61.0,
+    9.3
+   ],
+   "reads": "BOMBING = LEGAL / STOPPING THE BOMBS = TERRORISM.",
+   "role": "The one sincere line."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#12040A",
+   "name": "Collapse black",
+   "where": "the sky and the shadows"
+  },
+  {
+   "hex": "#FF2E6E",
+   "name": "Apocalypse pink",
+   "where": "the title, the banners and the flamingos"
+  },
+  {
+   "hex": "#B5245A",
+   "name": "Rider crimson",
+   "where": "the horses and the dust"
+  },
+  {
+   "hex": "#F7B6C8",
+   "name": "Moon pink",
+   "where": "the moon"
+  },
+  {
+   "hex": "#3A0C1E",
+   "name": "Ruin plum",
+   "where": "the towers"
+  },
+  {
+   "hex": "#FF5A8A",
+   "name": "Caption pink",
+   "where": "the bottom lines"
+  }
+ ],
+ "relations": [
+  {
+   "type": "parodies",
+   "from": "inscription",
+   "to": "the-riders",
+   "note": "The Four Horsemen of the Apocalypse, with the plagues replaced by four rhetorical stances. The end of the world arrives as tone."
+  },
+  {
+   "type": "carry",
+   "from": "the-riders",
+   "to": "the-banners",
+   "note": "Irony, sarcasm, cynicism, satire: the four ways of not saying something straight."
+  },
+  {
+   "type": "ends",
+   "from": "satire-rider",
+   "to": "the-banners",
+   "note": "The last banner is satire, the collection's own medium. The artist rides with the apocalypse, and knows it."
+  },
+  {
+   "type": "clones",
+   "from": "rider-irony",
+   "to": [
+    "rider-sarcasm",
+    "rider-cynicism",
+    "satire-rider"
+   ],
+   "note": "Four identical riders: the stances are interchangeable, the same face in four flags."
+  },
+  {
+   "type": "states",
+   "from": "the-caption",
+   "to": "the-banners",
+   "note": "After four kinds of indirection, one line said directly. The caption is the only sincere text in the picture."
+  },
+  {
+   "type": "echoes",
+   "from": "the-caption",
+   "to": [
+    "042/verdict-text",
+    "043/answer-bubble"
+   ],
+   "note": "The same subject as №42 and №43: the arrests under the UK's 2025 ban of Palestine Action, a direct-action group that targeted arms makers, for 'terrorism'."
+  },
+  {
+   "type": "recurs",
+   "from": "satire-rider",
+   "to": [
+    "035/flamingo-judge",
+    "036/flamingo-inspector",
+    "043/flamingo-barista",
+    "019/flamingo"
+   ],
+   "note": "The flamingo of satire, multiplied by four and sent to the end of the world."
+  },
+  {
+   "type": "recurs",
+   "from": "the-ruins",
+   "to": [
+    "022/the-globe",
+    "011/system-wins"
+   ],
+   "note": "№11's system that always wins, in ruins."
+  }
+ ],
+ "reading": [
+  "The Four Horsemen of the Apocalypse, recast for the age of the comment section. Four pink flamingos on four horses charge at us under banners reading Irony, Sarcasm, Cynicism and Satire. The world is ending, and this is what rides in.",
+  "The flamingo is the collection's mascot of satire, so this is a self-portrait of the method at its darkest. Satire is the fourth horseman. The artist puts his own medium on the list of things that come with collapse, and doesn't exempt himself.",
+  "Then one line said straight, the only sincere text in the picture: BOMBING = LEGAL, STOPPING THE BOMBS = TERRORISM. It points to the same events as №42 and №43, the arrests in the UK under the 2025 ban of Palestine Action, a group whose direct actions targeted arms factories. That is the poster's framing; the government's position is that the group was banned for criminal damage, not for opposing bombs. The poster takes a side and says so.",
+  "A second reading, shared by the artist and written by Gemini: the horsemen are 'rhetorical defences' that accompany a crisis instead of stopping it; flamingos bring kitsch to doom; the four identical riders look like interchangeable pundits; and there is a built-in tension, satire used to criticise a culture ruined by satire. The benchmark agrees, and adds that the tension is the point: the caption is where the irony stops.",
+  "In the satire section it is the darkest piece and the most self-aware."
+ ],
+ "critique": [
+  "A strong single concept, rendered with real force: the frontal charge, the identical riders, the crimson monochrome.",
+  "The riders' sameness is the idea, but it also flattens the picture; the eye has nowhere to land except the banners.",
+  "The caption is small and plain under a loud image, which works: it reads as the quiet line after the noise.",
+  "Gemini's 'trap it's mocking' note is fair. The picture survives it because it names satire as one of the horsemen rather than pretending to stand outside."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "How tone replaces response in a crisis, made visible as an army."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Apocalypse, rhetoric and a political charge in one charge."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Dark laughter, then anger."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "It will start the argument, and the argument about the argument."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "Which banner do you carry?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "After it, irony looks like a horseman."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "A frontal charge in crimson."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To say one thing straight."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Strong, coherent, monochrome."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: let one flamingo drop its banner, the fourth, satire, so the image shows the moment the irony stops, and the caption becomes its voice."
+ },
+ "sections": [
+  "satire"
+ ]
+}
