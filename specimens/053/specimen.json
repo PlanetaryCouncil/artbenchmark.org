@@ -1,0 +1,371 @@
+{
+ "id": "053",
+ "title": "Love Unifies Dimensions",
+ "declared": "2026-12-25",
+ "declaration": "Specimen №53. Inside a glowing orange heart marked PLANETARY COUNCIL, over a flower-of-life pattern and the Earth, a man in a blue suit whose legs are red octopus tentacles reaches for the hand of a woman made of green stars, with living snakes for hair, trailing into a circuit board. Around them: a woman's face with a fire-flower mind, a black hole, a constellation of sacred geometry, floating cubes. LOVE UNIFIES DIMENSIONS. The artist's note: “Hentai style”, a wink at the tentacle trope; the picture itself is chaste, a dance. He gives it 9, “because it is soooo deep”.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "d5231b53fbe4a527495f86693f97c1fca6adf0918ab66851cee0e95ff8953cbb",
+  "source_format": "webp",
+  "alt": "A square, dense cosmic collage. At the centre a large glowing orange heart outline, with PLANETARY COUNCIL lettered in gold along its upper right edge, encloses a flower-of-life pattern and a bright Earth. In front of the Earth a man in a navy suit and tie, with red octopus tentacles in place of legs, reaches out his hand; facing him a woman made of dark green starry light with a head of living snakes reaches back, her body trailing into green light that flows into a circuit board at the right. Their fingertips almost touch. On the left, a woman's face in profile, her head crowned with a blazing orange flower of fire, dissolving into blue light, with small dark cubes floating around her. At the top a black hole with an orange ring; at the upper right a golden constellation of sacred geometry. Clouds of orange and teal below. Title in gold serif capitals: LOVE UNIFIES DIMENSIONS."
+ },
+ "provenance": "Shared by the artist on 2026-12-25. Marked in the image: Planetary Council. Unsigned otherwise. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Love Unifies Dimensions",
+  "Planetary Council",
+  "octopus",
+  "Medusa",
+  "flower of life"
+ ],
+ "symbols": [
+  {
+   "id": "octopus-man",
+   "name": "The octopus man",
+   "family": "figure",
+   "box": [
+    21.1,
+    41.1,
+    30.3,
+    28.7
+   ],
+   "reads": "A man in a navy suit and tie with red octopus tentacles for legs, reaching out a hand.",
+   "role": "One dimension: the corporate creature."
+  },
+  {
+   "id": "medusa",
+   "name": "The Medusa of stars",
+   "family": "figure",
+   "box": [
+    47.8,
+    39.5,
+    24.3,
+    35.9
+   ],
+   "reads": "A woman made of dark green starry light with snakes for hair, reaching back.",
+   "role": "The other dimension: myth, cosmos and code."
+  },
+  {
+   "id": "the-hands",
+   "name": "The almost-touch",
+   "family": "gesture",
+   "box": [
+    44.7,
+    44.7,
+    11.2,
+    8.0
+   ],
+   "reads": "Two hands reaching, fingertips nearly meeting, in front of the Earth.",
+   "role": "The gap where love happens."
+  },
+  {
+   "id": "the-heart",
+   "name": "The heart",
+   "family": "heart",
+   "box": [
+    21.1,
+    21.9,
+    58.2,
+    55.0
+   ],
+   "reads": "A large glowing orange heart outline.",
+   "role": "Love, as the frame that holds the difference."
+  },
+  {
+   "id": "the-earth",
+   "name": "The Earth",
+   "family": "planet",
+   "box": [
+    35.5,
+    31.5,
+    28.7,
+    32.7
+   ],
+   "reads": "A bright Earth behind the couple.",
+   "role": "The world between them."
+  },
+  {
+   "id": "flower-of-life",
+   "name": "The flower of life",
+   "family": "geometry",
+   "box": [
+    38.7,
+    25.1,
+    31.9,
+    48.6
+   ],
+   "reads": "A golden flower-of-life pattern inside the heart.",
+   "role": "Sacred geometry, as the heart's lining."
+  },
+  {
+   "id": "council-arc",
+   "name": "Planetary Council",
+   "family": "inscription",
+   "box": [
+    54.6,
+    20.7,
+    22.3,
+    9.2
+   ],
+   "reads": "PLANETARY COUNCIL in gold capitals along the heart's edge.",
+   "role": "The seal."
+  },
+  {
+   "id": "the-dreamer",
+   "name": "The dreamer",
+   "family": "figure",
+   "box": [
+    0.0,
+    3.2,
+    25.5,
+    47.8
+   ],
+   "reads": "A woman's face in profile, crowned with a blazing flower of fire, dissolving into blue light.",
+   "role": "A mind in bloom, watching."
+  },
+  {
+   "id": "black-hole",
+   "name": "The black hole",
+   "family": "space",
+   "box": [
+    35.5,
+    4.4,
+    19.1,
+    15.2
+   ],
+   "reads": "A black hole with an orange ring at the top.",
+   "role": "The deepest dimension."
+  },
+  {
+   "id": "geometry-constellation",
+   "name": "The constellation",
+   "family": "geometry",
+   "box": [
+    63.8,
+    1.6,
+    36.2,
+    38.3
+   ],
+   "reads": "A golden constellation of sacred geometry and stars.",
+   "role": "The structure of the cosmos."
+  },
+  {
+   "id": "floating-cubes",
+   "name": "The cubes",
+   "family": "geometry",
+   "box": [
+    10.8,
+    25.9,
+    13.6,
+    49.4
+   ],
+   "reads": "Small dark cubes floating at the left.",
+   "role": "Building blocks, adrift."
+  },
+  {
+   "id": "circuit-board",
+   "name": "The circuit board",
+   "family": "code",
+   "box": [
+    70.2,
+    47.8,
+    29.8,
+    39.9
+   ],
+   "reads": "A green circuit board at the lower right, where Medusa's light flows in.",
+   "role": "The digital dimension."
+  },
+  {
+   "id": "the-title",
+   "name": "Love unifies dimensions",
+   "family": "inscription",
+   "box": [
+    9.2,
+    90.1,
+    81.3,
+    6.4
+   ],
+   "reads": "LOVE UNIFIES DIMENSIONS in gold serif capitals.",
+   "role": "The claim."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#06121A",
+   "name": "Deep teal",
+   "where": "the background"
+  },
+  {
+   "hex": "#FF8A1F",
+   "name": "Heart orange",
+   "where": "the heart and the fire"
+  },
+  {
+   "hex": "#2E8B3A",
+   "name": "Medusa green",
+   "where": "the woman of stars and the circuits"
+  },
+  {
+   "hex": "#D7322A",
+   "name": "Tentacle red",
+   "where": "the octopus legs"
+  },
+  {
+   "hex": "#1E2E5A",
+   "name": "Suit navy",
+   "where": "the man's suit"
+  },
+  {
+   "hex": "#F3C66A",
+   "name": "Gold",
+   "where": "the title, the lettering and the geometry"
+  }
+ ],
+ "relations": [
+  {
+   "type": "reaches",
+   "from": "octopus-man",
+   "to": "medusa",
+   "note": "Two hands, almost touching, in front of the Earth: the gesture of the Sistine ceiling, between two monsters."
+  },
+  {
+   "type": "pairs",
+   "from": "octopus-man",
+   "to": "medusa",
+   "note": "Each is half one thing and half another: a businessman with an octopus's legs, a woman made of stars with snakes for hair. Two hybrids, each from a different dimension, meeting halfway."
+  },
+  {
+   "type": "encloses",
+   "from": "the-heart",
+   "to": [
+    "octopus-man",
+    "medusa",
+    "the-earth"
+   ],
+   "note": "The heart holds them both and the planet: love as the shape that contains the difference."
+  },
+  {
+   "type": "joins",
+   "from": "medusa",
+   "to": "circuit-board",
+   "note": "Her body flows into a circuit board: the cosmic and the digital are one current."
+  },
+  {
+   "type": "signs",
+   "from": "council-arc",
+   "to": "the-heart",
+   "note": "Planetary Council written on the heart itself, like a seal."
+  },
+  {
+   "type": "recurs",
+   "from": "octopus-man",
+   "to": "009/octopus-executive",
+   "note": "№9's octopus executive in his suit, now in love."
+  },
+  {
+   "type": "recurs",
+   "from": "the-heart",
+   "to": [
+    "039/the-heart",
+    "018/radiant-heart",
+    "005/radiant-heart"
+   ],
+   "note": "The collection's radiant heart, at its largest: a frame around the world."
+  },
+  {
+   "type": "recurs",
+   "from": "flower-of-life",
+   "to": [
+    "051/seed-of-life",
+    "022/sacred-nodes"
+   ],
+   "note": "The sacred geometry of №22 and №51, inside the heart."
+  },
+  {
+   "type": "recurs",
+   "from": "the-dreamer",
+   "to": [
+    "033/mind-burst",
+    "018b/jungle-mind"
+   ],
+   "note": "The open, blooming mind of №33 and №18B, here a flower of fire."
+  },
+  {
+   "type": "echoes",
+   "from": "the-title",
+   "to": "038/inscription",
+   "note": "№38 said AI makes empathy possible through many perspectives; №53 says love unifies dimensions."
+  }
+ ],
+ "reading": [
+  "Two monsters fall in love in front of the Earth. A businessman whose legs are octopus tentacles, the collection's octopus executive from №9, reaches for the hand of a Medusa made of green stars, whose body pours into a circuit board. Their fingertips almost touch, inside a heart.",
+  "The depth the artist points to is in the pairing. Both are hybrids: one half corporate, half sea creature; the other half myth, half cosmos and code. Neither is human, both are a little frightening, and the picture says love works exactly there, between dimensions that don't match.",
+  "The gesture is borrowed from the Creation of Adam: two hands almost touching, the gap where everything happens. Here the gap is filled by the Earth, under a flower of life, inside a heart signed Planetary Council.",
+  "Around it the collection's whole vocabulary: a mind in bloom, a black hole, a constellation of geometry, floating cubes, circuits. Every dimension the artist has drawn is here, and love is what holds them in one frame.",
+  "The artist calls it 'hentai style', a wink at the old tentacle trope, and gives it 9 for its depth. The benchmark reads the joke and the sincerity at once: the tentacles are a provocation, and the picture is a chaste, almost tender dance."
+ ],
+ "critique": [
+  "The central couple is a great idea, and the almost-touching hands are the right gesture.",
+  "The collage around them is crowded and uneven in style; the dreamer on the left and the geometry on the right compete with the heart.",
+  "The two figures are small for how much they carry; the eye has to search for the hands.",
+  "The artist scores it 9 for depth, and the depth is real; the benchmark keeps 8 because the execution doesn't yet match the idea."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Love across difference, made visible as two hybrids meeting."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Myth, corporate life, cosmos and code in one gesture."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Tender, strange and a little funny."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Who counts as lovable?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Who is the monster you'd reach for?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The octopus man in love stays with you."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "Glowing and charged."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To reach across."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "A strong centre in a crowded collage."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9, the artist's score: clear the collage to the couple, the heart and the Earth, and make the almost-touching hands the brightest point in the picture.",
+  "artist_score": 9,
+  "artist_note": "because it is soooo deep"
+ }
+}
