@@ -57,6 +57,11 @@ cut out as its own block, named, and read. The relations between the symbols (wh
 what, what bridges what) are recorded separately. Finally the work is scored against the
 provisional v.01 benchmark, on all nine "Art should…" criteria and the 0–11 scale.
 
+From №58 on, a folder is the number plus a short slug, and the image file carries the same
+slug: `058-memetic-atomic-bomb-of-peace/memetic-atomic-bomb-of-peace.webp`. №1 to №57 keep
+their bare numbers. A published address never changes. Relations refer to a specimen by number
+only, as in `058/the-dove`.
+
 ```
 specimens/
   001/

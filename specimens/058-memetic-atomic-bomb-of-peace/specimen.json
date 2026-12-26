@@ -1,0 +1,341 @@
+{
+ "id": "058-memetic-atomic-bomb-of-peace",
+ "title": "The Memetic Atomic Bomb of Peace",
+ "declared": "2026-12-26",
+ "declaration": "Specimen №58. A dove of light with an olive branch drops a red crystal heart onto the Earth. Where a bomb would raise a mushroom cloud, rings of light spread out, and a chain of people hold hands around the planet. At the left, Netanyahu and Trump: CATALYSTS, NOT SAVIORS. At the right: HIROSHIMA + NAGASAKI, TWO ATOMIC BOMBS HELPED END WWII. The bomb in the title is a meme: an idea of peace, meant to spread as fast as a chain reaction and hurt nobody.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "memetic-atomic-bomb-of-peace.webp",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "ce438e5c4ec82ca9e1d0bebc7a9bb6e31391e3403c7903c239f854ebe9699238",
+  "source_format": "webp",
+  "alt": "A square, dense, brightly lit poster on black space. At the top a large white and blue crystal dove with wide-open wings faces the viewer, an olive branch in its beak, in front of a tunnel of glowing hexagons. A golden point of light drops from its beak to a big red faceted heart at the centre, wrapped in golden rings. Below the heart a beam strikes the top of the Earth and spreads in luminous rings, with a peace sign and green leaves above the point of impact. Silhouettes of people in many colours hold hands along the curve of the planet. At the left, faceted portraits of Benjamin Netanyahu and Donald Trump in suits, each with a ring of broken gold fragments behind the head, over a sign: NETANYAHU + TRUMP, CATALYSTS, NOT SAVIORS. At the right a dark panel: HIROSHIMA + NAGASAKI, TWO ATOMIC BOMBS HELPED END WWII. Galaxies, planets and crystal shards fill the sky. Title at the bottom in heavy capitals: THE MEMETIC ATOMIC BOMB OF PEACE."
+ },
+ "provenance": "Shared by the artist on 2026-12-26, with the address slug memetic-atomic-bomb-of-peace. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "memetic atomic bomb of peace"
+ ],
+ "symbols": [
+  {
+   "id": "the-dove",
+   "name": "The dove",
+   "family": "animal",
+   "box": [
+    0.8,
+    0.0,
+    98.4,
+    33.5
+   ],
+   "reads": "A crystal dove with wide-open wings and an olive branch in its beak.",
+   "role": "Peace, in the bomber's position."
+  },
+  {
+   "id": "the-heart",
+   "name": "The heart",
+   "family": "heart",
+   "box": [
+    39.1,
+    33.9,
+    22.2,
+    20.3
+   ],
+   "reads": "A red faceted heart wrapped in golden rings.",
+   "role": "The bomb: love as the payload."
+  },
+  {
+   "id": "the-impact",
+   "name": "The impact",
+   "family": "energy",
+   "box": [
+    28.3,
+    51.0,
+    43.9,
+    20.7
+   ],
+   "reads": "A beam striking the Earth, with rings of light spreading out and a peace sign above.",
+   "role": "A nuclear blast, turned into a wave of peace."
+  },
+  {
+   "id": "human-chain",
+   "name": "The human chain",
+   "family": "figure",
+   "box": [
+    4.8,
+    66.6,
+    90.5,
+    15.2
+   ],
+   "reads": "People of many colours holding hands along the curve of the planet.",
+   "role": "The chain reaction, made of people."
+  },
+  {
+   "id": "the-leaders",
+   "name": "Netanyahu and Trump",
+   "family": "figure",
+   "box": [
+    0.0,
+    32.3,
+    30.7,
+    25.1
+   ],
+   "reads": "Faceted portraits of the two leaders in dark suits, looking in different directions.",
+   "role": "The catalysts."
+  },
+  {
+   "id": "broken-halos",
+   "name": "The broken halos",
+   "family": "symbol",
+   "box": [
+    0.0,
+    32.3,
+    30.7,
+    10.8
+   ],
+   "reads": "Rings of shattered gold fragments behind the two heads.",
+   "role": "Holiness that didn't hold."
+  },
+  {
+   "id": "leaders-label",
+   "name": "Catalysts, not saviors",
+   "family": "inscription",
+   "box": [
+    0.8,
+    56.8,
+    28.1,
+    9.0
+   ],
+   "reads": "NETANYAHU + TRUMP, CATALYSTS, NOT SAVIORS.",
+   "role": "The warning label."
+  },
+  {
+   "id": "hiroshima-panel",
+   "name": "Hiroshima and Nagasaki",
+   "family": "text",
+   "box": [
+    71.8,
+    37.5,
+    27.9,
+    23.5
+   ],
+   "reads": "HIROSHIMA + NAGASAKI, TWO ATOMIC BOMBS HELPED END WWII.",
+   "role": "The real bombs, and an argued piece of history."
+  },
+  {
+   "id": "hexagon-tunnel",
+   "name": "The hexagon tunnel",
+   "family": "geometry",
+   "box": [
+    35.1,
+    0.0,
+    29.9,
+    18.7
+   ],
+   "reads": "Glowing nested hexagons behind the dove's head.",
+   "role": "Where the dove comes from."
+  },
+  {
+   "id": "the-earth",
+   "name": "The Earth",
+   "family": "planet",
+   "box": [
+    14.4,
+    67.8,
+    71.8,
+    14.0
+   ],
+   "reads": "The planet seen from above, its continents linked by lines of light.",
+   "role": "The target, and what is being saved."
+  },
+  {
+   "id": "the-title",
+   "name": "The memetic atomic bomb of peace",
+   "family": "inscription",
+   "box": [
+    9.2,
+    81.5,
+    82.1,
+    17.8
+   ],
+   "reads": "THE MEMETIC ATOMIC BOMB OF PEACE in heavy white, gold and green capitals.",
+   "role": "The concept in six words."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#050814",
+   "name": "Deep space",
+   "where": "the background and the panels"
+  },
+  {
+   "hex": "#E01B24",
+   "name": "Heart red",
+   "where": "the crystal heart"
+  },
+  {
+   "hex": "#DCEBFF",
+   "name": "Dove white",
+   "where": "the wings and the upper letters"
+  },
+  {
+   "hex": "#2D7BFF",
+   "name": "Crystal blue",
+   "where": "the shards, the wings and the oceans"
+  },
+  {
+   "hex": "#F4C95D",
+   "name": "Fallout gold",
+   "where": "the rings, the beam and the broken halos"
+  },
+  {
+   "hex": "#8FE6A2",
+   "name": "Peace green",
+   "where": "the olive branch and the lower title"
+  }
+ ],
+ "relations": [
+  {
+   "type": "drops",
+   "from": "the-dove",
+   "to": "the-heart",
+   "note": "The bird of peace in the bomber's position, high above the Earth, and a heart in the place of the bomb."
+  },
+  {
+   "type": "detonates-as",
+   "from": "the-heart",
+   "to": "the-impact",
+   "note": "The shape of a nuclear blast, a beam and widening rings, carrying light."
+  },
+  {
+   "type": "spreads-through",
+   "from": "the-impact",
+   "to": "human-chain",
+   "note": "A real chain reaction passes from atom to atom. This one passes from hand to hand."
+  },
+  {
+   "type": "inverts",
+   "from": "the-heart",
+   "to": "hiroshima-panel",
+   "note": "The panel names the two real bombs. The heart is offered as their opposite: the same reach, none of the dead."
+  },
+  {
+   "type": "qualifies",
+   "from": "leaders-label",
+   "to": "the-leaders",
+   "note": "Catalysts, not saviors: they may speed up a reaction, but they are not to be worshipped for it."
+  },
+  {
+   "type": "breaks",
+   "from": "broken-halos",
+   "to": "the-leaders",
+   "note": "The golden rings behind their heads are in pieces: halos that didn't hold."
+  },
+  {
+   "type": "outweighs",
+   "from": "human-chain",
+   "to": "the-leaders",
+   "note": "Two leaders at the edge, a whole planet of people in the middle."
+  },
+  {
+   "type": "recurs",
+   "from": "the-dove",
+   "to": "026/the-dove",
+   "note": "The dove of №26, Love Revolution, grown to fill the sky."
+  },
+  {
+   "type": "escalates",
+   "from": "the-impact",
+   "to": "026/love-explosion",
+   "note": "№26 had a love explosion on a screen. Here it goes off over the whole Earth."
+  },
+  {
+   "type": "recurs",
+   "from": "human-chain",
+   "to": "026/unity-globe",
+   "note": "The united globe of №26, now ringed by people holding hands."
+  },
+  {
+   "type": "recurs",
+   "from": "the-heart",
+   "to": [
+    "053/the-heart",
+    "039/the-heart",
+    "005/radiant-heart"
+   ],
+   "note": "The collection's heart again, this time as a payload."
+  },
+  {
+   "type": "shares-method",
+   "from": "the-title",
+   "to": "020/payload-list",
+   "note": "№20 said a meme is a Trojan horse. №58 says what the payload should be."
+  }
+ ],
+ "reading": [
+  "A dove flies where a bomber would, and what falls is a heart. It hits the Earth and does everything a nuclear bomb does in pictures: a blinding point, a column of light, rings racing outwards. Only the result is different. The people are still there, and they are holding hands.",
+  "“Memetic” is the key word. A meme is an idea that copies itself from mind to mind. An atomic bomb works by chain reaction, where each split atom sets off the next. The artist puts the two together: what if peace spread like that, each person setting off the next? The bomb is a metaphor from start to finish.",
+  "The label on the left is carefully worded. Netanyahu and Trump are called catalysts, not saviors. In chemistry a catalyst speeds up a reaction without being the thing you wanted. The artist is saying that events around these two men may push the world towards demanding peace, and that no one should mistake them for its heroes. The gold rings behind their heads are broken.",
+  "The panel on the right says two atomic bombs helped end WWII. That is a widely held view and an argued one: historians still disagree about how much the bombs decided Japan's surrender and how much the Soviet Union's entry into the war in the same days did. What isn't in doubt is the cost. Hiroshima and Nagasaki killed an estimated 110,000 to 210,000 people by the end of 1945, most of them civilians.",
+  "Read together, the two panels make the artist's case: history has lurched towards peace through terrible things and through deeply contested people. The centre of the picture offers another way to get there, with a different kind of bomb."
+ ],
+ "critique": [
+  "A big, simple inversion at the centre, bomb to heart and bomber to dove, that anyone can read in any language.",
+  "Catalysts, not saviors is the sharpest line in the picture: three words that refuse both worship and easy hatred.",
+  "The Hiroshima panel is the risk. Said so briefly, helped end WWII can sound like approval, with the dead left out. One more line, for them, would make the contrast with the heart much stronger.",
+  "The picture is crowded. Shards, galaxies, rings and two text panels all shine at full brightness, and the human chain, its most moving part, is small."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Gives the spread of an idea a visible blast."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "A strong central metaphor carrying two heavy side arguments."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Shock at the word bomb, relief at the heart."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "Hiroshima, Netanyahu, Trump and peace on one poster: nobody stays quiet."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Can something good spread as fast as something terrible?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The dove as a bomber is hard to unsee."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "It goes off."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To pass it on, which is the whole mechanism."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Dazzling, and close to overloaded."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: clear the sky, make the human chain larger, and give Hiroshima and Nagasaki one line for the people who died there."
+ }
+}

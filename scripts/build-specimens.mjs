@@ -2,7 +2,7 @@
 //
 //   node scripts/build-specimens.mjs
 //
-// Source of truth: specimens/NNN/specimen.json (+ specimen.jpg, blocks/<symbol-id>.jpg).
+// Source of truth: specimens/NNN[-slug]/specimen.json (+ the image, blocks/<symbol-id>.jpg).
 // Generated:       specimens/NNN/index.html and specimens/lexicon.json.
 // Never edit the generated files by hand; edit the JSON and re-run.
 
@@ -24,9 +24,18 @@ const meter = n => `<span class="meter" role="img" aria-label="${n} of 11">${
   Array.from({ length: 11 }, (_, i) => `<i${i < n ? ' class="on"' : ''}></i>`).join('')}</span>`;
 
 const ids = (await readdir(dir, { withFileTypes: true }))
-  .filter(d => d.isDirectory() && /^\d{3,}[a-z]?$/.test(d.name)).map(d => d.name).sort();
+  .filter(d => d.isDirectory() && /^\d{3,}[a-z]?(-[a-z0-9]+)*$/.test(d.name)).map(d => d.name).sort();
 // A companion piece takes its parent's number plus a letter: 018b is shown as №18B.
-const label = id => String(Number(id.replace(/[a-z]$/, ''))) + (id.match(/[a-z]$/)?.[0].toUpperCase() ?? '');
+// From №58 on, the folder (and so the address) also carries a slug: 058-memetic-atomic-bomb-of-peace.
+// Older folders keep their bare number, so their links never change. A published slug never changes either.
+const key = id => id.split('-')[0];
+const label = id => String(Number(key(id).replace(/[a-z]$/, ''))) + (key(id).match(/[a-z]$/)?.[0].toUpperCase() ?? '');
+// Cross-links name a specimen by number alone ("058/the-dove"); this finds its folder.
+const folder = {};
+for (const id of ids) {
+  if (folder[key(id)]) throw new Error(`specimens: ${folder[key(id)]} and ${id} share a number`);
+  folder[key(id)] = id;
+}
 
 const lexicon = {};
 const all = {};
@@ -53,9 +62,10 @@ for (const [n, id] of ids.entries()) {
   const name = v => {
     const m = /^(\d{3,}[a-z]?)\/(.+)$/.exec(v);
     if (!m) return esc(byId[v]?.name ?? v);
-    const other = all[m[1]]?.symbols.find(x => x.id === m[2]);
+    const to = folder[m[1]];
+    const other = all[to]?.symbols.find(x => x.id === m[2]);
     if (!other) throw new Error(`specimens/${id}: relation points at missing ${v}`);
-    return `<a href="${R}specimens/${m[1]}/#${esc(m[2])}">№${label(m[1])} · ${esc(other.name)}</a>`;
+    return `<a href="${R}specimens/${to}/#${esc(m[2])}">№${label(to)} · ${esc(other.name)}</a>`;
   };
   const prev = ids[n - 1], next = ids[n + 1];
   const R = '../../'; // from specimens/NNN/ back to the site root
