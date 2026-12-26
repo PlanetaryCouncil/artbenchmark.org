@@ -1,0 +1,304 @@
+{
+ "id": "016b-memetic-virus-decomposing-babies-in-hospital-beds",
+ "title": "Memetic Virus: Decomposing Babies in Hospital Beds",
+ "declared": "2026-12-26",
+ "declaration": "Specimen №16B, companion to №16. The same eye, the same words. Where №16 had a biohazard sign, the pupil now holds a small child lying in a metal hospital bed, drawn in broken, glitching light. It refers to something that happened: in November 2023 babies were left in the intensive care unit of al-Nasr Children's Hospital in Gaza City, and were later filmed there, dead, still in their beds. “Virus” here means an image that stays in the mind. The deaths are documented.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "memetic-virus-decomposing-babies-in-hospital-beds.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "53c0eaf7c9671bbdba2010c892f9ba1f3a487325195fe890a8db8b6e81aad6ea",
+  "source_format": "jpeg",
+  "alt": "A square close-up of a human eye with dark lashes, in dark green and amber light. The iris is a teal sphere with a fine geometric grid. Inside it, in place of the pupil, a small bald child lies wrapped in cloth on a metal-framed hospital bed, outlined in white and pink neon and broken by red and cyan digital glitch lines; the face is indistinct and no injury is shown. Above in yellow neon outline: MEMETIC VIRUS. Below in glowing yellow: IMAGES SO POWERFUL YOU CANNOT UNSEE. Columns of green code, circuit lines and three small biohazard signs are at the edges, two pale green and one red."
+ },
+ "provenance": "Shared by the artist on 2026-12-26 as 16B, with the address slug and the hashtags. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "gaza",
+  "brutality",
+  "memetic-virus"
+ ],
+ "symbols": [
+  {
+   "id": "the-child",
+   "name": "The child",
+   "family": "figure",
+   "box": [
+    35.5,
+    37.5,
+    29.1,
+    15.6
+   ],
+   "reads": "A small bald child wrapped in cloth, outlined in white and pink light, face indistinct.",
+   "role": "The one who was left. The image that stays."
+  },
+  {
+   "id": "the-bed",
+   "name": "The hospital bed",
+   "family": "object",
+   "box": [
+    29.9,
+    35.1,
+    37.5,
+    26.7
+   ],
+   "reads": "A metal-framed hospital bed with rails at both ends.",
+   "role": "The place that was meant to protect."
+  },
+  {
+   "id": "the-glitch",
+   "name": "The glitch",
+   "family": "interface",
+   "box": [
+    25.9,
+    34.3,
+    21.9,
+    18.3
+   ],
+   "reads": "Red, pink and cyan digital breaks running across the child and the bed.",
+   "role": "A damaged signal: hard to receive, hard to look at."
+  },
+  {
+   "id": "human-eye",
+   "name": "The eye",
+   "family": "figure",
+   "box": [
+    12.0,
+    16.3,
+    80.5,
+    54.6
+   ],
+   "reads": "A realistic human eye in extreme close-up, lit green and amber.",
+   "role": "The witness. Looking is how it gets in."
+  },
+  {
+   "id": "iris-grid",
+   "name": "The iris grid",
+   "family": "structure",
+   "box": [
+    27.9,
+    26.7,
+    44.3,
+    38.3
+   ],
+   "reads": "A teal iris with a fine geometric grid of circles and lines.",
+   "role": "The eye as a screen that keeps what it was shown."
+  },
+  {
+   "id": "inscription",
+   "name": "The name",
+   "family": "text",
+   "box": [
+    9.6,
+    5.6,
+    80.9,
+    12.0
+   ],
+   "reads": "“MEMETIC VIRUS” in yellow neon outline capitals.",
+   "role": "An image that copies itself into every mind that sees it."
+  },
+  {
+   "id": "cannot-unsee",
+   "name": "The warning",
+   "family": "text",
+   "box": [
+    14.8,
+    75.4,
+    71.0,
+    15.2
+   ],
+   "reads": "“IMAGES SO POWERFUL YOU CANNOT UNSEE” in glowing yellow capitals.",
+   "role": "A statement of fact, for anyone who saw the footage."
+  },
+  {
+   "id": "biohazard-echoes",
+   "name": "The warning signs",
+   "family": "symbol",
+   "box": [
+    87.7,
+    18.3,
+    9.2,
+    8.8
+   ],
+   "reads": "A pale green biohazard sign at the upper right, one of three at the edges.",
+   "role": "Danger, moved out to the margins."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code",
+   "family": "interface",
+   "box": [
+    86.1,
+    63.0,
+    13.6,
+    32.7
+   ],
+   "reads": "Columns of green digits running down the edges.",
+   "role": "The network the image travels through."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0A1A12",
+   "name": "Night green",
+   "where": "the background"
+  },
+  {
+   "hex": "#6B4A1C",
+   "name": "Skin amber",
+   "where": "the lit skin around the eye"
+  },
+  {
+   "hex": "#1B6F62",
+   "name": "Iris teal",
+   "where": "the iris and its grid"
+  },
+  {
+   "hex": "#F4D91F",
+   "name": "Neon yellow",
+   "where": "both lines of text"
+  },
+  {
+   "hex": "#FF3D8B",
+   "name": "Glitch pink",
+   "where": "the outline of the child"
+  },
+  {
+   "hex": "#E8482A",
+   "name": "Hazard red",
+   "where": "the glitch lines and one biohazard sign"
+  }
+ ],
+ "relations": [
+  {
+   "type": "replaces",
+   "from": "the-child",
+   "to": "016/biohazard-hearts",
+   "note": "№16 had a symbol in the pupil. Here the symbol gives way to what it stood for."
+  },
+  {
+   "type": "lies-in",
+   "from": "the-child",
+   "to": "the-bed",
+   "note": "A hospital bed: the place that was meant to keep them alive."
+  },
+  {
+   "type": "breaks-up",
+   "from": "the-glitch",
+   "to": "the-child",
+   "note": "The picture is damaged on its way to us. It protects the child from being stared at, and shows how such images reach us: through a screen, half refused."
+  },
+  {
+   "type": "holds",
+   "from": "human-eye",
+   "to": "the-child",
+   "note": "The eye can't put it down. The image is now part of the seeing."
+  },
+  {
+   "type": "describes",
+   "from": "cannot-unsee",
+   "to": "the-child",
+   "note": "In №16 this line was a theory. Here it is a report."
+  },
+  {
+   "type": "repeats",
+   "from": "inscription",
+   "to": "016/inscription",
+   "note": "Word for word the title of №16, with a different weight."
+  },
+  {
+   "type": "surrounds",
+   "from": "biohazard-echoes",
+   "to": "human-eye",
+   "note": "The warning signs have moved to the edges. What is dangerous is what was done, and the image carries it."
+  },
+  {
+   "type": "answers",
+   "from": "the-child",
+   "to": "054/the-title",
+   "note": "№54 said that without a shared reality we can't know who is being killed. This is a piece of reality with a place, a date and a record."
+  }
+ ],
+ "reading": [
+  "It is the poster of №16 with one change. The eye, the grid, the yellow letters are the same. But the biohazard sign is gone from the pupil, and in its place a small child lies in a metal bed.",
+  "What it refers to: around 10 November 2023, as Israeli forces surrounded al-Nasr Children's Hospital in Gaza City, staff left under fire, on Israeli orders by their account. Babies in intensive care could not be moved without oxygen and were left behind. On 27 November, during the truce, the journalist Mohamed Baalousha filmed their decomposed bodies, still in the beds. The Washington Post, CNN and a UN commission of inquiry verified that the footage came from that ward.",
+  "What is still disputed: the number, reported as three to five and most often four or five; whether all were alive when staff left; and who failed to send help. The Israeli military says it “did not operate inside the Al-Nasr hospital” and rejects the allegations. In June 2026 the UN commission of inquiry concluded that Israeli forces were responsible and called it a war crime. That is an investigative finding, not a court judgment.",
+  "“Memetic virus” can be misread, so to be plain: the title does not say the story is a rumour that spread. It says the picture, once seen, does not leave. №16 explained the idea. №16B shows the case that proves it.",
+  "The picture is careful with the child. There is no wound, no face we could recognise, only an outline that keeps breaking up. The glitch does two things at once: it covers the child, and it shows a signal trying to get through to people who would prefer not to receive it.",
+  "№16 asked which image you can't unsee. For the artist, this is the answer."
+ ],
+ "critique": [
+  "The strongest idea is the replacement itself. Seen beside №16, one changed detail turns a clever poster into a witness.",
+  "The restraint is right. The outline and the glitch let the subject be shown without exposing the dead.",
+  "Nothing in the image says Gaza, al-Nasr or November 2023. Away from this page, a viewer sees a child in a bed and doesn't know that it is a real event.",
+  "The neon pink outline and sci-fi details sit uneasily with the subject. A quieter colour for the child would carry more weight."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "Children who were left out of sight, placed in the centre of the eye."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "One changed detail carries a whole event and a theory of images."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 9,
+    "why": "Grief and horror, with nothing graphic."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "Who left them, who knew, and who looked away?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "What do you owe to something you have seen?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "It does what it says: it stays."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "It silences a room more than it energises one, and it should."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To bear witness, and to read the record."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Disturbing, in the right way and with restraint."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: put the place and the date in the picture, so it can testify on its own wherever it is shared."
+ },
+ "links": [
+  {
+   "label": "Specimen №16, Memetic Virus",
+   "url": "https://artbenchmark.org/specimens/016/"
+  },
+  {
+   "label": "The documented record: al-Nasr Children's Hospital, with sources",
+   "url": "https://warcrimes.planetarycouncil.org/al-nasr-hospital-babies-left-behind-decomposing-rotting-in-icu-beds-gaza/"
+  },
+  {
+   "label": "CNN: what we know",
+   "url": "https://www.cnn.com/2023/12/08/middleeast/babies-al-nasr-gaza-hospital-what-we-know-intl"
+  }
+ ]
+}
