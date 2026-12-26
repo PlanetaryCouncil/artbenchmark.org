@@ -678,7 +678,7 @@
           "block": "specimens/053/blocks/circuit-board.jpg",
           "box": [
             70.2,
-            47.8,
+            47.9,
             29.8,
             39.9
           ],
@@ -1122,7 +1122,7 @@
           "block": "specimens/053/blocks/council-arc.jpg",
           "box": [
             54.6,
-            20.7,
+            20.8,
             22.3,
             9.2
           ],
@@ -1988,7 +1988,7 @@
             10.8,
             25.9,
             13.6,
-            49.4
+            49.5
           ],
           "reads": "Small dark cubes floating at the left."
         }
@@ -2210,7 +2210,7 @@
             63.8,
             1.6,
             36.2,
-            38.3
+            38.2
           ],
           "reads": "A golden constellation of sacred geometry and stars."
         }
@@ -3947,7 +3947,7 @@
           "name": "The Medusa of stars",
           "block": "specimens/053/blocks/medusa.jpg",
           "box": [
-            47.8,
+            47.9,
             39.5,
             24.3,
             35.9
@@ -4236,7 +4236,7 @@
           "block": "specimens/053/blocks/octopus-man.jpg",
           "box": [
             21.1,
-            41.1,
+            41,
             30.3,
             28.7
           ],
@@ -6830,7 +6830,7 @@
             0,
             3.2,
             25.5,
-            47.8
+            47.9
           ],
           "reads": "A woman's face in profile, crowned with a blazing flower of fire, dissolving into blue light."
         }
@@ -7175,8 +7175,8 @@
           "name": "The almost-touch",
           "block": "specimens/053/blocks/the-hands.jpg",
           "box": [
-            44.7,
-            44.7,
+            44.6,
+            44.6,
             11.2,
             8
           ],

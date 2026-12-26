@@ -181,7 +181,7 @@ ${(s.links || []).length ? `        <p class="description">Related: ${s.links.ma
           ${s.reading.map(p => `<p>${esc(p)}</p>`).join('\n          ')}
           <div class="verdict">
             <span class="verdict-n">${s.benchmark.overall}</span>
-            <span><strong>${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</strong><br>on the ${esc(s.benchmark.scale)} scale · ${esc(s.benchmark.assessor)}${s.benchmark.artist_score != null ? `<br>The artist's own score: <b>${esc(s.benchmark.artist_score)}</b>${s.benchmark.artist_note ? ` (“${esc(s.benchmark.artist_note)}”)` : ''}` : ''}</span>
+            <span><strong>${esc(s.benchmark.overall_label || LABELS[s.benchmark.overall])}</strong><br>on the ${esc(s.benchmark.scale)} scale · ${esc(s.benchmark.assessor)}${s.benchmark.ai_overall != null ? `<br><b>⚑ Set by the artist.</b> The AI single pass gave ${esc(s.benchmark.ai_overall)}${s.benchmark.override_note ? `; ${esc(s.benchmark.override_note)}` : ''}` : ''}${s.benchmark.artist_score != null ? `<br>The artist's own score: <b>${esc(s.benchmark.artist_score)}</b>${s.benchmark.artist_note ? ` (“${esc(s.benchmark.artist_note)}”)` : ''}` : ''}</span>
           </div>
         </div>
       </section>
