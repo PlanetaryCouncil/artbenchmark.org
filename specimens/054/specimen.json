@@ -1,0 +1,321 @@
+{
+ "id": "054",
+ "title": "Unify Versions of Reality",
+ "declared": "2026-12-26",
+ "declaration": "Specimen №54. A glass-like brain drawn in blue threads of light, with whole galaxies turning inside it. From the back of the brain a single bright point bursts open into a web of stars and galaxies, and through that point runs one line of text, itself made of stars: UNIFY VERSIONS OF REALITY. The artist calls it a very, very, very important piece: without a shared version of reality we can't agree on whether climate change is real, or on who is committing genocide and who is suffering it. It is linked to the artist's page on DARVO, the pattern in which the accused denies, attacks, and claims to be the victim.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.jpg",
+  "width": 1672,
+  "height": 941,
+  "source_sha256": "04ce3d7cbb0e430de2fc079d1353a0672cc1eb05b743e03476045ad1c23aa142",
+  "source_format": "webp",
+  "alt": "A wide image on black. At the left, a human brain in profile, facing left, drawn as a transparent mesh of glowing blue lines and points, with several spiral galaxies and orange stars inside it and a brainstem fading into the dark. At the back of the brain a brilliant blue-white point of light bursts to the right into a fan of fine threads linking hundreds of blue and orange stars and eight spiral galaxies across the right side. A single line of thin capitals made of points and lines of light starts inside the brain, crosses the bright point and runs to the right edge: UNIFY VERSIONS OF REALITY."
+ },
+ "provenance": "Shared by the artist on 2026-12-26. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Unify versions of reality",
+  "climate change",
+  "DARVO",
+  "shared reality"
+ ],
+ "symbols": [
+  {
+   "id": "the-brain",
+   "name": "The brain of light",
+   "family": "mind",
+   "box": [
+    2.1,
+    21.8,
+    34.1,
+    57.9
+   ],
+   "reads": "A transparent brain drawn in glowing blue threads, with a brainstem fading into black.",
+   "role": "The place where each version of reality is made."
+  },
+  {
+   "id": "inner-galaxies",
+   "name": "The galaxies inside",
+   "family": "cosmos",
+   "box": [
+    9.9,
+    27.1,
+    22.4,
+    29.8
+   ],
+   "reads": "Spiral galaxies and orange stars turning inside the brain.",
+   "role": "The private universe everyone carries."
+  },
+  {
+   "id": "the-burst",
+   "name": "The burst",
+   "family": "energy",
+   "box": [
+    29.3,
+    32.9,
+    16.1,
+    24.4
+   ],
+   "reads": "A brilliant blue-white point at the back of the brain, opening into threads.",
+   "role": "The narrow place where inside meets outside."
+  },
+  {
+   "id": "the-title",
+   "name": "Unify versions of reality",
+   "family": "inscription",
+   "box": [
+    21.5,
+    44.1,
+    75.1,
+    9.0
+   ],
+   "reads": "UNIFY VERSIONS OF REALITY in thin capitals made of points and lines of light.",
+   "role": "The instruction, running from the mind to the world."
+  },
+  {
+   "id": "the-threads",
+   "name": "The threads",
+   "family": "field",
+   "box": [
+    35.9,
+    6.4,
+    24.5,
+    38.3
+   ],
+   "reads": "Fine blue lines linking star to star, fanning out from the burst.",
+   "role": "Connection: how versions could be joined."
+  },
+  {
+   "id": "outer-galaxies",
+   "name": "The violet galaxy",
+   "family": "cosmos",
+   "box": [
+    81.9,
+    6.4,
+    13.2,
+    23.4
+   ],
+   "reads": "A large blue-violet spiral galaxy at the upper right, one of eight outside the brain.",
+   "role": "The shared universe, the one to check against."
+  },
+  {
+   "id": "lower-galaxy",
+   "name": "The tilted galaxy",
+   "family": "cosmos",
+   "box": [
+    77.2,
+    78.6,
+    10.2,
+    19.1
+   ],
+   "reads": "A cream and blue spiral galaxy at the lower right, tied into the web by a chain of stars.",
+   "role": "The far end of a thread that began in the brain."
+  },
+  {
+   "id": "ember-stars",
+   "name": "The ember stars",
+   "family": "light",
+   "box": [
+    53.8,
+    53.1,
+    17.3,
+    13.8
+   ],
+   "reads": "A few warm orange stars among the blue ones.",
+   "role": "The odd ones out, still part of the web."
+  },
+  {
+   "id": "the-dark",
+   "name": "The dark",
+   "family": "field",
+   "box": [
+    0.0,
+    68.0,
+    33.5,
+    32.0
+   ],
+   "reads": "Empty black below and behind the brain.",
+   "role": "What isn't known yet."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#02040A",
+   "name": "Black",
+   "where": "the space around everything"
+  },
+  {
+   "hex": "#1E7BFF",
+   "name": "Signal blue",
+   "where": "the brain, the threads and the glow"
+  },
+  {
+   "hex": "#BFE6FF",
+   "name": "White-blue",
+   "where": "the burst and the lettering"
+  },
+  {
+   "hex": "#F0D9BC",
+   "name": "Galaxy cream",
+   "where": "the galaxy cores, inside and out"
+  },
+  {
+   "hex": "#E8883A",
+   "name": "Ember orange",
+   "where": "the scattered warm stars"
+  },
+  {
+   "hex": "#7A6BE0",
+   "name": "Violet",
+   "where": "the galaxy at the upper right"
+  }
+ ],
+ "relations": [
+  {
+   "type": "mirrors",
+   "from": "inner-galaxies",
+   "to": "outer-galaxies",
+   "note": "The same galaxies turn inside the head and outside it. The picture doesn't say which is the original."
+  },
+  {
+   "type": "passes-through",
+   "from": [
+    "the-brain",
+    "outer-galaxies"
+   ],
+   "to": "the-burst",
+   "note": "Everything that goes between the mind and the universe goes through one point."
+  },
+  {
+   "type": "crosses",
+   "from": "the-title",
+   "to": "the-burst",
+   "note": "The sentence starts inside the brain and ends in the cosmos: UNIFY is mostly inside, REALITY is outside."
+  },
+  {
+   "type": "made-of",
+   "from": "the-title",
+   "to": "the-threads",
+   "note": "The letters are drawn with the same points and lines as the network. The instruction is made of the thing it wants to connect."
+  },
+  {
+   "type": "contrasts",
+   "from": "the-dark",
+   "to": "outer-galaxies",
+   "note": "Behind the brain, nothing; in front of the burst, everything."
+  },
+  {
+   "type": "recurs",
+   "from": "the-brain",
+   "to": [
+    "020/glowing-brain",
+    "021/neural-brain",
+    "039/the-brain"
+   ],
+   "note": "The glowing brain of №20, №21 and №39, now with the universe inside it."
+  },
+  {
+   "type": "recurs",
+   "from": "the-threads",
+   "to": "001/node-network",
+   "note": "The node network of №1, grown to the size of the sky."
+  },
+  {
+   "type": "recurs",
+   "from": "outer-galaxies",
+   "to": [
+    "001/spiral-galaxy",
+    "012/spiral-galaxy",
+    "015/spiral-galaxy"
+   ],
+   "note": "The spiral galaxy of №1, №12 and №15."
+  },
+  {
+   "type": "answers",
+   "from": "the-title",
+   "to": "053/the-title",
+   "note": "№53 said love unifies dimensions. №54 turns the statement into a task."
+  },
+  {
+   "type": "extends",
+   "from": "the-title",
+   "to": "038/inscription",
+   "note": "№38 asked for many perspectives. №54 asks what they have in common."
+  }
+ ],
+ "reading": [
+  "A brain with galaxies inside it, a universe with the same galaxies outside it, and one bright point between them. Everyone carries a whole cosmos in their head; the picture is about the narrow place where that private cosmos meets the shared one.",
+  "The sentence is an instruction, and its position carries the meaning. UNIFY sits mostly inside the head, the burst falls where UNIFY meets VERSIONS, and REALITY is far out among the stars. The work of unifying starts in the mind, and what it has to match is outside.",
+  "The light leaves from the back of the brain, which is where the brain processes sight. Whether or not that was planned, it fits: this is a picture about seeing.",
+  "Why the artist calls it essential, first example: climate change. While one side says crisis and another says hoax, nothing gets done. Here the evidence is not evenly split: the warming is measured, and the scientific consensus is that human activity causes it. Unifying versions does not mean meeting halfway; it means checking each version against the same world.",
+  "Second example: war. In the artist's words, without a shared reality “we do not know who is genociding and who is genocided”. The linked page collects ten examples of DARVO: Deny, Attack, Reverse Victim and Offender, a term introduced by the psychologist Jennifer Freyd in 1997. The accused denies it, attacks the accuser and takes the victim's place, so the public is left with two mirror-image stories. The examples come from Hamas, Israel, the United States, Russia and the argument over the BBC.",
+  "That page adds a caution that belongs here too: calling a reply DARVO is an interpretation, not proof, and an innocent person also denies. The pattern tells you to go and look at the evidence. It doesn't replace the looking."
+ ],
+ "critique": [
+  "The clearest composition in the recent run: one brain, one point, one sentence, one direction. It reads in a second and holds up for a minute.",
+  "Setting the title across the burst, from inside the head to the outside, is the best decision in the picture.",
+  "UNIFY, the most important word, is the hardest to read: it is drawn in thin blue lines over a blue mesh.",
+  "The glowing blue brain in space is a very common image. The galaxies inside and the path of the sentence are what make this one the artist's own.",
+  "It shows one mind opening to the universe. The versions that need unifying, two minds that disagree, are in the words and not yet in the picture."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "The gap between the reality in the head and the one outside it, drawn as a single point."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Mind, cosmos and a whole political problem in one line of four words."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Awe more than warmth."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Whose version? It leads straight to climate, war and DARVO."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "Which of my galaxies are only in my head?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "The sentence crossing from inside to outside stays with you."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "The burst drives the whole frame to the right."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "It is an instruction, and a doable one: check."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clean, deep and luminous; UNIFY gets a little lost in the mesh."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make UNIFY as readable as REALITY, and show a second mind, so the picture holds two versions meeting and not only one opening."
+ },
+ "links": [
+  {
+   "label": "DARVO: “No, you are!” Ten examples of Deny, Attack, Reverse Victim and Offender",
+   "url": "https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"
+  }
+ ]
+}
