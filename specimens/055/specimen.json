@@ -1,0 +1,365 @@
+{
+ "id": "055",
+ "title": "7D ↔ 8D: Inner Peace and the World Outside",
+ "declared": "2026-12-26",
+ "declaration": "Specimen №55. A slide from the artist's pitch deck, declared an artwork. Eight glowing cards run from 3D to 10D: space, time, decision, coexistence, individual choice, collective consciousness, cosmic blueprint, the source. Under them, on plain white, the artist's own one-line notes. The heart of it is between two neighbouring cards. 7D: my inner peace affects the world outside. 8D: the world outside affects my inner peace. The work is the tension between the two.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.webp",
+  "width": 2000,
+  "height": 1123,
+  "source_sha256": "3f795a041ad49a1bf9180b3e7e6bc12fcf3fa39660725702012b1af21e5e603b",
+  "source_format": "webp",
+  "alt": "A wide slide. The upper three quarters show a dark circuit-board background with green code rain and eight glowing rounded cards in a row, joined above and below by looping blue and gold arcs. 3D: SPACE (XYZ), a wireframe cube with three axes, Intuitive world of objects. 4D: TIME (Linear), a clock and a cube moving along an arrow, Movement through moments. 5D: DECISION (Splitting Realities), a road forking into five arrows with question marks, Each choice creates a new path. 6D: COEXISTENCE (Multiverse), woven blue and gold strands, All possible paths exist at once. 7D: INDIVIDUAL CHOICE (My Reality), the only gold card, a lone figure on a golden road with other roads branching away, I choose and occupy my specific version. 8D: COLLECTIVE CONSCIOUSNESS (Unified Web), a sphere of connected people, The sum of everyone choosing their reality. 9D: COSMIC BLUEPRINT (Design Patterns), green grid, solids and formulas, Underlying source code for all realities. 10D: THE SOURCE (Pure Potential), a blinding green-white star whose rays break out of the card, Origin, singularity, pure potential. Signed PLANETARY COUNCIL.ORG. Below, on white, plain black notes: 3D: x y z. 4D: time. 5D: each decision splits into separate multiverses. 6D: coexistence of multiverses. 7D: me occupying specific multiverse, me choosing my version of reality. 8D: collective consciousness of all the beings choosing their version of reality. 9D: cosmic blueprint, underlying source code for all realities. 10D: the source, origin, singularity, pure potential."
+ },
+ "provenance": "A slide from the artist's pitch deck, shared as a screenshot on 2026-12-26. Marked in the image: PLANETARY COUNCIL.ORG. The slide carries no title of its own; this one is a working title, made from the artist's words about it. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "7D",
+  "8D",
+  "inner peace",
+  "world outside",
+  "dimensions",
+  "pitch deck as art"
+ ],
+ "symbols": [
+  {
+   "id": "card-7d",
+   "name": "7D: Individual choice",
+   "family": "panel",
+   "box": [
+    49.9,
+    18.3,
+    11.8,
+    38.9
+   ],
+   "reads": "The only gold card: a lone figure on a golden road, other roads curling away. I choose and occupy my specific version.",
+   "role": "My inner peace affects the world outside."
+  },
+  {
+   "id": "card-8d",
+   "name": "8D: Collective consciousness",
+   "family": "panel",
+   "box": [
+    61.7,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "A blue sphere of connected people. The sum of everyone choosing their reality.",
+   "role": "The world outside affects my inner peace."
+  },
+  {
+   "id": "the-tension",
+   "name": "The line between 7D and 8D",
+   "family": "field",
+   "box": [
+    49.9,
+    28.0,
+    23.4,
+    21.5
+   ],
+   "reads": "The gold card and the blue card side by side: one person, then everyone.",
+   "role": "Where the work happens: influence in both directions."
+  },
+  {
+   "id": "card-3d",
+   "name": "3D: Space",
+   "family": "panel",
+   "box": [
+    3.2,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "A wireframe cube with three axes. Intuitive world of objects.",
+   "role": "The world as things."
+  },
+  {
+   "id": "card-4d",
+   "name": "4D: Time",
+   "family": "panel",
+   "box": [
+    14.9,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "A clock and a cube moving along an arrow. Movement through moments.",
+   "role": "The things begin to move."
+  },
+  {
+   "id": "card-5d",
+   "name": "5D: Decision",
+   "family": "panel",
+   "box": [
+    26.6,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "A road forking into five arrows with question marks. Each choice creates a new path.",
+   "role": "The split."
+  },
+  {
+   "id": "card-6d",
+   "name": "6D: Coexistence",
+   "family": "panel",
+   "box": [
+    38.2,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "Blue and gold strands woven through each other. All possible paths exist at once.",
+   "role": "All the splits together."
+  },
+  {
+   "id": "card-9d",
+   "name": "9D: Cosmic blueprint",
+   "family": "panel",
+   "box": [
+    73.4,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "A green grid with solids, formulas and code. Underlying source code for all realities.",
+   "role": "The pattern behind every version."
+  },
+  {
+   "id": "card-10d",
+   "name": "10D: The source",
+   "family": "panel",
+   "box": [
+    85.0,
+    18.3,
+    11.7,
+    38.9
+   ],
+   "reads": "A green-white star whose rays break out of the card. Origin, singularity, pure potential.",
+   "role": "Where it all comes from."
+  },
+  {
+   "id": "the-arcs",
+   "name": "The arcs",
+   "family": "energy",
+   "box": [
+    9.0,
+    9.3,
+    81.5,
+    9.5
+   ],
+   "reads": "Blue and gold loops of light leaping from card to card.",
+   "role": "The ladder is also a weave."
+  },
+  {
+   "id": "the-notes",
+   "name": "The notes",
+   "family": "text",
+   "box": [
+    0.0,
+    75.7,
+    100.0,
+    24.3
+   ],
+   "reads": "The artist's one-line definitions in plain black on white.",
+   "role": "The thought before the design."
+  },
+  {
+   "id": "the-signature",
+   "name": "Planetary Council",
+   "family": "signature",
+   "box": [
+    79.2,
+    71.7,
+    11.5,
+    3.6
+   ],
+   "reads": "PLANETARY COUNCIL.ORG in white.",
+   "role": "The signature."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#050E18",
+   "name": "Night circuit",
+   "where": "the background and the cards"
+  },
+  {
+   "hex": "#3FA9E8",
+   "name": "Card blue",
+   "where": "3D to 6D, 8D and most of the arcs"
+  },
+  {
+   "hex": "#F2C35B",
+   "name": "Choice gold",
+   "where": "the 7D card, its road and the gold arcs"
+  },
+  {
+   "hex": "#3BE07E",
+   "name": "Source green",
+   "where": "9D, 10D and the code rain"
+  },
+  {
+   "hex": "#F4FFF8",
+   "name": "Burst white",
+   "where": "the centre of the source"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Slide white",
+   "where": "the strip of notes"
+  }
+ ],
+ "relations": [
+  {
+   "type": "pulls-against",
+   "from": "card-7d",
+   "to": "card-8d",
+   "note": "My inner peace affects the world outside; the world outside affects my inner peace. Two arrows in opposite directions, and the artwork lives between them."
+  },
+  {
+   "type": "part-of",
+   "from": "card-7d",
+   "to": "card-8d",
+   "note": "8D is “the sum of everyone choosing their reality”: every person in the web is standing on their own golden road."
+  },
+  {
+   "type": "builds-on",
+   "from": [
+    "card-5d",
+    "card-6d"
+   ],
+   "to": "card-7d",
+   "note": "The road splits, all the roads exist, and then someone has to walk one."
+  },
+  {
+   "type": "precedes",
+   "from": "card-3d",
+   "to": "card-4d",
+   "note": "The same cube, first standing still and then moving through time."
+  },
+  {
+   "type": "breaks-out-of",
+   "from": "card-10d",
+   "to": "card-9d",
+   "note": "The source doesn't fit in its frame: its rays cross 9D and leave the slide."
+  },
+  {
+   "type": "connects",
+   "from": "the-arcs",
+   "to": [
+    "card-3d",
+    "card-5d",
+    "card-7d",
+    "card-8d",
+    "card-10d"
+   ],
+   "note": "The arcs jump over neighbours: the dimensions are a weave as well as a ladder."
+  },
+  {
+   "type": "restates",
+   "from": "the-notes",
+   "to": [
+    "card-7d",
+    "card-8d"
+   ],
+   "note": "The same ideas in the artist's plain words. Only here does 7D say “me”."
+  },
+  {
+   "type": "questions",
+   "from": "card-7d",
+   "to": "054/the-title",
+   "note": "№54 says unify versions of reality. 7D says I choose mine. Together they ask the real question: how do free choosers share one world?"
+  },
+  {
+   "type": "develops",
+   "from": "card-6d",
+   "to": "003/inscription",
+   "note": "№3 announced that reality is multidimensional and chaotic. This is the same claim, tidied into a map."
+  },
+  {
+   "type": "echoes",
+   "from": "card-5d",
+   "to": "015/convergence",
+   "note": "№15 realigned timelines; 5D is where they split."
+  },
+  {
+   "type": "recurs",
+   "from": "card-9d",
+   "to": [
+    "003/code-rain",
+    "003/sacred-solids"
+   ],
+   "note": "The code rain and sacred solids of №3, filed here under the cosmic blueprint."
+  }
+ ],
+ "reading": [
+  "Start in the middle, with the only gold card. 7D is one person on one road: I choose and occupy my specific version. Next to it, 8D is everybody at once, a web of people who have each done the same. The artist's point is the pull between them. In 7D, my inner peace affects the world outside. In 8D, the world outside affects my inner peace.",
+  "Both are true at the same time, and that is the tension. If only 7D were true, peace would be a private matter and the news could never touch you. If only 8D were true, you would be weather, made by everyone else. Living means standing on the line between the two cards: affected, and still able to choose what you send back.",
+  "It also makes a loop. The peace I manage to keep goes into the sum, the sum comes back to me as the world, and I choose again. That is why inner peace is not an escape from the world here. It is a contribution to it.",
+  "The road to that point is quick and clear: a cube, the cube moving, a fork, all the forks together. After it the scale opens up: the pattern behind every version, and a source so bright it breaks its own frame.",
+  "This is the artist's own map, a philosophical ladder and not a physics one. In physics, extra dimensions are further directions in space, not choices or consciousness. As a tool for thinking about freedom and belonging it does its work well.",
+  "And there is the meta layer: this is a slide from a pitch deck. A slide has to make something complex understood in seconds, by strangers, and that is also the second criterion of this benchmark. When deep thought is condensed into something this simple, the slide has become the artwork."
+ ],
+ "critique": [
+  "The compression is excellent: eight big ideas, each with one picture and one short sentence.",
+  "Making 7D the only gold card is the best design decision: the eye lands on the person who chooses.",
+  "The tension the artist cares about most isn't drawn. 7D and 8D sit side by side like any other neighbours; nothing shows influence going both ways.",
+  "The plain notes at the bottom mostly repeat the cards. They keep the honesty of a working slide and cost some of the picture's power."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Choice, influence and belonging given places on a map."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Eight dimensions, eight pictures, eight short sentences."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "More clarity than feeling; the lone figure carries what warmth there is."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Does my peace change the world, or does the world decide my peace?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Which card are you living in today?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "The 7D and 8D loop is a thought you keep using."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "The source burst lights the right side; the white strip dims it."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To guard your peace, and to send some of it out."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Polished cards over a plain slide footer."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: draw the tension. Put two arrows between 7D and 8D, gold going out and blue coming back, and let that exchange be the brightest thing on the slide."
+ }
+}

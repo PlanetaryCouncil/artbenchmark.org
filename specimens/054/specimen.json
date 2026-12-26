@@ -257,7 +257,7 @@
   "Setting the title across the burst, from inside the head to the outside, is the best decision in the picture.",
   "UNIFY, the most important word, is the hardest to read: it is drawn in thin blue lines over a blue mesh.",
   "The glowing blue brain in space is a very common image. The galaxies inside and the path of the sentence are what make this one the artist's own.",
-  "It shows one mind opening to the universe. Two minds that disagree are in the words and not in the picture; the companion image below adds the second mind."
+  "It shows one mind opening to the universe. Two minds that disagree are in the words and not yet in the picture."
  ],
  "benchmark": {
   "scale": "provisional v.01",
@@ -311,7 +311,7 @@
   ],
   "overall": 9,
   "overall_label": "Wow",
-  "to_reach_next": "Set at 9 by the artist. The AI single pass gave 8, and its note for the next step stands: make UNIFY as readable as REALITY, and show a second mind. The companion image below tries exactly that.",
+  "to_reach_next": "Set at 9 by the artist. The AI single pass gave 8, and its note for the next step stands: make UNIFY as readable as REALITY, and show a second mind.",
   "ai_overall": 8,
   "override_note": "the artist, as author and owner, sets 9, because agreeing on whether climate change is happening is essential for climate action"
  },
@@ -323,16 +323,6 @@
   {
    "label": "NASA: the scientific consensus on climate change",
    "url": "https://science.nasa.gov/climate-change/scientific-consensus/"
-  }
- ],
- "extras": [
-  {
-   "heading": "Two minds, one Earth",
-   "file": "extra-two-minds.jpg",
-   "width": 2000,
-   "height": 1116,
-   "alt": "A companion image in the same style. On black space, two transparent brains drawn in threads of light, the left one electric blue, the right one amber orange, each with galaxies inside. They face away from each other, and from the back of each brain threads of light stream to the centre, where blue and orange weave around a bright, realistic planet Earth. Below, in large white capitals: UNIFY VERSIONS OF REALITY.",
-   "caption": "An AI-made companion, created at the artist's request from the original above. Two minds in two colours, looking in opposite directions, each with its own universe inside. What joins them is not that one wins or that they blend into one colour, but that both are tied to the same Earth. The planet doesn't have versions; only our pictures of it do."
   }
  ]
 }
