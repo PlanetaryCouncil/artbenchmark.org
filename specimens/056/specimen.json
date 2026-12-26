@@ -1,0 +1,360 @@
+{
+ "id": "056",
+ "title": "Spawning the Multiverses",
+ "declared": "2026-12-26",
+ "declaration": "Specimen №56. A human figure made of blue wireframe reaches out one finger and touches a glowing cube. Inside the cube a galaxy turns; at the fingertip a star is born. Six smaller cubes float around it, each with a cosmos of its own. Green code rains from above, runs through the great cube and lands as a column of light on a neon grid. The title is the artist's: “Spawning the multiverses”.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "specimen.webp",
+  "width": 2000,
+  "height": 2000,
+  "source_sha256": "b9f6d1fb17c358ccdc8e9128156b4c9ce32f40d9386fc63d32d2678a37dd1b27",
+  "source_format": "webp",
+  "alt": "A square neon scene in blue, pink and green on black space. At the right, a bald human figure seen from behind, face in profile to the left, drawn as a glowing blue wireframe, reaches out an arm. Its index finger touches the front of a large glowing cube at the centre, and a brilliant white-blue star flares at the fingertip. Inside the cube is a pink and gold spiral galaxy. Six smaller cubes float around, holding galaxies and stars; the one at the upper left holds a turquoise cube within a cube. Columns of green code fall from the top, pass through the great cube and pour down as a beam of light onto a pink perspective grid that runs to a glowing horizon. Pink and orange clouds rise on both sides."
+ },
+ "provenance": "Shared by the artist on 2026-12-26, with the title. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Spawning the multiverses"
+ ],
+ "symbols": [
+  {
+   "id": "the-creator",
+   "name": "The figure of light",
+   "family": "figure",
+   "box": [
+    69.3,
+    14.0,
+    30.6,
+    86.0
+   ],
+   "reads": "A bald human figure seen from behind and in profile, drawn as a blue wireframe over darkness and stars.",
+   "role": "The one who spawns. Made of the same light as the worlds."
+  },
+  {
+   "id": "the-hand",
+   "name": "The hand",
+   "family": "gesture",
+   "box": [
+    52.0,
+    35.7,
+    25.7,
+    28.5
+   ],
+   "reads": "A wireframe hand with one finger extended, edged in pink and blue.",
+   "role": "The act: one finger, one decision."
+  },
+  {
+   "id": "the-touch",
+   "name": "The touch",
+   "family": "energy",
+   "box": [
+    41.4,
+    28.0,
+    18.1,
+    17.1
+   ],
+   "reads": "A white-blue star where the fingertip meets the cube, beside a spiral galaxy.",
+   "role": "The instant of creation."
+  },
+  {
+   "id": "the-main-cube",
+   "name": "The great cube",
+   "family": "portal",
+   "box": [
+    26.7,
+    13.5,
+    35.2,
+    35.4
+   ],
+   "reads": "A large glowing cube holding a whole spiral galaxy, with green code running down it.",
+   "role": "The universe being made right now."
+  },
+  {
+   "id": "cube-within-cube",
+   "name": "The cube within a cube",
+   "family": "geometry",
+   "box": [
+    5.7,
+    4.2,
+    17.8,
+    19.1
+   ],
+   "reads": "A cube at the upper left holding a smaller turquoise cube, which holds another.",
+   "role": "Worlds inside worlds."
+  },
+  {
+   "id": "cubes-right",
+   "name": "The right-hand cubes",
+   "family": "cosmos",
+   "box": [
+    61.6,
+    6.8,
+    14.0,
+    30.8
+   ],
+   "reads": "Two smaller cubes, each with its own galaxies and stars.",
+   "role": "Universes already running."
+  },
+  {
+   "id": "cubes-left",
+   "name": "The left-hand cubes",
+   "family": "cosmos",
+   "box": [
+    10.3,
+    33.9,
+    20.4,
+    24.9
+   ],
+   "reads": "Two smaller cubes at the lower left, each trailing a stream of light and code.",
+   "role": "More universes, each still fed from below."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code rain",
+   "family": "code",
+   "box": [
+    24.9,
+    0.0,
+    37.2,
+    14.8
+   ],
+   "reads": "Columns of green characters falling from the top of the frame.",
+   "role": "The source code every world is made from."
+  },
+  {
+   "id": "light-column",
+   "name": "The column of light",
+   "family": "energy",
+   "box": [
+    36.2,
+    47.9,
+    16.1,
+    32.9
+   ],
+   "reads": "A beam of blue and pink light and code falling from the great cube to the floor.",
+   "role": "The new universe, plugged in."
+  },
+  {
+   "id": "the-horizon",
+   "name": "The horizon",
+   "family": "light",
+   "box": [
+    31.1,
+    66.8,
+    25.9,
+    10.9
+   ],
+   "reads": "A pink-white sunrise on the edge of the grid, where the column lands.",
+   "role": "First light."
+  },
+  {
+   "id": "the-grid",
+   "name": "The grid",
+   "family": "geometry",
+   "box": [
+    0.0,
+    73.5,
+    74.6,
+    26.5
+   ],
+   "reads": "A neon pink perspective grid running to the horizon.",
+   "role": "Empty space, ready to be filled."
+  },
+  {
+   "id": "the-clouds",
+   "name": "The clouds",
+   "family": "field",
+   "box": [
+    0.0,
+    33.7,
+    24.9,
+    40.4
+   ],
+   "reads": "Glowing pink and orange clouds rising at the left.",
+   "role": "Something soft and unplanned in a world of lines."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#05050F",
+   "name": "Deep space",
+   "where": "the background and the figure's body"
+  },
+  {
+   "hex": "#35B8FF",
+   "name": "Wireframe blue",
+   "where": "the figure, the cube edges and the beam"
+  },
+  {
+   "hex": "#F0479E",
+   "name": "Neon pink",
+   "where": "the grid, the galaxies and the horizon"
+  },
+  {
+   "hex": "#35D06A",
+   "name": "Code green",
+   "where": "the falling characters"
+  },
+  {
+   "hex": "#FFD79A",
+   "name": "Galaxy gold",
+   "where": "the galaxy cores"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Touch white",
+   "where": "the star at the fingertip"
+  }
+ ],
+ "relations": [
+  {
+   "type": "creates",
+   "from": "the-hand",
+   "to": "the-main-cube",
+   "note": "One finger, and a universe lights up."
+  },
+  {
+   "type": "ignites",
+   "from": "the-touch",
+   "to": "the-main-cube",
+   "note": "The brightest point in the picture is the contact, brighter even than the galaxy."
+  },
+  {
+   "type": "feeds",
+   "from": "code-rain",
+   "to": [
+    "the-main-cube",
+    "light-column"
+   ],
+   "note": "Code falls in from above, passes through the cube and comes out as light: written first, then real."
+  },
+  {
+   "type": "lands-on",
+   "from": "light-column",
+   "to": "the-grid",
+   "note": "The new world is connected to the ground of the scene."
+  },
+  {
+   "type": "nests",
+   "from": "cube-within-cube",
+   "to": "the-main-cube",
+   "note": "If one cube can hold another, the great cube may be inside a larger one too, and the figure with it."
+  },
+  {
+   "type": "mirrors",
+   "from": "the-creator",
+   "to": "the-grid",
+   "note": "The figure is drawn with the same lines as the world. The maker may also be something made."
+  },
+  {
+   "type": "enacts",
+   "from": "the-touch",
+   "to": [
+    "055/card-5d",
+    "055/card-6d"
+   ],
+   "note": "№55 explained it: each choice creates a new path, and all paths exist at once. Here the choice is a fingertip and the paths are cubes."
+  },
+  {
+   "type": "echoes",
+   "from": "the-hand",
+   "to": "053/the-hands",
+   "note": "In №53 two hands almost touch. Here the gap is closed, and light comes out."
+  },
+  {
+   "type": "develops",
+   "from": "the-main-cube",
+   "to": [
+    "053/floating-cubes",
+    "018/sacred-cube"
+   ],
+   "note": "The small floating cubes of №53 and the sacred cube of №18, now with universes inside."
+  },
+  {
+   "type": "recurs",
+   "from": "the-grid",
+   "to": [
+    "003/perspective-grid",
+    "015/perspective-grid"
+   ],
+   "note": "The perspective grid of №3 and №15."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "003/code-rain",
+    "001/code-rain"
+   ],
+   "note": "The green code rain of №1 and №3."
+  }
+ ],
+ "reading": [
+  "A finger touches a cube and a star is born. Behind the star a whole galaxy is already turning. The picture catches the instant when something that was only possible becomes a world.",
+  "The word that matters in the title is “spawning”. It belongs to games and to programming, where a player, a creature or a process is spawned with one command. It is also an old word for how fish and frogs reproduce: in great numbers, without counting. Both meanings fit. The universes here are coded, and there are many of them.",
+  "It is №55 in action. There, 5D said each choice creates a new path and 6D said all paths exist at once. The slide explained it; this picture does it. Every cube is a version that someone, at some point, touched into being.",
+  "Look at who is doing it. The creator has no face we can recognise, only a mesh of blue lines, with stars where a body would be. It is built like the worlds it makes. In the upper left, a cube holds a cube that holds another. Put the two together and the question arrives quietly: who touched the cube that this figure lives in?",
+  "The gesture recalls Michelangelo's Creation of Adam and also something very ordinary: a finger on a touchscreen. We make small worlds with one finger all day. The picture asks us to notice."
+ ],
+ "critique": [
+  "The strongest single action in the collection's recent run: finger, spark, universe. It reads instantly with no words in the picture at all.",
+  "The light is well staged. The eye goes to the fingertip, then the galaxy, then down the beam to the horizon.",
+  "The figure's hand and mesh are drawn with real care, and the pink edge against the blue gives them depth.",
+  "The ingredients are familiar: neon grid, code rain and wireframe human are standard science-fiction signs. The cubes with universes inside are the fresher idea.",
+  "The figure is anonymous. A sign of who is choosing, or why this universe, would move it from awe to meaning."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "The moment a possibility becomes a world, shown as a spark at a fingertip."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "Choice, creation and many worlds in one gesture."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Wonder, with a little vertigo."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "Are we spawned too? The picture hints at it without pressing."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What do you bring into being with one finger?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "The cube within a cube stays with you."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Neon, beam and burst: it lights the whole wall."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "It makes you want to touch something and start."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Rich colour, clear staging and fine detail."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: give the choice a stake. Let one small sign show what this new universe is for, or let the figure be someone, so the viewer feels why this cube was touched and not another."
+ }
+}
