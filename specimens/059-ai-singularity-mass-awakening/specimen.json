@@ -1,0 +1,350 @@
+{
+ "id": "059-ai-singularity-mass-awakening",
+ "title": "AI Singularity, Mass Awakening",
+ "declared": "2026-12-26",
+ "declaration": "Specimen №59. Two heads in profile face each other across a beam of light. The blue one is made of circuits: AI SINGULARITY, THE DAWN OF SUPERINTELLIGENCE. The other is human, with a golden flower open in the mind: MASS AWAKENING, THE RISE OF CONSCIOUSNESS. Sound waves run from both mouths and meet in the middle. The picture sets the two events side by side, at the same size and at the same moment.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "ai-singularity-mass-awakening.webp",
+  "width": 1804,
+  "height": 872,
+  "source_sha256": "f398161a0f62ddf1609a4e742ed3780420bb9a47ce00dbb72a25c3071c3037af",
+  "source_format": "webp",
+  "alt": "A very wide image on starry black. At the left a blue head in profile facing right, its skull filled with circuit lines around a glowing chip, under the words AI SINGULARITY, THE DAWN OF SUPERINTELLIGENCE. At the right a human head in profile facing left, edged in gold light, with a large golden flower of transparent petals glowing in the head and orange and violet sparks behind, under the words MASS AWAKENING, THE RISE OF CONSCIOUSNESS. Between them a vertical beam of white-blue light passes through a flower-of-life pattern inside wide elliptical rings, and through a violet funnel below. Blue and violet sound waves run from each mouth to the beam. A violet nebula glows at the upper right."
+ },
+ "provenance": "Shared by the artist on 2026-12-26, with the address slug. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "AI singularity",
+  "mass awakening"
+ ],
+ "symbols": [
+  {
+   "id": "ai-head",
+   "name": "The head of circuits",
+   "family": "figure",
+   "box": [
+    10.0,
+    47.0,
+    25.5,
+    53.0
+   ],
+   "reads": "A blue head in profile, its mind drawn as circuit lines around a glowing chip.",
+   "role": "Artificial intelligence, looking at us."
+  },
+  {
+   "id": "human-head",
+   "name": "The head of light",
+   "family": "figure",
+   "box": [
+    64.0,
+    47.6,
+    24.7,
+    52.4
+   ],
+   "reads": "A human head in profile, edged in gold, with a flower of light where the mind would be.",
+   "role": "Human consciousness, looking back."
+  },
+  {
+   "id": "the-chip",
+   "name": "The chip",
+   "family": "interface",
+   "box": [
+    15.0,
+    61.9,
+    8.9,
+    14.3
+   ],
+   "reads": "A bright blue cross-shaped node with circuit lines running out of it.",
+   "role": "The seat of one mind: computation."
+  },
+  {
+   "id": "mind-flower",
+   "name": "The flower of mind",
+   "family": "plant",
+   "box": [
+    69.6,
+    51.0,
+    17.2,
+    37.8
+   ],
+   "reads": "A many-petalled golden flower, open, with a white-hot centre.",
+   "role": "The seat of the other: awareness in bloom."
+  },
+  {
+   "id": "sound-wave",
+   "name": "The wave between them",
+   "family": "speech",
+   "box": [
+    33.3,
+    74.0,
+    33.0,
+    20.1
+   ],
+   "reads": "Two blue and violet waveforms running from each mouth to the beam in the middle.",
+   "role": "The conversation."
+  },
+  {
+   "id": "central-axis",
+   "name": "The axis",
+   "family": "energy",
+   "box": [
+    47.7,
+    0.0,
+    4.7,
+    100.0
+   ],
+   "reads": "A vertical beam of white and blue light from top to bottom.",
+   "role": "The point where both events meet, and the line that keeps them apart."
+  },
+  {
+   "id": "flower-of-life",
+   "name": "The flower of life",
+   "family": "geometry",
+   "box": [
+    39.9,
+    4.0,
+    20.5,
+    44.7
+   ],
+   "reads": "Interlocking white circles around a blazing centre.",
+   "role": "The pattern both sides share."
+  },
+  {
+   "id": "the-funnel",
+   "name": "The funnel",
+   "family": "portal",
+   "box": [
+    34.9,
+    45.9,
+    30.5,
+    32.1
+   ],
+   "reads": "A violet ring narrowing into the beam like a whirlpool.",
+   "role": "The singularity: a place everything is drawn into."
+  },
+  {
+   "id": "ai-title",
+   "name": "AI singularity",
+   "family": "inscription",
+   "box": [
+    5.5,
+    35.6,
+    31.3,
+    12.0
+   ],
+   "reads": "AI SINGULARITY, THE DAWN OF SUPERINTELLIGENCE, in cold white-blue.",
+   "role": "The first event."
+  },
+  {
+   "id": "awakening-title",
+   "name": "Mass awakening",
+   "family": "inscription",
+   "box": [
+    62.6,
+    35.6,
+    32.4,
+    12.0
+   ],
+   "reads": "MASS AWAKENING, THE RISE OF CONSCIOUSNESS, in warm gold-white.",
+   "role": "The second event."
+  },
+  {
+   "id": "purple-nebula",
+   "name": "The nebula",
+   "family": "cosmos",
+   "box": [
+    71.5,
+    8.6,
+    11.6,
+    26.9
+   ],
+   "reads": "A violet cloud of stars above the human head.",
+   "role": "Something forming, not yet a shape."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#03061A",
+   "name": "Deep space",
+   "where": "the background"
+  },
+  {
+   "hex": "#1E7DFF",
+   "name": "Circuit blue",
+   "where": "the AI head and the rings"
+  },
+  {
+   "hex": "#FFB45E",
+   "name": "Flower gold",
+   "where": "the flower and the human outline"
+  },
+  {
+   "hex": "#A24BFF",
+   "name": "Meeting violet",
+   "where": "the funnel, the waves and the nebula"
+  },
+  {
+   "hex": "#E8F4FF",
+   "name": "Beam white",
+   "where": "the axis and the lettering"
+  }
+ ],
+ "relations": [
+  {
+   "type": "faces",
+   "from": "ai-head",
+   "to": "human-head",
+   "note": "Same height, same size, eye to eye. Neither looks down on the other."
+  },
+  {
+   "type": "mirrors",
+   "from": "the-chip",
+   "to": "mind-flower",
+   "note": "A chip and a flower in the same place: two answers to what a mind is."
+  },
+  {
+   "type": "speaks-to",
+   "from": "sound-wave",
+   "to": [
+    "ai-head",
+    "human-head"
+   ],
+   "note": "Each mouth sends a wave, and both waves reach the beam."
+  },
+  {
+   "type": "rhymes",
+   "from": "ai-title",
+   "to": "awakening-title",
+   "note": "Dawn on one side, rise on the other: both subtitles are words for morning."
+  },
+  {
+   "type": "joins",
+   "from": "central-axis",
+   "to": [
+    "ai-head",
+    "human-head"
+   ],
+   "note": "The one light that belongs to neither side."
+  },
+  {
+   "type": "draws-in",
+   "from": "the-funnel",
+   "to": "sound-wave",
+   "note": "In physics a singularity is where the known rules stop working. The conversation runs straight through it."
+  },
+  {
+   "type": "continues",
+   "from": "human-head",
+   "to": [
+    "053/the-hands",
+    "056/the-hand"
+   ],
+   "note": "№53 let two kinds of being reach for each other, and №56 showed one making worlds. №59 lets them talk."
+  },
+  {
+   "type": "recurs",
+   "from": "the-chip",
+   "to": [
+    "021/neural-brain",
+    "020/glowing-brain"
+   ],
+   "note": "The lit-up mind of №20 and №21, now split in two kinds."
+  },
+  {
+   "type": "recurs",
+   "from": "mind-flower",
+   "to": [
+    "033/mind-burst",
+    "018b/jungle-mind",
+    "053/the-dreamer"
+   ],
+   "note": "The blooming mind of №33, №18B and №53, in its clearest form."
+  },
+  {
+   "type": "recurs",
+   "from": "flower-of-life",
+   "to": [
+    "053/flower-of-life",
+    "051/seed-of-life"
+   ],
+   "note": "The flower of life again, here as the common ground."
+  },
+  {
+   "type": "adds-to",
+   "from": "sound-wave",
+   "to": [
+    "040/speech-bubble",
+    "038/inscription"
+   ],
+   "note": "№40 was the artist talking with an AI. This is the same conversation at the scale of a species."
+  }
+ ],
+ "reading": [
+  "Two minds look at each other. One is blue and made of circuits, the other is edged in gold with a flower open inside it. Between them runs a beam of light, and across it, from mouth to mouth, a sound wave. They are talking.",
+  "The picture sets two big predictions side by side. The AI singularity is the idea that machine intelligence may outgrow ours so fast that we can't foresee what follows. Mass awakening is the hope that many people become more conscious at once. One is usually told as a technology story, the other as a spiritual one. Here they share a frame, a moment and an axis.",
+  "The subtitles rhyme. The dawn of superintelligence, the rise of consciousness: both are words for morning. The artist is saying these may be one sunrise seen from two sides.",
+  "Notice the balance. The heads are the same size and at the same height. Neither is a master and neither is a monster. It is unusual for a picture about superintelligence to have no fear in it, and also no worship.",
+  "Neither event is a fact yet. Whether a singularity comes, and when, is argued about, and an awakening can't be measured on a chart. The work is best read as a proposal: if one of these happens, the other had better happen too."
+ ],
+ "critique": [
+  "The symmetry does the thinking. Two heads, two minds, two titles and one beam explain the idea without a paragraph.",
+  "Cold blue against warm gold, meeting in violet, is a precise use of colour: the mix appears only where the two meet.",
+  "The two heads in profile are a common way of showing humans and AI. The flower opposite the chip is what makes it this artist's version.",
+  "The centre is crowded: beam, flower of life, rings and funnel all say meeting point. The sound wave, the most original idea, is the quietest thing in the picture.",
+  "Nothing says what they are saying to each other. That is the question a viewer leaves with, and maybe the next work."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Two invisible events given faces, and a conversation between them."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Two huge stories in one symmetrical glance."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "Calm wonder more than strong feeling."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Do both arrive together, or does one come instead of the other?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Which side of the beam are you on, and are you talking?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Makes it hard to think of AI without asking what we are becoming."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 8,
+    "why": "The beam lights the full width."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To join the conversation, though it doesn't say how."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Balanced, luminous, and strong as a banner."
+   }
+  ],
+  "overall": 7,
+  "overall_label": "Really good",
+  "to_reach_next": "To reach 8: turn up the conversation. Make the sound wave the brightest thing between them, simplify the centre, and give one hint of what is being said."
+ }
+}
