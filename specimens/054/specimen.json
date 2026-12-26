@@ -247,7 +247,8 @@
   "A brain with galaxies inside it, a universe with the same galaxies outside it, and one bright point between them. Everyone carries a whole cosmos in their head; the picture is about the narrow place where that private cosmos meets the shared one.",
   "The sentence is an instruction, and its position carries the meaning. UNIFY sits mostly inside the head, the burst falls where UNIFY meets VERSIONS, and REALITY is far out among the stars. The work of unifying starts in the mind, and what it has to match is outside.",
   "The light leaves from the back of the brain, which is where the brain processes sight. Whether or not that was planned, it fits: this is a picture about seeing.",
-  "Why the artist calls it essential, first example: climate change. While one side says crisis and another says hoax, nothing gets done. Here the evidence is not evenly split: the warming is measured, and the scientific consensus is that human activity causes it. Unifying versions does not mean meeting halfway; it means checking each version against the same world.",
+  "Why is this essential? Because agreeing on what is happening comes before agreeing on what to do. People can argue honestly about solutions: which energy, who pays, how fast. But if one side is putting out a fire and the other says there is no fire, there is no argument about solutions, only a stalemate. And a stalemate has a winner: whatever is already happening goes on happening.",
+  "Climate change is the clearest case. It has one atmosphere and it needs billions of people to act together, so a split reality is enough to stop it. The evidence itself is not evenly split: the warming is measured, and scientific bodies around the world agree that human activity is causing it. Unifying versions of reality does not mean meeting halfway between a measurement and a rumour. It means checking every version against the same world, and being ready to change your own.",
   "Second example: war. In the artist's words, without a shared reality “we do not know who is genociding and who is genocided”. The linked page collects ten examples of DARVO: Deny, Attack, Reverse Victim and Offender, a term introduced by the psychologist Jennifer Freyd in 1997. The accused denies it, attacks the accuser and takes the victim's place, so the public is left with two mirror-image stories. The examples come from Hamas, Israel, the United States, Russia and the argument over the BBC.",
   "That page adds a caution that belongs here too: calling a reply DARVO is an interpretation, not proof, and an innocent person also denies. The pattern tells you to go and look at the evidence. It doesn't replace the looking."
  ],
@@ -256,7 +257,7 @@
   "Setting the title across the burst, from inside the head to the outside, is the best decision in the picture.",
   "UNIFY, the most important word, is the hardest to read: it is drawn in thin blue lines over a blue mesh.",
   "The glowing blue brain in space is a very common image. The galaxies inside and the path of the sentence are what make this one the artist's own.",
-  "It shows one mind opening to the universe. The versions that need unifying, two minds that disagree, are in the words and not yet in the picture."
+  "It shows one mind opening to the universe. Two minds that disagree are in the words and not in the picture; the companion image below adds the second mind."
  ],
  "benchmark": {
   "scale": "provisional v.01",
@@ -308,14 +309,30 @@
     "why": "Clean, deep and luminous; UNIFY gets a little lost in the mesh."
    }
   ],
-  "overall": 8,
-  "overall_label": "Great",
-  "to_reach_next": "To reach 9: make UNIFY as readable as REALITY, and show a second mind, so the picture holds two versions meeting and not only one opening."
+  "overall": 9,
+  "overall_label": "Wow",
+  "to_reach_next": "Set at 9 by the artist. The AI single pass gave 8, and its note for the next step stands: make UNIFY as readable as REALITY, and show a second mind. The companion image below tries exactly that.",
+  "ai_overall": 8,
+  "override_note": "the artist, as author and owner, sets 9, because agreeing on whether climate change is happening is essential for climate action"
  },
  "links": [
   {
    "label": "DARVO: “No, you are!” Ten examples of Deny, Attack, Reverse Victim and Offender",
    "url": "https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"
+  },
+  {
+   "label": "NASA: the scientific consensus on climate change",
+   "url": "https://science.nasa.gov/climate-change/scientific-consensus/"
+  }
+ ],
+ "extras": [
+  {
+   "heading": "Two minds, one Earth",
+   "file": "extra-two-minds.jpg",
+   "width": 2000,
+   "height": 1116,
+   "alt": "A companion image in the same style. On black space, two transparent brains drawn in threads of light, the left one electric blue, the right one amber orange, each with galaxies inside. They face away from each other, and from the back of each brain threads of light stream to the centre, where blue and orange weave around a bright, realistic planet Earth. Below, in large white capitals: UNIFY VERSIONS OF REALITY.",
+   "caption": "An AI-made companion, created at the artist's request from the original above. Two minds in two colours, looking in opposite directions, each with its own universe inside. What joins them is not that one wins or that they blend into one colour, but that both are tied to the same Earth. The planet doesn't have versions; only our pictures of it do."
   }
  ]
 }
