@@ -1,0 +1,283 @@
+{
+ "id": "024b-department-of-sufficiently-inadequate-satire",
+ "title": "Department of Sufficiently Inadequate Satire",
+ "declared": "2026-12-27",
+ "declaration": "Specimen №24B, companion to №24: the second logo of the collection's satirical bureaucracy. №24 was horizontal, with a royal crown. This one is upright, with a jester's cap. The flamingo and the white rabbit, who stood side by side on the first shield, now sit across a chessboard, and the rabbit has just won. The artist's note: as you make artworks, new ideas often come to mind. It is very common.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "department-of-sufficiently-inadequate-satire.webp",
+  "width": 2000,
+  "height": 2000,
+  "source_sha256": "6a313b73dd7f8a5032b2e2a3e5cc22b5b7d678394fbe88b3e3ecda2d5bee6e5d",
+  "source_format": "webp",
+  "alt": "A black and white emblem on a white background, with pink as the only colour. A large heraldic shield is topped by a jester's cap with three bells and flanked by two black laurel branches. Inside the shield a hot pink flamingo on the left and a white rabbit on the right face each other across a chessboard on a pedestal. The flamingo plays pink pieces, the rabbit black ones; the pink pawns stand on f3 and g4, a black pawn on e5, and the black queen on h4, giving checkmate. Below, on a plaque in heavy serif capitals: DEPARTMENT OF SUFFICIENTLY INADEQUATE SATIRE."
+ },
+ "provenance": "Shared by the artist on 2026-12-27 as 24B. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "24B",
+  "Department of Sufficiently Inadequate Satire",
+  "logo",
+  "satire"
+ ],
+ "symbols": [
+  {
+   "id": "the-flamingo",
+   "name": "The flamingo",
+   "family": "animal",
+   "box": [
+    24.6,
+    27.5,
+    24.6,
+    40.4
+   ],
+   "reads": "A hot pink flamingo standing at the table, playing the pink pieces.",
+   "role": "The joke. It moved first, and has just lost."
+  },
+  {
+   "id": "the-rabbit",
+   "name": "The white rabbit",
+   "family": "animal",
+   "box": [
+    54.9,
+    29.0,
+    18.4,
+    38.8
+   ],
+   "reads": "A white rabbit sitting upright behind the black pieces.",
+   "role": "The guide down the rabbit hole. It wins in two moves."
+  },
+  {
+   "id": "the-chessboard",
+   "name": "The game",
+   "family": "object",
+   "box": [
+    37.0,
+    49.1,
+    22.8,
+    14.5
+   ],
+   "reads": "A chessboard on a pedestal, seen from the side, with a real position on it.",
+   "role": "The meeting of joke and revelation."
+  },
+  {
+   "id": "fools-mate",
+   "name": "Fool's Mate",
+   "family": "symbol",
+   "box": [
+    38.0,
+    52.8,
+    11.7,
+    9.6
+   ],
+   "reads": "The black queen on h4, with a clear diagonal to the pink king past the pawns on f3 and g4.",
+   "role": "The hidden joke: the fastest checkmate in chess."
+  },
+  {
+   "id": "jester-cap",
+   "name": "The jester's cap",
+   "family": "symbol",
+   "box": [
+    30.3,
+    7.2,
+    39.3,
+    15.8
+   ],
+   "reads": "A black and white fool's cap with three bells, sitting on top of the shield.",
+   "role": "The crown of №24, replaced by the hat of the one who may tell the king the truth."
+  },
+  {
+   "id": "the-shield",
+   "name": "The shield",
+   "family": "structure",
+   "box": [
+    20.2,
+    22.0,
+    59.5,
+    51.7
+   ],
+   "reads": "A heraldic shield with a double outline, holding the whole scene.",
+   "role": "Official dignity."
+  },
+  {
+   "id": "the-laurels",
+   "name": "The laurels",
+   "family": "plant",
+   "box": [
+    7.2,
+    14.8,
+    19.1,
+    58.8
+   ],
+   "reads": "A laurel branch curving up each side in solid black.",
+   "role": "Honours, awarded by the department to itself."
+  },
+  {
+   "id": "the-name",
+   "name": "The department's name",
+   "family": "inscription",
+   "box": [
+    13.7,
+    72.7,
+    72.8,
+    14.8
+   ],
+   "reads": "DEPARTMENT OF SUFFICIENTLY INADEQUATE SATIRE in heavy black serif capitals on a plaque.",
+   "role": "The office, and its standard of quality."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#000000",
+   "name": "Ink black",
+   "where": "the outlines, the laurels, the lettering and the rabbit's pieces"
+  },
+  {
+   "hex": "#FFFFFF",
+   "name": "Paper white",
+   "where": "the background and the rabbit"
+  },
+  {
+   "hex": "#FF3389",
+   "name": "Flamingo pink",
+   "where": "the flamingo and its pieces"
+  },
+  {
+   "hex": "#FBD7E8",
+   "name": "Beak pink",
+   "where": "the flamingo's beak"
+  }
+ ],
+ "relations": [
+  {
+   "type": "checkmates",
+   "from": "the-rabbit",
+   "to": "the-flamingo",
+   "note": "1. f3 e5 2. g4 Qh4#. Two moves each, and the game is over."
+  },
+  {
+   "type": "puns-on",
+   "from": "fools-mate",
+   "to": "jester-cap",
+   "note": "Fool's Mate, played under a fool's cap."
+  },
+  {
+   "type": "replaces",
+   "from": "jester-cap",
+   "to": "024/the-crown",
+   "note": "№24 wore a royal crown. The department has found its proper hat."
+  },
+  {
+   "type": "develops",
+   "from": "the-chessboard",
+   "to": [
+    "024/the-flamingo",
+    "024/the-rabbit"
+   ],
+   "note": "On №24 a line down the shield kept them apart. The line is gone, and there is a game in its place."
+  },
+  {
+   "type": "renames",
+   "from": "the-name",
+   "to": "024/the-name",
+   "note": "Public Information has been dropped. The satire is now sufficiently inadequate, which is a promotion of a kind."
+  },
+  {
+   "type": "is-crest-of",
+   "from": "the-name",
+   "to": "035/department-name",
+   "note": "The department that presided over the flamingo courtroom of №35."
+  },
+  {
+   "type": "dignifies",
+   "from": "the-shield",
+   "to": "fools-mate",
+   "note": "All the heraldry frames a two-move blunder."
+  },
+  {
+   "type": "plays-again",
+   "from": "the-chessboard",
+   "to": [
+    "040/rabbit-artist",
+    "040/flamingo-ai"
+   ],
+   "note": "In №40 a rabbit artist talked with a flamingo AI. Here a rabbit and a flamingo meet over a board."
+  }
+ ],
+ "reading": [
+  "The Department of Inadequate Satire has a second logo. It has the seriousness of a university seal: a shield, laurels, a plaque in heavy capitals. Then you see that the crown is a jester's cap, and that a flamingo is playing chess with a rabbit.",
+  "Now look at the board, because the position is real. The flamingo, playing pink and moving first, has pushed its pawns to f3 and g4. The rabbit has answered with a pawn to e5 and the queen to h4. That is Fool's Mate, the fastest possible checkmate in chess: two moves each. The flamingo has lost about as quickly as anyone can lose, and doesn't look at all concerned.",
+  "So the joke sits in three layers: a fool's cap on top, Fool's Mate in the middle, and a department of inadequate satire underneath. The satire is inadequate, and the flamingo's opening is too.",
+  "Read it with the collection's own symbols. The flamingo is the joke, the rabbit is the one who leads you to the truth. In this game the truth wins, and it wins fast. The joke did its job by opening the board.",
+  "Sufficiently inadequate is a perfect piece of office language. It sounds like a failed inspection and a pass at the same time.",
+  "It sits beside №24 because it grew out of it. The artist's point is a simple one about making things: while you are working on one piece, the next idea arrives. №24 set two animals next to each other. №24B asked what they would do."
+ ],
+ "critique": [
+  "The cleanest graphic work in the collection. One colour, flat shapes and strong outlines: it would work as a stamp, a sticker, a T-shirt or a badge.",
+  "The chess position is exactly right, piece by piece. A hidden joke that holds up when someone checks it is rare.",
+  "Pink is used only for the flamingo and its pieces, so the eye finds the loser at once.",
+  "At small sizes the board becomes noise and the best joke disappears. A simplified version for icons, with just the cap and the two heads, would help."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "A joke hidden in plain sight, waiting for someone who reads the board."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "A bureaucracy, a philosophy and a chess game in one emblem."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A smile first, then a real laugh when you see the mate."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 7,
+    "why": "Is satire losing to reality, or opening the board for truth?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "Which of the two are you playing?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "You will check every painted chessboard from now on."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Calm by design. It is a seal, not a party."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To look closer, and perhaps to learn some chess."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Crisp, balanced and ready to print."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make a small-size version that keeps the joke, and put the department to work: a stamp, a certificate, an official letter of inadequacy."
+ },
+ "sections": [
+  "satire"
+ ],
+ "links": [
+  {
+   "label": "The first logo, №24, Department of Public Information and Inadequate Satire",
+   "url": "https://artbenchmark.org/specimens/024/"
+  }
+ ]
+}
