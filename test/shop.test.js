@@ -109,7 +109,16 @@ test('shop info is public and does not trust a missing key as live', async () =>
   const j = await res.json();
   assert.equal(j.live, false);
   assert.equal(j.currency, 'GBP');
+  assert.equal(j.country, 'GB');
   assert.equal(j.sizes.find(s => s.id === 'A3').prices.GBP, 25);
+  const fr = await (await worker.fetch(new Request('https://api.artbenchmark.org/api/shop', {
+    headers: { origin: 'https://artbenchmark.org', 'cf-ipcountry': 'FR' },
+  }), env({ STRIPE_SECRET_KEY: '' }))).json();
+  assert.equal(fr.currency, 'EUR');
+  const us = await (await worker.fetch(new Request('https://api.artbenchmark.org/api/shop', {
+    headers: { origin: 'https://artbenchmark.org', 'cf-ipcountry': 'US' },
+  }), env({ STRIPE_SECRET_KEY: '' }))).json();
+  assert.equal(us.currency, 'USD');
 });
 
 test('order uses the server price and the public specimen image', async () => {

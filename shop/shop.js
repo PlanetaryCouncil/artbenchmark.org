@@ -2,6 +2,13 @@
 // If that server is quiet, the prices baked into the page stay, and the button says so.
 (function () {
   const SIGNS = { GBP: '£', EUR: '€', USD: '$' };
+  const MONEY = { GBP: 'Pounds', EUR: 'Euros', USD: 'Dollars' };
+  const PLACES = {
+    GB: 'the United Kingdom', US: 'the United States', CA: 'Canada', AU: 'Australia', NZ: 'New Zealand',
+    IE: 'Ireland', FR: 'France', DE: 'Germany', NL: 'the Netherlands', BE: 'Belgium', LU: 'Luxembourg',
+    AT: 'Austria', ES: 'Spain', PT: 'Portugal', IT: 'Italy', FI: 'Finland', GR: 'Greece',
+    PL: 'Poland', CZ: 'Czechia', DK: 'Denmark', SE: 'Sweden', NO: 'Norway',
+  };
   const STORE = 'artbenchmark-orders';
   const root = document.querySelector('[data-shop]');
   if (!root) return;
@@ -16,9 +23,8 @@
   let sizeId = fitShape === 'square' ? 'S40' : 'A3';
   let full = shop.sizes || [];
 
-  const priceEl = root.querySelector('[data-price]');
   const labelEl = root.querySelector('[data-size-label]');
-  const statusEl = root.querySelector('[data-status]');
+  const statusEls = () => [...root.querySelectorAll('[data-status]')];
   const buys = () => [...root.querySelectorAll('[data-buy]')];
   const sizesEl = root.querySelector('[data-sizes]');
   const cursEl = root.querySelector('[data-currencies]');
@@ -31,7 +37,7 @@
     all.unshift(o);
     localStorage.setItem(STORE, JSON.stringify(all.slice(0, 20)));
   };
-  const say = t => { statusEl.textContent = t; };
+  const say = t => { for (const el of statusEls()) el.textContent = t; };
 
   const offered = () => full.filter(s => s.shape === fitShape);
 
@@ -41,7 +47,7 @@
     if (!size) return;
     sizeId = size.id;
     const amount = sign(currency) + size.prices[currency];
-    priceEl.textContent = amount;
+    for (const el of root.querySelectorAll('[data-price]')) el.textContent = amount;
     for (const b of root.querySelectorAll('[data-buy-label]')) b.textContent = 'Buy · ' + amount;
     labelEl.textContent = size.label + (shop.shipping && shop.shipping.prices[currency] === 0 ? ' · delivery included' : '');
     for (const b of sizesEl.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', String(b.dataset.size === sizeId));
@@ -129,10 +135,12 @@
     } else if (q.get('cancelled')) {
       say('One step left: pay. ' + j.ref + '.');
       if (j.url) {
-        const a = document.createElement('a');
-        a.href = j.url; a.textContent = 'Continue to payment'; a.className = 'text-link';
-        statusEl.appendChild(document.createTextNode(' '));
-        statusEl.appendChild(a);
+        for (const el of statusEls()) {
+          const a = document.createElement('a');
+          a.href = j.url; a.textContent = 'Continue to payment'; a.className = 'text-link';
+          el.appendChild(document.createTextNode(' '));
+          el.appendChild(a);
+        }
       }
     } else say(j.ref + ' · ' + j.status.replaceAll('_', ' ') + '.');
   }
@@ -154,7 +162,10 @@
     if (shop.live == null) shop.live = false;
     draw();
     const till = shop.live ? 'Card payment. Stripe takes the address.' : 'Prices are live. The card till is not on this address yet.';
-    say(shape === 'wide' ? 'You pick the format. The artist rearranges the piece to fit. ' + till : till);
+    const place = PLACES[shop.country] || '';
+    const located = place ? (MONEY[currency] || currency) + ' for ' + place + '. ' : '';
+    const fit = shape === 'wide' ? 'You pick the format. The artist rearranges the piece to fit. ' : '';
+    say(located + fit + till);
     showReturn();
   })();
 })();

@@ -96,6 +96,11 @@
 .recurring em { display: block; font: 400 10px/1.6 'Courier New', monospace; color: var(--violet); font-style: normal; }
 a.status { text-decoration: none; color: inherit; }
 a.status:hover { border-color: var(--ink); }
+.shop-bar { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--paper); border-top: 2px solid var(--ink); }
+.shop-bar .shop-price { margin: 0; font-size: 22px; }
+.shop-bar .button { margin-left: auto; }
+.shop-bar .shop-status { flex: 1 1 100%; margin: 0; }
+.page:has(.shop-bar) { padding-bottom: 128px; }
 .shop { display: grid; gap: 10px; margin: 0; max-width: 560px; }
 .shop-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { font: 700 12px/1 Arial, Helvetica, sans-serif; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 4px; padding: 10px 12px; cursor: pointer; }

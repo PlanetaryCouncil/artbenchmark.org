@@ -65,15 +65,17 @@ const shopPanel = (s, id, url, shape) => {
     button: shape === 'wide' ? '' : `<button class="button plate-buy" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>`,
     overlay: shape === 'wide' ? `<button type="button" class="fit-toggle" aria-expanded="false">Size rule</button><p class="fit-note">${fitRule}</p>` : '',
     panel: `
-          <div class="shop">
-            <p class="section-note">${note}</p>
+          <div class="shop-bar">
             ${shape === 'wide' ? '<div class="shop-row" data-fits role="radiogroup" aria-label="Format"></div>' : ''}
             <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
             <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
             <p class="shop-price" data-price>${price}</p>
-            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
             <button class="button" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>
             <p class="shop-status" data-status role="status"></p>
+          </div>
+          <div class="shop">
+            <p class="section-note">${note}</p>
+            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
             <div class="share">
               <span>Send it on</span>
               <a href="https://twitter.com/intent/tweet?text=${q(text)}&amp;url=${q(url)}">X</a>

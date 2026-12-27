@@ -29,7 +29,15 @@ export const SHOP = {
   countries: ['GB', 'IE', 'FR', 'DE', 'NL', 'BE', 'LU', 'AT', 'ES', 'PT', 'IT', 'PL', 'CZ', 'DK', 'SE', 'FI', 'NO', 'US', 'CA'],
   contact: 'marsxrobertson@gmail.com',
   notify: 'moneyfromthefuture@gmail.com',
-  countryCurrency: { GB: 'GBP', GG: 'GBP', JE: 'GBP', IM: 'GBP', US: 'USD', CA: 'USD', AU: 'USD', NZ: 'USD' },
+  // We charge pounds, euros, or dollars. The visitor's country picks the starting one.
+  countryCurrency: {
+    GB: 'GBP', GG: 'GBP', JE: 'GBP', IM: 'GBP',
+    US: 'USD', CA: 'USD', AU: 'USD', NZ: 'USD',
+    IE: 'EUR', FR: 'EUR', DE: 'EUR', NL: 'EUR', BE: 'EUR', LU: 'EUR', AT: 'EUR',
+    ES: 'EUR', PT: 'EUR', IT: 'EUR', FI: 'EUR', GR: 'EUR', EE: 'EUR', LT: 'EUR',
+    LV: 'EUR', SI: 'EUR', SK: 'EUR', HR: 'EUR', CY: 'EUR', MT: 'EUR',
+    PL: 'EUR', CZ: 'EUR', DK: 'EUR', SE: 'EUR', NO: 'EUR',
+  },
   printer: {
     products: {
       // Square Gelato ids are not set. A paid square order waits, instead of printing on a portrait sheet.
