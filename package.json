@@ -7,6 +7,7 @@
     "syndicate": "node syndicate.mjs",
     "dry-run": "node syndicate.mjs --dry-run",
     "build": "node scripts/build-specimens.mjs",
+    "test": "node --test --test-concurrency=1 test/shop.test.js",
     "verify:live": "node scripts/verify-live.mjs"
   },
   "dependencies": {

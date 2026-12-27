@@ -85,6 +85,34 @@ To add a specimen, create `specimens/NNN/` with `specimen.json`, `specimen.jpg` 
 blocks, then run `node scripts/build-specimens.mjs`. Edit the JSON, never the generated
 HTML. Specimens are not in `WORKS`, so they are not broadcast by the syndicator.
 
+## Prints
+
+`/prints/` is the shop. Square works sell as 30×30, 40×40 and 50×50 cm.
+Vertical works sell as A4, A3 and A2. The ladder is £15 / £25 / £40,
+€18 / €30 / €48, $20 / $32 / $52. Delivery is included.
+
+A wide work can still be bought. The buyer picks square or vertical, and
+the order waits for the artist to rearrange it. That file is not sent to
+the printer. A webp can be paid for and also waits. Gelato is drafted only
+for a vertical JPEG or PNG, and only as a draft.
+
+The pages stay on GitHub Pages. Cards are taken by the Worker at
+`api.artbenchmark.org` (`worker/`, `wrangler.jsonc`). A price sent by the
+browser is ignored. Secrets stay out of the repo. Create the `ORDERS` KV
+namespace, paste its id into `wrangler.jsonc`, then:
+
+```
+npx wrangler secret put STRIPE_SECRET_KEY
+npx wrangler secret put STRIPE_WEBHOOK_SECRET
+npx wrangler secret put ADMIN_TOKEN
+npx wrangler secret put GELATO_API_KEY
+npx wrangler deploy
+```
+
+Point the Stripe webhook at `https://api.artbenchmark.org/api/stripe/webhook`
+for `checkout.session.completed`, `checkout.session.async_payment_succeeded`
+and `checkout.session.async_payment_failed`. `npm test` checks the till.
+
 ## Future collection and existing syndication
 
 The page keeps an empty `WORKS` array between the `WORKS:BEGIN` / `WORKS:END` markers

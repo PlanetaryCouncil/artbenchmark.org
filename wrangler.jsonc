@@ -1,0 +1,15 @@
+// Order server only. The site stays on GitHub Pages.
+// Setup is in README.md under "Prints".
+{
+  "name": "artbenchmark-shop",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-09-01",
+  "routes": [{ "pattern": "api.artbenchmark.org", "custom_domain": true }],
+  "kv_namespaces": [
+    { "binding": "ORDERS", "id": "4bb9f07bed1f4b09ae646743f60d2ae6" }
+  ],
+  "vars": {
+    "SITE_URL": "https://artbenchmark.org"
+  },
+  "observability": { "enabled": true }
+}

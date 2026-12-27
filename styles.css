@@ -24,7 +24,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--violet); outli
 .wordmark { display: inline-flex; align-items: center; gap: 13px; text-decoration: none; font-size: 21px; font-weight: 700; letter-spacing: -.6px; }
 .brand-mark { width: 39px; height: 39px; fill: var(--violet); flex: none; }
 .wordmark-sub { display: block; font-size: 11px; font-weight: 400; letter-spacing: .5px; margin-top: 4px; }
-.status { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 10px 14px; font-size: 11px; white-space: nowrap; }
+.status { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 10px 14px; font-size: 11px; white-space: nowrap; text-decoration: none; color: inherit; }
 .status > span { width: 6px; height: 6px; border-radius: 50%; background: var(--violet); }
 .main-layout { display: grid; grid-template-columns: 1.07fr 1fr; align-items: start; gap: clamp(35px, 6vw, 90px); padding: 64px 0 54px; }
 .intro { padding-top: 18px; }

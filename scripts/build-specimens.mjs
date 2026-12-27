@@ -9,6 +9,7 @@
 import { readdir, readFile, writeFile, access, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { SHOP, fileShape } from '../worker/shop.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dir = join(root, 'specimens');
@@ -36,6 +37,55 @@ for (const id of ids) {
   if (folder[key(id)]) throw new Error(`specimens: ${folder[key(id)]} and ${id} share a number`);
   folder[key(id)] = id;
 }
+
+const gbp = n => '£' + n;
+const priceJson = JSON.stringify({
+  currencies: SHOP.currencies,
+  currency: SHOP.defaultCurrency,
+  sizes: SHOP.sizes.map(({ id, label, w, h, prices, shape }) => ({ id, label, w, h, prices, shape })),
+  shipping: SHOP.shipping,
+  contact: SHOP.contact,
+  live: false,
+});
+// Buy sits on the picture. Square files sell square. Vertical files sell vertical.
+const formatNote = 'Prints are square or vertical. A piece that does not fit can still be bought. The artist rearranges it.';
+const fitRule = 'This piece does not comply with print-on-demand size regulation. If you like it, you can still buy it. The artist will rearrange it to fit the format.';
+const shopPanel = (s, id, url, shape) => {
+  const num = label(id);
+  const text = `Specimen №${num}: ${s.title}. Prints are open.`;
+  const q = encodeURIComponent;
+  const mine = SHOP.sizes.filter(z => z.shape === (shape === 'wide' ? 'vertical' : shape));
+  const pick = mine.find(z => z.id === (shape === 'square' ? 'S40' : 'A3')) || mine[0];
+  const price = pick ? gbp(pick.prices.GBP) : '';
+  const ladder = mine.map(z => (z.shape === 'square' ? z.label.split(' ')[0] : z.id) + ' ' + gbp(z.prices.GBP)).join(' · ');
+  const note = shape === 'wide'
+    ? fitRule
+    : `${shape === 'square' ? 'Square print.' : 'Vertical print.'} ${ladder}. Delivery included.`;
+  return {
+    button: shape === 'wide' ? '' : `<button class="button plate-buy" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>`,
+    overlay: shape === 'wide' ? `<button type="button" class="fit-toggle" aria-expanded="false">Size rule</button><p class="fit-note">${fitRule}</p>` : '',
+    panel: `
+          <div class="shop">
+            <p class="section-note">${note}</p>
+            ${shape === 'wide' ? '<div class="shop-row" data-fits role="radiogroup" aria-label="Format"></div>' : ''}
+            <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
+            <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
+            <p class="shop-price" data-price>${price}</p>
+            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
+            <button class="button" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>
+            <p class="shop-status" data-status role="status"></p>
+            <div class="share">
+              <span>Send it on</span>
+              <a href="https://twitter.com/intent/tweet?text=${q(text)}&amp;url=${q(url)}">X</a>
+              <a href="https://t.me/share/url?url=${q(url)}&amp;text=${q(text)}">Telegram</a>
+              <a href="https://wa.me/?text=${q(text + ' ' + url)}">WhatsApp</a>
+              <button type="button" data-copy>Copy link</button>
+            </div>
+            <noscript><p>Email ${esc(SHOP.contact)} with №${esc(num)} and the size.</p></noscript>
+          </div>
+          <script type="application/json" id="shop-prices">${priceJson}</script>`,
+  };
+};
 
 const lexicon = {};
 const all = {};
@@ -129,8 +179,16 @@ for (const [n, id] of ids.entries()) {
     image: `${url}${s.image.file}`, width: `${s.image.width} px`, height: `${s.image.height} px`,
     artform: 'Digital image', description: s.reading[0],
     creator: { '@type': 'Organization', name: s.collection },
-    keywords: s.symbols.map(x => x.name.replace(/^The /, '')).join(', ')
+    keywords: s.symbols.map(x => x.name.replace(/^The /, '')).join(', '),
+    offers: {
+      '@type': 'Offer', priceCurrency: 'GBP', price: String(SHOP.sizes[0].prices.GBP),
+      availability: 'https://schema.org/InStock', url: url + '#print',
+    },
   };
+
+  const shape = fileShape(s.image.width, s.image.height);
+  const shop = shopPanel(s, id, url, shape);
+  const wideArt = shape === 'wide';
 
   const html = `<!doctype html>
 <html lang="en">
@@ -165,7 +223,7 @@ for (const [n, id] of ids.entries()) {
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
-      <span class="status"><span aria-hidden="true"></span> Specimen №${num}</span>
+      <a class="status" href="${R}prints/"><span aria-hidden="true"></span> Open for prints</a>
     </header>
 
     <main id="main" class="specimen">
@@ -177,14 +235,19 @@ ${(s.links || []).length ? `        <p class="description">Related: ${s.links.ma
 ` : ''}      </section>
 
       <section class="specimen-grid">
+        <div class="plate-col" id="print" data-shop data-shape="${shape}" data-id="${esc(id)}" data-num="${esc(num)}" data-title="${esc(s.title)}">
         <figure class="plate">
           <input type="checkbox" id="show-blocks" checked>
-          <div class="plate-img">
+          <div class="plate-img${wideArt ? ' is-wide' : ''}">
             <img src="${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" fetchpriority="high" alt="${esc(s.image.alt)}">
             ${hot}
+            ${shop.overlay || ''}
+            ${shop.button}
           </div>
           <figcaption><label for="show-blocks">Outline the building blocks</label><a class="text-link" href="${esc(s.image.file)}">Full size <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
+        ${shop.panel}
+        </div>
 
         <div class="reading">
           <h2>Reading</h2>
@@ -230,6 +293,7 @@ ${pager}    </main>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="${R}">The benchmark</a>
+        <a href="${R}prints/">Prints</a>
         <a href="${R}specimens/">All specimens</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
@@ -238,12 +302,13 @@ ${pager}    </main>
   </div>
   <script>
     // Pair each outline on the plate with its card: hovering either lights both.
-    for (const el of document.querySelectorAll('[data-id]')) {
+    for (const el of document.querySelectorAll('.hot[data-id], .block[data-id]')) {
       const pair = on => document.querySelectorAll('[data-id="' + el.dataset.id + '"]').forEach(n => n.classList.toggle('lit', on));
       el.addEventListener('mouseenter', () => pair(true));
       el.addEventListener('mouseleave', () => pair(false));
     }
   </script>
+  <script src="${R}shop/shop.js"></script>
 </body>
 </html>
 `;
@@ -296,7 +361,7 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
-      <span class="status"><span aria-hidden="true"></span> ${ids.length} specimens</span>
+      <a class="status" href="${R}prints/"><span aria-hidden="true"></span> Open for prints</a>
     </header>
     <main id="main" class="specimen">
       <section class="specimen-head">
@@ -321,6 +386,7 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="${R}">The benchmark</a>
+        <a href="${R}prints/">Prints</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
       </nav>
@@ -364,7 +430,7 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
-      <span class="status"><span aria-hidden="true"></span> ${satireIds.length} satirical works</span>
+      <a class="status" href="../prints/"><span aria-hidden="true"></span> Open for prints</a>
     </header>
     <main id="main" class="specimen">
       <section class="specimen-head">
@@ -383,6 +449,7 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="../">The benchmark</a>
+        <a href="../prints/">Prints</a>
         <a href="../specimens/">All specimens</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
       </nav>
@@ -392,6 +459,94 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
 </html>
 `);
 console.log(`satire/index.html  (${satireIds.length} satirical works)`);
+
+// The shop landing. One address for a social bio: /prints/
+const printsDir = join(root, 'prints');
+await mkdir(printsDir, { recursive: true });
+const from = gbp(SHOP.sizes[0].prices.GBP);
+const offer = 'Square 30×30 £15, 40×40 £25, 50×50 £40. Vertical A4 £15, A3 £25, A2 £40.';
+const printTile = id => {
+  const s = all[id];
+  const wide = fileShape(s.image.width, s.image.height) === 'wide';
+  return `
+        <li><a href="../specimens/${id}/#print">
+          <span class="tile-frame${wide ? ' is-wide' : ''}">
+            <img src="../specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
+            <span class="buy-pill">Buy</span>
+            ${wide ? '<span class="fit-hover">This piece does not comply with print-on-demand size regulation. You can still buy it. The artist rearranges it.</span>' : ''}
+          </span>
+          <span class="block-meta">№${label(id)} · ${wide ? 'size rule' : 'from ' + from}</span>
+          <strong>${esc(s.title)}</strong>
+        </a></li>`;
+};
+const shopUrl = `${SITE}/prints/`;
+const shopText = 'Art Benchmark prints are open.';
+const qq = encodeURIComponent;
+await writeFile(join(printsDir, 'index.html'), `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffbee">
+  <meta name="color-scheme" content="light">
+  <title>Prints are open | Art Benchmark</title>
+  <meta name="description" content="Prints of the Art Benchmark specimens. ${offer} Delivery included.">
+  <link rel="canonical" href="${shopUrl}">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Art Benchmark">
+  <meta property="og:url" content="${shopUrl}">
+  <meta property="og:title" content="Prints are open">
+  <meta property="og:description" content="${formatNote} ${offer}">
+  <meta property="og:image" content="${SITE}/specimens/${ids.at(-1)}/${all[ids.at(-1)].image.file}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prints are open">
+  <meta name="twitter:description" content="${formatNote} ${offer}">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../specimens/specimen.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Art Benchmark home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
+        <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
+      </a>
+      <a class="status" href="../prints/"><span aria-hidden="true"></span> Open for prints</a>
+    </header>
+    <main id="main" class="specimen">
+      <section class="specimen-head">
+        <p class="eyebrow">The shop · ${ids.length} works · delivery included</p>
+        <h1>Prints are open.</h1>
+        <p class="description">${formatNote} ${offer} Delivery included.</p>
+        <div class="share">
+          <span>Send the shop</span>
+          <a href="https://twitter.com/intent/tweet?text=${qq(shopText)}&amp;url=${qq(shopUrl)}">X</a>
+          <a href="https://t.me/share/url?url=${qq(shopUrl)}&amp;text=${qq(shopText)}">Telegram</a>
+          <a href="https://wa.me/?text=${qq(shopText + ' ' + shopUrl)}">WhatsApp</a>
+        </div>
+      </section>
+      <section aria-labelledby="prints-title">
+        <div class="figure-heading"><h2 id="prints-title">Buy a print</h2><span>newest first</span></div>
+        <ol class="tiles">${[...ids].reverse().map(printTile).join('')}
+        </ol>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
+      <nav aria-label="Find us elsewhere">
+        <a href="../">The benchmark</a>
+        <a href="../specimens/">All specimens</a>
+        <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
+`);
+console.log(`prints/index.html  (${ids.length} prints)`);
 
 // The homepage shows the specimens too, between the SPECIMENS markers in /index.html.
 const homePath = join(root, 'index.html');
@@ -408,3 +563,14 @@ await writeFile(join(dir, 'lexicon.json'), JSON.stringify({
   symbols: sorted
 }, null, 2) + '\n');
 console.log(`specimens/lexicon.json  (${Object.keys(sorted).length} symbols across ${ids.length} specimen${ids.length === 1 ? '' : 's'})`);
+
+const mapPath = join(root, 'sitemap.xml');
+const map = await readFile(mapPath, 'utf8');
+if (!map.includes('https://artbenchmark.org/prints/')) {
+  if (!map.includes('https://artbenchmark.org/satire/</loc>')) throw new Error('sitemap.xml: satire url missing');
+  await writeFile(mapPath, map.replace(
+    'https://artbenchmark.org/satire/</loc>',
+    'https://artbenchmark.org/prints/</loc></url><url><loc>https://artbenchmark.org/satire/</loc>',
+  ));
+  console.log('sitemap.xml  (added /prints/)');
+}
