@@ -20,14 +20,15 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--violet); outli
 .page { max-width: 1320px; margin: auto; padding: 0 56px; }
 .skip-link { position: absolute; z-index: 5; top: 12px; left: 12px; padding: 12px; background: var(--paper); transform: translateY(-200%); }
 .skip-link:focus { transform: translateY(0); }
-.site-header { min-height: 126px; display: flex; justify-content: space-between; align-items: center; gap: 20px; border-bottom: 1px solid var(--line); }
+.site-header { min-height: 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--line); }
 .wordmark { display: inline-flex; align-items: center; gap: 13px; text-decoration: none; font-size: 21px; font-weight: 700; letter-spacing: -.6px; }
 .brand-mark { width: 39px; height: 39px; fill: var(--violet); flex: none; }
 .wordmark-sub { display: block; font-size: 11px; font-weight: 400; letter-spacing: .5px; margin-top: 4px; }
 .status { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 10px 14px; font-size: 11px; white-space: nowrap; text-decoration: none; color: inherit; }
 .status > span { width: 6px; height: 6px; border-radius: 50%; background: var(--violet); }
 .main-layout { display: grid; grid-template-columns: 1.07fr 1fr; align-items: start; gap: clamp(35px, 6vw, 90px); padding: 64px 0 54px; }
-.intro { padding-top: 18px; }
+.intro { padding-top: 0; }
+.intro .description { color: var(--ink); max-width: 36ch; }
 .eyebrow { margin: 0 0 26px; max-width: 31ch; color: var(--violet); font-family: 'Courier New', monospace; font-size: 11px; font-weight: 700; line-height: 1.6; letter-spacing: .03em; }
 h1 { margin: 0; font-size: clamp(56px, 6.8vw, 91px); font-weight: 700; line-height: 1; letter-spacing: -.07em; }
 h1 em { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; color: var(--violet); letter-spacing: -.065em; }
@@ -92,7 +93,7 @@ summary > span { color: var(--violet); font-size: 19px; }
 @media (max-width: 1100px) {
   .page { padding: 0 32px; }
   .main-layout { gap: 38px; padding-top: 44px; }
-  .intro { padding-top: 6px; }
+  .intro { padding-top: 0; }
   .eyebrow { margin-bottom: 22px; }
   .placeholder-note { margin-top: 28px; }
   .site-footer { align-items: flex-start; }
@@ -100,7 +101,7 @@ summary > span { color: var(--violet); font-size: 19px; }
 }
 @media (max-width: 760px) {
   .page { max-width: 560px; padding: 0 24px; }
-  .site-header { min-height: 100px; gap: 12px; }
+  .site-header { min-height: 0; padding: 20px 0; gap: 12px; }
   .wordmark { font-size: 18px; gap: 9px; }
   .brand-mark { width: 31px; height: 31px; }
   .wordmark-sub { font-size: 10px; }
