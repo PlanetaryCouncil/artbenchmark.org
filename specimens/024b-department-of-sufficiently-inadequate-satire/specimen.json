@@ -284,6 +284,14 @@
    "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire.svg"
   },
   {
+   "label": "Horizontal logo (SVG)",
+   "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire-horizontal.svg"
+  },
+  {
+   "label": "Horizontal logo (PNG)",
+   "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire-horizontal.png"
+  },
+  {
    "label": "Small icon (SVG)",
    "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire-icon.svg"
   },
@@ -294,11 +302,19 @@
  ],
  "extras": [
   {
+   "heading": "The horizontal version",
+   "file": "department-of-sufficiently-inadequate-satire-horizontal.svg",
+   "width": 1098,
+   "height": 364,
+   "alt": "A horizontal logo: at the left the crest with jester's cap, laurels and a full pointed shield holding the flamingo and rabbit at chess; a vertical line; at the right in heavy black serif capitals on three lines: DEPARTMENT OF SUFFICIENTLY INADEQUATE SATIRE.",
+   "caption": "Crest on the left, name on the right, in the layout of №24: for letterheads, website headers and official correspondence. Arranged by the AI assessor from the artist's own shapes and lettering; the tip of the shield, which the plaque hides on the original, has been drawn in."
+  },
+  {
    "heading": "Fool's Mate, played out",
-   "file": "department-of-sufficiently-inadequate-satire-animated.svg",
-   "width": 1000,
-   "height": 1000,
-   "alt": "The same emblem, animated. On the chessboard the pink pawn moves to f3, a black pawn to e5, a pink pawn to g4, and the black queen slides to h4 for checkmate. The pink king falls over, then the game starts again.",
+   "file": "department-of-sufficiently-inadequate-satire-game.gif",
+   "width": 808,
+   "height": 680,
+   "alt": "An animated close-up of the emblem: the flamingo and the rabbit at the chessboard. The pink pawn moves to f3, a black pawn to e5, a pink pawn to g4, and the black queen slides to h4 for checkmate. The pink king falls over, then the game starts again.",
    "caption": "The position on the logo is a real one, so here is the game that leads to it: f3, e5, g4, queen to h4, mate. Then the king falls over, onto the flamingo's foot. The board and pieces are drawn by code; the rest is the artist's logo, traced into vectors by the AI assessor at the artist's request."
   },
   {
