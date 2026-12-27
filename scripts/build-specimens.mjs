@@ -318,8 +318,9 @@ ${pager}    </main>
 const R = '../'; // from specimens/ back to the site root
 const tile = (id, R) => {
   const s = all[id];
+  const cat = (s.sections || []).includes('satire') ? ' data-cat="satire"' : '';
   return `
-        <li><a href="${R}specimens/${id}/">
+        <li${cat}><a href="${R}specimens/${id}/">
           <img src="${R}specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
           <span class="block-meta">№${label(id)} · ${esc(s.declared)} · ${s.symbols.length} blocks</span>
           <strong>${esc(s.title)}</strong>
