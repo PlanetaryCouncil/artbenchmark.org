@@ -93,8 +93,9 @@ Vertical works sell as A4, A3 and A2. The ladder is £15 / £25 / £40,
 
 A wide work can still be bought. The buyer picks square or vertical, and
 the order waits for the artist to rearrange it. That file is not sent to
-the printer. A webp can be paid for and also waits. Gelato is drafted only
-for a vertical JPEG or PNG, and only as a draft.
+the printer. Each piece also has a `-print.jpg` at the same pixel size.
+That is the file the printer receives. Gelato is drafted only for a
+vertical print, and only as a draft.
 
 The pages stay on GitHub Pages. Cards are taken by the Worker at
 `api.artbenchmark.org` (`worker/`, `wrangler.jsonc`). A price sent by the

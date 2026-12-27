@@ -6,6 +6,7 @@
  "collection": "Marsita the Ultra & Planetary Council",
  "image": {
   "file": "specimen.jpg",
+  "print": "specimen-print.jpg",
   "width": 1670,
   "height": 942,
   "source_sha256": "b96ac72d1183bce1499b1e3256dd36c2162993823e0b27440c7d6c5928266cf0",

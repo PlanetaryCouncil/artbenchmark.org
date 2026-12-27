@@ -67,6 +67,12 @@ globalThis.fetch = async (url, init = {}) => {
       image: { file: 'specimen.webp', width: 1000, height: 1500 },
     }));
   }
+  if (u.endsWith('/specimens/055/specimen.json')) {
+    return new Response(JSON.stringify({
+      id: '055', title: 'Print jpeg',
+      image: { file: 'specimen.webp', print: 'specimen-print.jpg', width: 1000, height: 1500 },
+    }));
+  }
   if (u.includes('/specimens/999/')) return new Response('no', { status: 404 });
   if (u.startsWith('https://api.stripe.com/v1/checkout/sessions')) {
     if (init.method === 'POST') {
@@ -231,6 +237,26 @@ test('a vertical webp is payable and is not sent to Gelato', async () => {
   assert.equal(order.print.status, 'manual');
   assert.match(order.print.reason, /JPEG or PNG/);
   assert.equal(gelatoBody, null);
+});
+
+test('a print jpeg is what the printer receives', async () => {
+  const e = env();
+  gelatoBody = null;
+  const created = await (await post('/api/order', { id: '055', size: 'A3', currency: 'GBP' }, {}, e)).json();
+  const session = [...sessions.values()].at(-1);
+  session.payment_status = 'paid';
+  session.amount_total = 2500;
+  session.customer_details = { email: 'buyer@example.com', name: 'Ada Lovelace' };
+  session.shipping_details = { name: 'Ada Lovelace', address: { line1: '1 Road', city: 'London', postal_code: 'E1', country: 'GB' } };
+  const body = JSON.stringify({ type: 'checkout.session.completed', data: { object: { ...session, client_reference_id: created.ref } } });
+  const jobs = [];
+  const res = await post('/api/stripe/webhook', body, { 'stripe-signature': await sign(body), 'content-type': 'application/json' }, e, { waitUntil: p => jobs.push(p) });
+  assert.equal(res.status, 200);
+  await Promise.all(jobs);
+  const order = await e.ORDERS.get('order:' + created.ref, 'json');
+  assert.equal(order.imageUrl, 'https://artbenchmark.org/specimens/055/specimen-print.jpg');
+  assert.equal(order.print.status, 'draft');
+  assert.equal(gelatoBody.items[0].files[0].url, order.imageUrl);
 });
 
 test('a bad Stripe signature is refused', async () => {

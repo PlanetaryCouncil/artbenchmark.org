@@ -25,6 +25,7 @@ const REF_ABC = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 const REF_RE = /^AB-[2-9A-HJKMNP-Z]{6}$/;
 const ID_RE = /^\d{3,}[a-z]?(-[a-z0-9]+)*$/;
 const IMAGE_RE = /^[a-z0-9][a-z0-9_-]*\.(jpe?g|png|webp)$/i;
+const PRINT_RE = /^[a-z0-9][a-z0-9_-]*-print\.jpe?g$/i;
 const STATUSES = ['awaiting_payment', 'paid', 'printing', 'shipped', 'cancelled', 'refunded'];
 const MAX_BODY = 64 * 1024;
 const enc = new TextEncoder();
@@ -182,10 +183,11 @@ async function loadSpecimen(env, id) {
   const s = await res.json().catch(() => null);
   if (!s || s.id !== id || typeof s.title !== 'string' || !s.image || typeof s.image.file !== 'string') return null;
   if (!IMAGE_RE.test(s.image.file)) return null;
+  const printFile = typeof s.image.print === 'string' && PRINT_RE.test(s.image.print) ? s.image.print : null;
   return {
     id,
     title: s.title.slice(0, 140),
-    imageUrl: `${site}/specimens/${id}/${s.image.file}`,
+    imageUrl: `${site}/specimens/${id}/${printFile || s.image.file}`,
     width: s.image.width || null,
     height: s.image.height || null,
   };
