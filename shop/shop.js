@@ -48,7 +48,7 @@
     sizeId = size.id;
     const amount = sign(currency) + size.prices[currency];
     for (const el of root.querySelectorAll('[data-price]')) el.textContent = amount;
-    for (const b of root.querySelectorAll('[data-buy-label]')) b.textContent = 'Buy · ' + amount;
+    for (const b of root.querySelectorAll('[data-buy-label]')) b.textContent = 'Buy now · ' + amount;
     labelEl.textContent = size.label + (shop.shipping && shop.shipping.prices[currency] === 0 ? ' · delivery included' : '');
     for (const b of sizesEl.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', String(b.dataset.size === sizeId));
     for (const b of cursEl.querySelectorAll('[data-currency]')) b.setAttribute('aria-pressed', String(b.dataset.currency === currency));

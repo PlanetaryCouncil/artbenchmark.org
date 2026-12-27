@@ -47,7 +47,7 @@ const priceJson = JSON.stringify({
   contact: SHOP.contact,
   live: false,
 });
-// Print controls sit under the picture, on the same page as the piece.
+// Print controls sit beside the title, on the same page as the piece.
 const fitRule = 'This piece does not comply with print-on-demand size regulation. If you like it, you can still buy it. The artist will rearrange it to fit the format.';
 const shopPanel = (s, id, url, shape) => {
   const num = label(id);
@@ -56,22 +56,17 @@ const shopPanel = (s, id, url, shape) => {
   const mine = SHOP.sizes.filter(z => z.shape === (shape === 'wide' ? 'vertical' : shape));
   const pick = mine.find(z => z.id === (shape === 'square' ? 'S40' : 'A3')) || mine[0];
   const price = pick ? gbp(pick.prices.GBP) : '';
-  const ladder = mine.map(z => (z.shape === 'square' ? z.label.split(' ')[0] : z.id) + ' ' + gbp(z.prices.GBP)).join(' · ');
-  const note = shape === 'wide'
-    ? fitRule
-    : `${shape === 'square' ? 'Square print.' : 'Vertical print.'} ${ladder}. Delivery included.`;
   return {
     button: '',
     overlay: shape === 'wide' ? `<button type="button" class="fit-toggle" aria-expanded="false">Size rule</button><p class="fit-note">${fitRule}</p>` : '',
     panel: `
           <div class="shop">
-            <p class="section-note">${note}</p>
+            <button class="button buy-now" type="button" data-buy><span data-buy-label>Buy now · ${price}</span></button>
+            <p class="shop-price" data-price>${price}</p>
+            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
             ${shape === 'wide' ? '<div class="shop-row" data-fits role="radiogroup" aria-label="Format"></div>' : ''}
             <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
             <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
-            <p class="shop-price" data-price>${price}</p>
-            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
-            <button class="button" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>
             <p class="shop-status" data-status role="status"></p>
             <div class="share">
               <span>Send it on</span>
@@ -226,15 +221,15 @@ for (const [n, id] of ids.entries()) {
     </header>
 
     <main id="main" class="specimen">
-      <section class="specimen-head">
-        <p class="eyebrow">Specimen №${num} · declared ${esc(s.declared)} · ${esc(s.symbols.length)} building blocks${(s.sections || []).includes('satire') ? ' · <a href="../../satire/">Satire</a>' : ''}</p>
-        <h1>${esc(s.title)}</h1>
-        <p class="description">${esc(s.declaration)}</p>
-${(s.links || []).length ? `        <p class="description">Related: ${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} <span aria-hidden="true">↗</span></a>`).join(' · ')}</p>
-` : ''}      </section>
-
-      <section class="specimen-grid">
-        <div class="plate-col" id="print" data-shop data-shape="${shape}" data-id="${esc(id)}" data-num="${esc(num)}" data-title="${esc(s.title)}">
+      <section class="specimen-grid" id="print" data-shop data-shape="${shape}" data-id="${esc(id)}" data-num="${esc(num)}" data-title="${esc(s.title)}">
+        <div class="lead">
+          <p class="eyebrow">Specimen №${num} · declared ${esc(s.declared)} · ${esc(s.symbols.length)} building blocks${(s.sections || []).includes('satire') ? ' · <a href="../../satire/">Satire</a>' : ''}</p>
+          <h1>${esc(s.title)}</h1>
+        </div>
+        <div class="buy-slot">
+          ${shop.panel}
+        </div>
+        <div class="plate-col">
         <figure class="plate">
           <input type="checkbox" id="show-blocks" checked>
           <div class="plate-img${wideArt ? ' is-wide' : ''}">
@@ -245,8 +240,11 @@ ${(s.links || []).length ? `        <p class="description">Related: ${s.links.ma
           </div>
           <figcaption><label for="show-blocks">Outline the building blocks</label><a class="text-link" href="${esc(s.image.file)}">Full size <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
-        ${shop.panel}
         </div>
+        <div class="blurb">
+          <p class="description">${esc(s.declaration)}</p>
+${(s.links || []).length ? `          <p class="description">Related: ${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} <span aria-hidden="true">↗</span></a>`).join(' · ')}</p>
+` : ''}        </div>
 
         <div class="reading">
           <h2>Reading</h2>
