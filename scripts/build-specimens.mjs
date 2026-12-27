@@ -61,12 +61,19 @@ const shopPanel = (s, id, url, shape) => {
     overlay: shape === 'wide' ? `<button type="button" class="fit-toggle" aria-expanded="false">Size rule</button><p class="fit-note">${fitRule}</p>` : '',
     panel: `
           <div class="shop">
-            <button class="button buy-now" type="button" data-buy><span data-buy-label>Buy now · ${price}</span></button>
-            <p class="shop-price" data-price>${price}</p>
-            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
-            ${shape === 'wide' ? '<div class="shop-row" data-fits role="radiogroup" aria-label="Format"></div>' : ''}
-            <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
-            <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
+            <div class="shop-buy">
+              <div class="shop-figure">
+                <p class="shop-price" data-price>${price}</p>
+                <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
+              </div>
+              <button class="button buy-now" type="button" data-buy><span data-buy-label>Buy now</span></button>
+            </div>
+            <div class="shop-options">
+              ${shape === 'wide' ? '<div class="shop-row" data-fits role="radiogroup" aria-label="Format"></div>' : ''}
+              <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
+              <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
+            </div>
+            ${shape === 'wide' ? '<p class="shop-fit">The artist fits this piece to the sheet.</p>' : ''}
             <p class="shop-status" data-status role="status"></p>
             <div class="share">
               <span>Send it on</span>

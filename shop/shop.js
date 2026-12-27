@@ -2,13 +2,6 @@
 // If that server is quiet, the prices baked into the page stay, and the button says so.
 (function () {
   const SIGNS = { GBP: '£', EUR: '€', USD: '$' };
-  const MONEY = { GBP: 'Pounds', EUR: 'Euros', USD: 'Dollars' };
-  const PLACES = {
-    GB: 'the United Kingdom', US: 'the United States', CA: 'Canada', AU: 'Australia', NZ: 'New Zealand',
-    IE: 'Ireland', FR: 'France', DE: 'Germany', NL: 'the Netherlands', BE: 'Belgium', LU: 'Luxembourg',
-    AT: 'Austria', ES: 'Spain', PT: 'Portugal', IT: 'Italy', FI: 'Finland', GR: 'Greece',
-    PL: 'Poland', CZ: 'Czechia', DK: 'Denmark', SE: 'Sweden', NO: 'Norway',
-  };
   const STORE = 'artbenchmark-orders';
   const root = document.querySelector('[data-shop]');
   if (!root) return;
@@ -48,7 +41,7 @@
     sizeId = size.id;
     const amount = sign(currency) + size.prices[currency];
     for (const el of root.querySelectorAll('[data-price]')) el.textContent = amount;
-    for (const b of root.querySelectorAll('[data-buy-label]')) b.textContent = 'Buy now · ' + amount;
+    for (const b of root.querySelectorAll('[data-buy-label]')) b.textContent = 'Buy now';
     labelEl.textContent = size.label + (shop.shipping && shop.shipping.prices[currency] === 0 ? ' · delivery included' : '');
     for (const b of sizesEl.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', String(b.dataset.size === sizeId));
     for (const b of cursEl.querySelectorAll('[data-currency]')) b.setAttribute('aria-pressed', String(b.dataset.currency === currency));
@@ -63,6 +56,7 @@
       b.className = 'chip';
       b.dataset[attr] = item.id;
       b.textContent = item.text;
+      if (item.label) b.setAttribute('aria-label', item.label);
       b.setAttribute('aria-pressed', 'false');
       b.addEventListener('click', () => { on(item.id); paint(); });
       el.appendChild(b);
@@ -78,7 +72,7 @@
     });
     const list = offered();
     chips(sizesEl, list.map(s => ({ id: s.id, text: s.shape === 'square' ? s.label.replace(' cm', '') : s.id })), 'size', id => { sizeId = id; });
-    chips(cursEl, shop.currencies.map(c => ({ id: c, text: c })), 'currency', id => { currency = id; try { localStorage.setItem('artbenchmark-currency', id); } catch { /* ignore */ } });
+    chips(cursEl, shop.currencies.map(c => ({ id: c, text: SIGNS[c] || c, label: c })), 'currency', id => { currency = id; try { localStorage.setItem('artbenchmark-currency', id); } catch { /* ignore */ } });
     if (!list.some(s => s.id === sizeId)) sizeId = (list.find(s => s.id === 'S40' || s.id === 'A3') || list[0]).id;
     paint();
   }
@@ -161,11 +155,6 @@
     } catch { shop = { ...baked, live: false }; }
     if (shop.live == null) shop.live = false;
     draw();
-    const till = shop.live ? 'Card payment. Stripe takes the address.' : 'Prices are live. The card till is not on this address yet.';
-    const place = PLACES[shop.country] || '';
-    const located = place ? (MONEY[currency] || currency) + ' for ' + place + '. ' : '';
-    const fit = shape === 'wide' ? 'You pick the format. The artist rearranges the piece to fit. ' : '';
-    say(located + fit + till);
     showReturn();
   })();
 })();

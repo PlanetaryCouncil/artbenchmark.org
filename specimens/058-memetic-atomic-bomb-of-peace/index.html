@@ -43,12 +43,19 @@
         <div class="buy-slot">
           
           <div class="shop">
-            <button class="button buy-now" type="button" data-buy><span data-buy-label>Buy now · £25</span></button>
-            <p class="shop-price" data-price>£25</p>
-            <p class="shop-size-label" data-size-label>40×40 cm · delivery included</p>
+            <div class="shop-buy">
+              <div class="shop-figure">
+                <p class="shop-price" data-price>£25</p>
+                <p class="shop-size-label" data-size-label>40×40 cm · delivery included</p>
+              </div>
+              <button class="button buy-now" type="button" data-buy><span data-buy-label>Buy now</span></button>
+            </div>
+            <div class="shop-options">
+              
+              <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
+              <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
+            </div>
             
-            <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
-            <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
             <p class="shop-status" data-status role="status"></p>
             <div class="share">
               <span>Send it on</span>
