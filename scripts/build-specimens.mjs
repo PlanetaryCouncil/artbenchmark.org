@@ -47,12 +47,11 @@ const priceJson = JSON.stringify({
   contact: SHOP.contact,
   live: false,
 });
-// Buy sits on the picture. Square files sell square. Vertical files sell vertical.
-const formatNote = 'Prints are square or vertical. A piece that does not fit can still be bought. The artist rearranges it.';
+// Print controls sit under the picture, on the same page as the piece.
 const fitRule = 'This piece does not comply with print-on-demand size regulation. If you like it, you can still buy it. The artist will rearrange it to fit the format.';
 const shopPanel = (s, id, url, shape) => {
   const num = label(id);
-  const text = `Specimen №${num}: ${s.title}. Prints are open.`;
+  const text = `Specimen №${num}: ${s.title}`;
   const q = encodeURIComponent;
   const mine = SHOP.sizes.filter(z => z.shape === (shape === 'wide' ? 'vertical' : shape));
   const pick = mine.find(z => z.id === (shape === 'square' ? 'S40' : 'A3')) || mine[0];
@@ -62,20 +61,18 @@ const shopPanel = (s, id, url, shape) => {
     ? fitRule
     : `${shape === 'square' ? 'Square print.' : 'Vertical print.'} ${ladder}. Delivery included.`;
   return {
-    button: shape === 'wide' ? '' : `<button class="button plate-buy" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>`,
+    button: '',
     overlay: shape === 'wide' ? `<button type="button" class="fit-toggle" aria-expanded="false">Size rule</button><p class="fit-note">${fitRule}</p>` : '',
     panel: `
-          <div class="shop-bar">
+          <div class="shop">
+            <p class="section-note">${note}</p>
             ${shape === 'wide' ? '<div class="shop-row" data-fits role="radiogroup" aria-label="Format"></div>' : ''}
             <div class="shop-row" data-sizes role="radiogroup" aria-label="Size"></div>
             <div class="shop-row" data-currencies role="radiogroup" aria-label="Currency"></div>
             <p class="shop-price" data-price>${price}</p>
+            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
             <button class="button" type="button" data-buy><span data-buy-label>Buy · ${price}</span></button>
             <p class="shop-status" data-status role="status"></p>
-          </div>
-          <div class="shop">
-            <p class="section-note">${note}</p>
-            <p class="shop-size-label" data-size-label>${esc(pick.label)} · delivery included</p>
             <div class="share">
               <span>Send it on</span>
               <a href="https://twitter.com/intent/tweet?text=${q(text)}&amp;url=${q(url)}">X</a>
@@ -225,7 +222,7 @@ for (const [n, id] of ids.entries()) {
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
-      <a class="status" href="${R}prints/"><span aria-hidden="true"></span> Open for prints</a>
+      <span class="status"><span aria-hidden="true"></span> Specimen №${num}</span>
     </header>
 
     <main id="main" class="specimen">
@@ -295,7 +292,6 @@ ${pager}    </main>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="${R}">The benchmark</a>
-        <a href="${R}prints/">Prints</a>
         <a href="${R}specimens/">All specimens</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
@@ -363,7 +359,7 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
-      <a class="status" href="${R}prints/"><span aria-hidden="true"></span> Open for prints</a>
+      <span class="status"><span aria-hidden="true"></span> ${ids.length} specimens</span>
     </header>
     <main id="main" class="specimen">
       <section class="specimen-head">
@@ -388,7 +384,6 @@ await writeFile(join(dir, 'index.html'), `<!doctype html>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="${R}">The benchmark</a>
-        <a href="${R}prints/">Prints</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
         <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
       </nav>
@@ -432,7 +427,7 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
         <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
       </a>
-      <a class="status" href="../prints/"><span aria-hidden="true"></span> Open for prints</a>
+      <span class="status"><span aria-hidden="true"></span> ${satireIds.length} satirical works</span>
     </header>
     <main id="main" class="specimen">
       <section class="specimen-head">
@@ -451,7 +446,6 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
       <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
       <nav aria-label="Find us elsewhere">
         <a href="../">The benchmark</a>
-        <a href="../prints/">Prints</a>
         <a href="../specimens/">All specimens</a>
         <a href="https://planetarycouncil.org/" target="_blank" rel="noopener noreferrer">Planetary Council <span aria-hidden="true">↗</span></a>
       </nav>
@@ -461,94 +455,6 @@ await writeFile(join(satireDir, 'index.html'), `<!doctype html>
 </html>
 `);
 console.log(`satire/index.html  (${satireIds.length} satirical works)`);
-
-// The shop landing. One address for a social bio: /prints/
-const printsDir = join(root, 'prints');
-await mkdir(printsDir, { recursive: true });
-const from = gbp(SHOP.sizes[0].prices.GBP);
-const offer = 'Square 30×30 £15, 40×40 £25, 50×50 £40. Vertical A4 £15, A3 £25, A2 £40.';
-const printTile = id => {
-  const s = all[id];
-  const wide = fileShape(s.image.width, s.image.height) === 'wide';
-  return `
-        <li><a href="../specimens/${id}/#print">
-          <span class="tile-frame${wide ? ' is-wide' : ''}">
-            <img src="../specimens/${id}/${esc(s.image.file)}" width="${s.image.width}" height="${s.image.height}" alt="${esc(s.image.alt)}" loading="lazy">
-            <span class="buy-pill">Buy</span>
-            ${wide ? '<span class="fit-hover">This piece does not comply with print-on-demand size regulation. You can still buy it. The artist rearranges it.</span>' : ''}
-          </span>
-          <span class="block-meta">№${label(id)} · ${wide ? 'size rule' : 'from ' + from}</span>
-          <strong>${esc(s.title)}</strong>
-        </a></li>`;
-};
-const shopUrl = `${SITE}/prints/`;
-const shopText = 'Art Benchmark prints are open.';
-const qq = encodeURIComponent;
-await writeFile(join(printsDir, 'index.html'), `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffbee">
-  <meta name="color-scheme" content="light">
-  <title>Prints are open | Art Benchmark</title>
-  <meta name="description" content="Prints of the Art Benchmark specimens. ${offer} Delivery included.">
-  <link rel="canonical" href="${shopUrl}">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="../favicon.ico" sizes="32x32">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Art Benchmark">
-  <meta property="og:url" content="${shopUrl}">
-  <meta property="og:title" content="Prints are open">
-  <meta property="og:description" content="${formatNote} ${offer}">
-  <meta property="og:image" content="${SITE}/specimens/${ids.at(-1)}/${all[ids.at(-1)].image.file}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Prints are open">
-  <meta name="twitter:description" content="${formatNote} ${offer}">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../specimens/specimen.css">
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="page">
-    <header class="site-header">
-      <a class="wordmark" href="../" aria-label="Art Benchmark home">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 4.6 11.4L36 4l-7.4 11.4L40 20l-11.4 4.6L36 36l-11.4-7.4L20 40l-4.6-11.4L4 36l7.4-11.4L0 20l11.4-4.6L4 4l11.4 7.4Z"/></svg>
-        <span>Art Benchmark<span class="wordmark-sub">An open question.</span></span>
-      </a>
-      <a class="status" href="../prints/"><span aria-hidden="true"></span> Open for prints</a>
-    </header>
-    <main id="main" class="specimen">
-      <section class="specimen-head">
-        <p class="eyebrow">The shop · ${ids.length} works · delivery included</p>
-        <h1>Prints are open.</h1>
-        <p class="description">${formatNote} ${offer} Delivery included.</p>
-        <div class="share">
-          <span>Send the shop</span>
-          <a href="https://twitter.com/intent/tweet?text=${qq(shopText)}&amp;url=${qq(shopUrl)}">X</a>
-          <a href="https://t.me/share/url?url=${qq(shopUrl)}&amp;text=${qq(shopText)}">Telegram</a>
-          <a href="https://wa.me/?text=${qq(shopText + ' ' + shopUrl)}">WhatsApp</a>
-        </div>
-      </section>
-      <section aria-labelledby="prints-title">
-        <div class="figure-heading"><h2 id="prints-title">Buy a print</h2><span>newest first</span></div>
-        <ol class="tiles">${[...ids].reverse().map(printTile).join('')}
-        </ol>
-      </section>
-    </main>
-    <footer class="site-footer">
-      <p>A question from<br><strong>Marsita the Ultra &amp; Planetary Council.</strong></p>
-      <nav aria-label="Find us elsewhere">
-        <a href="../">The benchmark</a>
-        <a href="../specimens/">All specimens</a>
-        <a href="https://t.me/PlanetaryCouncil" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-      </nav>
-    </footer>
-  </div>
-</body>
-</html>
-`);
-console.log(`prints/index.html  (${ids.length} prints)`);
 
 // The homepage shows the specimens too, between the SPECIMENS markers in /index.html.
 const homePath = join(root, 'index.html');
@@ -568,11 +474,8 @@ console.log(`specimens/lexicon.json  (${Object.keys(sorted).length} symbols acro
 
 const mapPath = join(root, 'sitemap.xml');
 const map = await readFile(mapPath, 'utf8');
-if (!map.includes('https://artbenchmark.org/prints/')) {
-  if (!map.includes('https://artbenchmark.org/satire/</loc>')) throw new Error('sitemap.xml: satire url missing');
-  await writeFile(mapPath, map.replace(
-    'https://artbenchmark.org/satire/</loc>',
-    'https://artbenchmark.org/prints/</loc></url><url><loc>https://artbenchmark.org/satire/</loc>',
-  ));
-  console.log('sitemap.xml  (added /prints/)');
+const printsLoc = '<url><loc>https://artbenchmark.org/prints/</loc></url>';
+if (map.includes(printsLoc)) {
+  await writeFile(mapPath, map.replace(printsLoc, ''));
+  console.log('sitemap.xml  (removed /prints/)');
 }

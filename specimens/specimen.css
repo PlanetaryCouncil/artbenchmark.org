@@ -10,12 +10,10 @@
 .plate input { position: absolute; opacity: 0; pointer-events: none; }
 .plate-col { display: grid; gap: 14px; min-width: 0; align-content: start; }
 .plate-img { position: relative; line-height: 0; overflow-x: clip; overflow-y: visible; }
-.plate-buy { position: absolute; z-index: 6; top: 12px; left: 12px; box-shadow: 0 8px 24px rgba(20, 18, 26, .28); }
 .fit-toggle { position: absolute; z-index: 6; right: 10px; bottom: 10px; border: 0; border-radius: 4px; background: var(--yellow); color: var(--ink); font: 700 12px/1 Arial, Helvetica, sans-serif; padding: 10px 12px; cursor: pointer; }
 .fit-note { position: absolute; inset: 0; z-index: 5; margin: 0; display: grid; align-content: end; padding: 16px 16px 52px; background: rgba(20, 18, 26, .84); color: var(--paper); font-size: 15px; line-height: 1.45; opacity: 0; transition: opacity .15s; pointer-events: none; }
 .plate-img:hover .fit-note, .plate-img.is-open .fit-note { opacity: 1; }
 .plate-img.is-wide { line-height: normal; }
-.plate-img.is-wide .plate-buy { position: static; display: flex; width: 100%; margin-top: 10px; box-shadow: none; }
 .hot-r span { left: auto; right: 0; }
 .plate-img img { width: 100%; height: auto; border-radius: 2px; }
 .hot { position: absolute; display: block; border-radius: 3px; text-decoration: none; transition: box-shadow .15s, background .15s; }
@@ -82,25 +80,12 @@
 .tiles a:hover img { opacity: .85; }
 .tiles strong { font-size: 18px; line-height: 1.25; letter-spacing: -.3px; }
 .tiles a:hover strong { color: var(--violet); }
-.tile-frame { position: relative; display: block; line-height: 0; }
-.buy-pill { position: absolute; z-index: 2; left: 10px; top: 10px; background: var(--violet); color: #fff; font: 700 13px/1 Arial, Helvetica, sans-serif; padding: 12px 14px; border-radius: 4px; }
-.fit-hover { position: absolute; inset: 0; z-index: 1; display: grid; align-content: end; padding: 10px; background: rgba(20, 18, 26, .86); color: var(--paper); font: 700 12px/1.35 Arial, Helvetica, sans-serif; opacity: 0; transition: opacity .15s; }
-.tile-frame:hover .fit-hover, .tile-frame:focus-within .fit-hover { opacity: 1; }
-.tile-frame.is-wide .buy-pill { position: static; display: inline-block; margin-top: 8px; }
-.tiles a:hover .buy-pill { background: #4d268d; }
 .tile-score { font-size: 12px; color: var(--muted); }
 .tile-score b { margin: 0 6px 0 8px; color: var(--ink); }
 .recurring { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .recurring a { display: flex; gap: 12px; align-items: center; text-decoration: none; font-size: 14px; font-weight: 700; }
 .recurring img { width: 56px; height: 56px; object-fit: contain; border-radius: 2px; background: #14121a; }
 .recurring em { display: block; font: 400 10px/1.6 'Courier New', monospace; color: var(--violet); font-style: normal; }
-a.status { text-decoration: none; color: inherit; }
-a.status:hover { border-color: var(--ink); }
-.shop-bar { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--paper); border-top: 2px solid var(--ink); }
-.shop-bar .shop-price { margin: 0; font-size: 22px; }
-.shop-bar .button { margin-left: auto; }
-.shop-bar .shop-status { flex: 1 1 100%; margin: 0; }
-.page:has(.shop-bar) { padding-bottom: 128px; }
 .shop { display: grid; gap: 10px; margin: 0; max-width: 560px; }
 .shop-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { font: 700 12px/1 Arial, Helvetica, sans-serif; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 4px; padding: 10px 12px; cursor: pointer; }

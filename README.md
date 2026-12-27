@@ -87,7 +87,7 @@ HTML. Specimens are not in `WORKS`, so they are not broadcast by the syndicator.
 
 ## Prints
 
-`/prints/` is the shop. Square works sell as 30×30, 40×40 and 50×50 cm.
+The print controls sit on the specimen. Square works sell as 30×30, 40×40 and 50×50 cm.
 Vertical works sell as A4, A3 and A2. The ladder is £15 / £25 / £40,
 €18 / €30 / €48, $20 / $32 / $52. Delivery is included.
 
