@@ -215,7 +215,7 @@
   "The cleanest graphic work in the collection. One colour, flat shapes and strong outlines: it would work as a stamp, a sticker, a T-shirt or a badge.",
   "The chess position is exactly right, piece by piece. A hidden joke that holds up when someone checks it is rare.",
   "Pink is used only for the flamingo and its pieces, so the eye finds the loser at once.",
-  "At small sizes the board becomes noise and the best joke disappears. A simplified version for icons, with just the cap and the two heads, would help."
+  "At small sizes the board becomes noise and the best joke disappears. The small icon below keeps just the cap and the two players."
  ],
  "benchmark": {
   "scale": "provisional v.01",
@@ -269,7 +269,7 @@
   ],
   "overall": 8,
   "overall_label": "Great",
-  "to_reach_next": "To reach 9: make a small-size version that keeps the joke, and put the department to work: a stamp, a certificate, an official letter of inadequacy."
+  "to_reach_next": "To reach 9: put the department to work: a stamp, a certificate, an official letter of inadequacy."
  },
  "sections": [
   "satire"
@@ -278,6 +278,36 @@
   {
    "label": "The first logo, №24, Department of Public Information and Inadequate Satire",
    "url": "https://artbenchmark.org/specimens/024/"
+  },
+  {
+   "label": "Vector logo (SVG)",
+   "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire.svg"
+  },
+  {
+   "label": "Small icon (SVG)",
+   "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire-icon.svg"
+  },
+  {
+   "label": "Animated logo (SVG)",
+   "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/department-of-sufficiently-inadequate-satire-animated.svg"
+  }
+ ],
+ "extras": [
+  {
+   "heading": "Fool's Mate, played out",
+   "file": "department-of-sufficiently-inadequate-satire-animated.svg",
+   "width": 1000,
+   "height": 1000,
+   "alt": "The same emblem, animated. On the chessboard the pink pawn moves to f3, a black pawn to e5, a pink pawn to g4, and the black queen slides to h4 for checkmate. The pink king falls over, then the game starts again.",
+   "caption": "The position on the logo is a real one, so here is the game that leads to it: f3, e5, g4, queen to h4, mate. Then the king falls over, onto the flamingo's foot. The board and pieces are drawn by code; the rest is the artist's logo, traced into vectors by the AI assessor at the artist's request."
+  },
+  {
+   "heading": "The small icon",
+   "file": "department-of-sufficiently-inadequate-satire-icon.svg",
+   "width": 680,
+   "height": 750,
+   "alt": "A simplified emblem: a thick black shield under a jester's cap, with the pink flamingo and the white rabbit face to face and no chessboard.",
+   "caption": "For stickers, stamps and browser tabs, where the full logo is too detailed. Made from the same shapes, without the board."
   }
  ]
 }
