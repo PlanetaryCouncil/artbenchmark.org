@@ -1,0 +1,402 @@
+{
+ "id": "060-memes-write-itself-cut-welfare-increase-military",
+ "title": "Memes Write Itself: Cut Welfare, Increase Military",
+ "declared": "2026-12-28",
+ "declaration": "Specimen №60. Satire. A pink flamingo with a pig's snout, in sunglasses and pearls, speaks from a podium in front of Westminster: CUT WELFARE, INCREASE MILITARY. The artist had suggested more military spending as a joke, as the most ridiculous answer to climate change they could think of. Then someone took it seriously, because cutting welfare to fund defence is a real proposal from a real party. The clipping on the right is the proof. Issued by the MINISTRY OF MEMES AND BETTER PROPAGANDA.",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "image": {
+  "file": "memes-write-itself-cut-welfare-increase-military.webp",
+  "print": "memes-write-itself-cut-welfare-increase-military-print.jpg",
+  "width": 1024,
+  "height": 1536,
+  "source_sha256": "91163e4365f51082fc703ce34f5d3d3a83adfac058704c338e8d4cdc43450cf7",
+  "source_format": "webp",
+  "alt": "A tall satirical poster in violet and magenta with an ornate frame. At a podium with four microphones stands a pink flamingo with a pig's snout and ears, aviator sunglasses, a pearl necklace and a navy jacket with a Union Jack pin, one finger raised. Its speech bubble says CUT WELFARE, INCREASE MILITARY. On the podium: MEMES WRITE ITSELF. A torn note on the right reads: This morning Kemi Badenoch delivered a speech calling on the government to cut welfare to fund defence, 15 JUN 2026. Around it are Big Ben, a British flag, three fighter jets, a warship and a tank. In the top corners are round portraits of the Joker and a Guy Fawkes mask, with a crowned pig crest between them. At the lower left are a Joker playing card and a white rabbit in sunglasses holding a pocket watch; at the lower right, Queen Elizabeth II with magenta laser eyes. At the bottom, under a pig crest: MINISTRY OF MEMES AND BETTER PROPAGANDA."
+ },
+ "provenance": "Shared by the artist on 2026-12-28, with the address slug. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "memes write itself",
+  "cut welfare, increase military",
+  "post-satire",
+  "GRUBA-3",
+  "Department of Sufficiently Inadequate Satire"
+ ],
+ "symbols": [
+  {
+   "id": "flamingo-politician",
+   "name": "The flamingo at the podium",
+   "family": "figure",
+   "box": [
+    19.0,
+    14.3,
+    64.2,
+    42.3
+   ],
+   "reads": "A pink flamingo with a pig's snout and ears, in aviator sunglasses, pearls, a navy jacket and a Union Jack pin, one finger raised.",
+   "role": "The speaker: the collection's joke animal, now holding office."
+  },
+  {
+   "id": "speech-bubble",
+   "name": "The policy",
+   "family": "speech",
+   "box": [
+    8.6,
+    6.8,
+    39.8,
+    25.9
+   ],
+   "reads": "CUT WELFARE, INCREASE MILITARY, with INCREASE in magenta.",
+   "role": "The line the artist first said as a joke."
+  },
+  {
+   "id": "the-clipping",
+   "name": "The clipping",
+   "family": "document",
+   "box": [
+    72.3,
+    23.8,
+    24.4,
+    24.1
+   ],
+   "reads": "A torn note: “This morning Kemi Badenoch delivered a speech calling on the government to cut welfare to fund defence.” 15 JUN 2026.",
+   "role": "The evidence. The one thing in the picture that isn't made up."
+  },
+  {
+   "id": "the-title",
+   "name": "Memes write itself",
+   "family": "inscription",
+   "box": [
+    25.0,
+    60.5,
+    50.2,
+    18.1
+   ],
+   "reads": "MEMES in white brush strokes, WRITE ITSELF in magenta, underlined twice.",
+   "role": "The verdict on the front of the podium."
+  },
+  {
+   "id": "joker-card",
+   "name": "The Joker card",
+   "family": "object",
+   "box": [
+    1.6,
+    60.9,
+    22.1,
+    20.3
+   ],
+   "reads": "THIS IS JOKER CARD. YOU CAN PLAY IT ANYTIME AND WIN (OR LOSE) ANY DEBATE.",
+   "role": "A wild card for arguments, valid for either result."
+  },
+  {
+   "id": "joker-portrait",
+   "name": "The Joker",
+   "family": "face",
+   "box": [
+    2.5,
+    0.9,
+    14.6,
+    9.8
+   ],
+   "reads": "A green-haired, white-faced Joker in a round frame.",
+   "role": "The one who laughs at the system."
+  },
+  {
+   "id": "fawkes-mask",
+   "name": "The Fawkes mask",
+   "family": "face",
+   "box": [
+    83.0,
+    0.9,
+    15.2,
+    9.8
+   ],
+   "reads": "A smiling Guy Fawkes mask in the opposite round frame.",
+   "role": "The one who wants to blow up Parliament."
+  },
+  {
+   "id": "pig-crest",
+   "name": "The pig crest",
+   "family": "emblem",
+   "box": [
+    38.9,
+    77.1,
+    22.3,
+    11.6
+   ],
+   "reads": "A pink pig's head inside a laurel wreath.",
+   "role": "The seal of the ministry. A crowned copy hangs at the top of the frame."
+  },
+  {
+   "id": "ministry-name",
+   "name": "Ministry of Memes",
+   "family": "inscription",
+   "box": [
+    22.9,
+    86.8,
+    53.3,
+    9.8
+   ],
+   "reads": "MINISTRY OF MEMES AND BETTER PROPAGANDA.",
+   "role": "A new office in the collection's satirical government."
+  },
+  {
+   "id": "white-rabbit",
+   "name": "The white rabbit",
+   "family": "guide",
+   "box": [
+    1.2,
+    78.6,
+    25.4,
+    21.4
+   ],
+   "reads": "A white rabbit in gold-rimmed sunglasses, a cravat and a dark red coat, holding up a pocket watch.",
+   "role": "The guide, checking how late it is."
+  },
+  {
+   "id": "the-queen",
+   "name": "The Queen with laser eyes",
+   "family": "figure",
+   "box": [
+    73.4,
+    74.7,
+    24.4,
+    25.3
+   ],
+   "reads": "Queen Elizabeth II in a diamond tiara and blue sash, magenta beams coming out of her eyes.",
+   "role": "The old order, not amused, in the language of memes."
+  },
+  {
+   "id": "fighter-jets",
+   "name": "The jets",
+   "family": "machine",
+   "box": [
+    64.9,
+    5.1,
+    26.9,
+    15.5
+   ],
+   "reads": "Three fighter jets climbing on magenta trails.",
+   "role": "Where the money goes, in the air."
+  },
+  {
+   "id": "warship-and-tank",
+   "name": "The warship and the tank",
+   "family": "machine",
+   "box": [
+    76.8,
+    43.6,
+    23.0,
+    32.4
+   ],
+   "reads": "A grey warship behind a tank with a Union Jack on its front.",
+   "role": "Where the money goes, at sea and on land."
+  },
+  {
+   "id": "big-ben",
+   "name": "Big Ben",
+   "family": "architecture",
+   "box": [
+    3.7,
+    28.4,
+    13.7,
+    25.7
+   ],
+   "reads": "The clock tower at Westminster against a violet sunset.",
+   "role": "The address of the joke."
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#1B1030",
+   "name": "Ministry night",
+   "where": "the frame, the podium and the sky"
+  },
+  {
+   "hex": "#E8608A",
+   "name": "Flamingo pink",
+   "where": "the speaker"
+  },
+  {
+   "hex": "#B8328A",
+   "name": "Propaganda magenta",
+   "where": "INCREASE, WRITE ITSELF, the trails and the lasers"
+  },
+  {
+   "hex": "#E4DAD0",
+   "name": "Newsprint",
+   "where": "the bubble, the clipping and the card"
+  },
+  {
+   "hex": "#1E2A55",
+   "name": "Party navy",
+   "where": "the jacket and the lettering"
+  }
+ ],
+ "relations": [
+  {
+   "type": "is-proved-by",
+   "from": "speech-bubble",
+   "to": "the-clipping",
+   "note": "The bubble is the joke and the clipping is the news. They say the same thing."
+  },
+  {
+   "type": "concludes",
+   "from": "the-title",
+   "to": "the-clipping",
+   "note": "If the news supplies the punchline, the memes write themselves. Or itself."
+  },
+  {
+   "type": "pays-for",
+   "from": "speech-bubble",
+   "to": [
+    "fighter-jets",
+    "warship-and-tank"
+   ],
+   "note": "The second half of the sentence, already delivered."
+  },
+  {
+   "type": "faces",
+   "from": "joker-portrait",
+   "to": "fawkes-mask",
+   "note": "Two famous masks in opposite corners: one laughs at order, the other plots against it."
+  },
+  {
+   "type": "repeats",
+   "from": "joker-card",
+   "to": "joker-portrait",
+   "note": "The same figure twice, once as a villain and once as a card anyone can play."
+  },
+  {
+   "type": "certifies",
+   "from": "pig-crest",
+   "to": "ministry-name",
+   "note": "Every ministry needs a seal."
+  },
+  {
+   "type": "is-sister-office-of",
+   "from": "ministry-name",
+   "to": [
+    "024b/the-name",
+    "024/the-name"
+   ],
+   "note": "The Department of Sufficiently Inadequate Satire now has a ministry next door. This is the case it was founded for."
+  },
+  {
+   "type": "promotes",
+   "from": "flamingo-politician",
+   "to": [
+    "024b/the-flamingo",
+    "035/flamingo-judge",
+    "036/flamingo-inspector"
+   ],
+   "note": "Judge, inspector, chess loser: the flamingo has reached Parliament."
+  },
+  {
+   "type": "rides-on-from",
+   "from": "flamingo-politician",
+   "to": "052/satire-rider",
+   "note": "In №52 Satire rode in last, through the ruins. Here it has a podium."
+  },
+  {
+   "type": "campaigns-against",
+   "from": "flamingo-politician",
+   "to": "025/rabbit-speaker",
+   "note": "№25 put a rabbit at a podium with a dove on it. This podium has a pig."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "001/white-rabbit",
+    "050/white-rabbit"
+   ],
+   "note": "The guide is back, with a watch, and has stopped being surprised."
+  }
+ ],
+ "reading": [
+  "The joke came first. Asked for a solution to climate change, the artist answered: increase the military. It was meant to be so ridiculous that nobody could mistake it for a proposal. Somebody did, because it sounded like something a party was really saying.",
+  "And it was. On 15 June 2026 Kemi Badenoch, the leader of the UK Conservative Party, gave a speech calling on the government to cut welfare to fund defence. The clipping on the right is the first sentence of the party's own announcement. The same speech gets even closer to the joke: “We have promised to reallocate money from Ed Miliband's net zero projects to create a Sovereign Defence Fund of up to £50 billion.” The speech didn't claim this would solve climate change. That part is still the artist's own. But moving climate money into the military was there, in earnest.",
+  "So the picture gives the line to a flamingo, the collection's animal of satire, and adds a pig's snout, pearls and a finger in the air. The creature is absurd. Its sentence is a fair summary of a policy. That gap is the whole work: MEMES WRITE ITSELF.",
+  "The artist has a word for this: GRUBA, for a situation that is grotesque, ridiculous, unhinged, bizarre and absurd all at once. Level 3 is defined as “everyone sees it, naming it changes nothing, and reality does not compute”. This is a level 3 picture. Satire works by exaggerating, and here nothing was left to exaggerate.",
+  "The policy has serious supporters, who argue that Britain is under-defended and that the money has to come from somewhere. The work doesn't argue with them line by line. It asks what it means that the sentence could pass for a joke.",
+  "Then there is the Joker card: play it anytime and win, or lose, any debate. It is the most honest object in the room. When a joke and a policy sound the same, laughing can win the argument or lose it, and you find out afterwards."
+ ],
+ "critique": [
+  "Putting the source inside the picture is the best decision here. Without the dated clipping it is a cartoon. With it, it is evidence.",
+  "The flamingo is unforgettable, and the hierarchy is right: face, bubble, title, clipping.",
+  "“Memes write itself” is ungrammatical and better for it. It sounds like a meme that did write itself.",
+  "It is crowded. The Joker appears twice, the pig three times, and the Queen, the rabbit and the Fawkes mask all want a line. Most of them could leave and the joke would land harder.",
+  "The climate half of the story, which is where the joke began, isn't in the picture. One more clipping, the line about net zero money, would have told it."
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Shows the moment a joke and a policy become the same sentence."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "One line and one clipping do it. Then a dozen other things join in."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A laugh, then the date on the note."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "Welfare or weapons, and who decides? It starts by itself."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "What would you have to say today to be sure people knew you were joking?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "You will check the news before calling something absurd."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Jets, lasers, a tank and a shouting flamingo."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 6,
+    "why": "To read the speech, and perhaps to answer it."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Both. Rich violet and magenta around a very unsettling beak."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: simplify. Keep the flamingo, the sentence and the clipping, and let the silence around them do the rest."
+ },
+ "sections": [
+  "satire"
+ ],
+ "links": [
+  {
+   "label": "GRUBA-3, defined at Wordshaping",
+   "url": "https://wordshaping.org/gruba/#gruba-3"
+  },
+  {
+   "label": "The speech, 15 June 2026 (Conservative Party)",
+   "url": "https://www.conservatives.com/news/kemi-calls-for-defence-spending-increase"
+  },
+  {
+   "label": "Why there is a Department of Sufficiently Inadequate Satire, №24B",
+   "url": "https://artbenchmark.org/specimens/024b-department-of-sufficiently-inadequate-satire/"
+  }
+ ]
+}
