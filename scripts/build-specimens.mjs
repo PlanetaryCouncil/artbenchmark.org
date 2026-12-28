@@ -51,8 +51,6 @@ const priceJson = JSON.stringify({
 const fitRule = 'This piece does not comply with print-on-demand size regulation. If you like it, you can still buy it. The artist will rearrange it to fit the format.';
 const shopPanel = (s, id, url, shape) => {
   const num = label(id);
-  const text = `Specimen №${num}: ${s.title}`;
-  const q = encodeURIComponent;
   const mine = SHOP.sizes.filter(z => z.shape === (shape === 'wide' ? 'vertical' : shape));
   const pick = mine.find(z => z.id === (shape === 'square' ? 'S40' : 'A3')) || mine[0];
   const price = pick ? gbp(pick.prices.GBP) : '';
@@ -75,13 +73,6 @@ const shopPanel = (s, id, url, shape) => {
             </div>
             ${shape === 'wide' ? '<p class="shop-fit">The artist fits this piece to the sheet.</p>' : ''}
             <p class="shop-status" data-status role="status"></p>
-            <div class="share">
-              <span>Send it on</span>
-              <a href="https://twitter.com/intent/tweet?text=${q(text)}&amp;url=${q(url)}">X</a>
-              <a href="https://t.me/share/url?url=${q(url)}&amp;text=${q(text)}">Telegram</a>
-              <a href="https://wa.me/?text=${q(text + ' ' + url)}">WhatsApp</a>
-              <button type="button" data-copy>Copy link</button>
-            </div>
             <noscript><p>Email ${esc(SHOP.contact)} with №${esc(num)} and the size.</p></noscript>
           </div>
           <script type="application/json" id="shop-prices">${priceJson}</script>`,

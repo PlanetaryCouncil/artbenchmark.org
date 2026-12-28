@@ -112,9 +112,6 @@ button.button.buy-now { width: auto; flex: none; justify-content: center; gap: 0
 button.button.buy-now span { font-size: 14px; font-weight: 700; letter-spacing: -.02em; }
 button.button.buy-now:hover { background: #0c5c2e; }
 button.button:disabled { opacity: .6; cursor: wait; }
-.share { display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: center; margin: 0; font: 11px/1 'Courier New', monospace; color: var(--muted); }
-.share a, .share button { color: var(--ink); background: none; border: 0; padding: 0; font: inherit; cursor: pointer; min-height: 32px; text-decoration: none; }
-.share a:hover, .share button:hover { color: var(--violet); }
 @media (max-width: 1100px) {
   .specimen-grid { grid-template-columns: 1fr; }
   .lead, .buy-slot, .plate-col, .blurb, .reading { grid-column: 1; grid-row: auto; }

@@ -118,13 +118,6 @@
     }
   });
 
-  const copy = root.querySelector('[data-copy]');
-  if (copy) copy.addEventListener('click', async () => {
-    const url = location.origin + location.pathname;
-    try { await navigator.clipboard.writeText(url); copy.textContent = 'Copied'; }
-    catch { copy.textContent = url; }
-  });
-
   async function showReturn() {
     const q = new URLSearchParams(location.search);
     const ref = q.get('order');
