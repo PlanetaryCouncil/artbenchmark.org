@@ -1,0 +1,336 @@
+{
+ "id": "062-game-over-system-won-exit-the-system",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "links": [
+  {
+   "label": "№11, System Is a Game, System Is Toxic, System Always Wins",
+   "url": "https://artbenchmark.org/specimens/011/"
+  },
+  {
+   "label": "Who is paid for the mask (TechCrunch, 2011)",
+   "url": "https://techcrunch.com/2011/08/29/we-are-time-warner-we-are-making-a-ton-of-money-from-those-v-for-vendetta-masks-thanks/"
+  }
+ ],
+ "title": "The Game Is Over, the System Won: Exit the System",
+ "declared": "2026-12-28",
+ "declaration": "Specimen №62. A hooded figure in a smiling Fawkes mask walks away from a burning Westminster, while gears come loose in the smoke and dissolve into pixels. Three short lines carry it: THE GAME IS OVER. THE SYSTEM WON. EXIT THE SYSTEM. It takes up where №11 stopped: if the system always wins, the only move left is to stop playing.",
+ "provenance": "Shared by the artist on 2026-12-28, with the address slug. The title is taken from the words in the image. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "game over",
+  "system won",
+  "exit the system"
+ ],
+ "palette": [
+  {
+   "hex": "#0A0F18",
+   "name": "Smoke black",
+   "where": "the coat, the sky and the trees"
+  },
+  {
+   "hex": "#FF6A14",
+   "name": "Westminster fire",
+   "where": "the flames and the stone"
+  },
+  {
+   "hex": "#0CF5FF",
+   "name": "Exit cyan",
+   "where": "THE SYSTEM WON, the outline and the glitches"
+  },
+  {
+   "hex": "#B40A0A",
+   "name": "Alarm red",
+   "where": "the band at the bottom"
+  },
+  {
+   "hex": "#F4EFE6",
+   "name": "Mask white",
+   "where": "the mask and the lettering"
+  }
+ ],
+ "relations": [
+  {
+   "type": "answers",
+   "from": "exit-the-system",
+   "to": "system-won",
+   "note": "Two lines of defeat, then an instruction. Losing the game is the reason to leave it."
+  },
+  {
+   "type": "walks-away-from",
+   "from": "hooded-figure",
+   "to": "burning-parliament",
+   "note": "The figure carries no torch and does not look back. The picture shows somebody leaving."
+  },
+  {
+   "type": "hides",
+   "from": "fawkes-mask",
+   "to": "hooded-figure",
+   "note": "Nobody in particular, so it could be you."
+  },
+  {
+   "type": "counts-for",
+   "from": "big-ben",
+   "to": "burning-parliament",
+   "note": "The building burns and the clock still works. The system keeps time to the end."
+  },
+  {
+   "type": "turns-into",
+   "from": "the-gears",
+   "to": "digital-gears",
+   "note": "Iron on one side, light on the other: an old machine being replaced by a newer one."
+  },
+  {
+   "type": "clashes-with",
+   "from": "system-won",
+   "to": "the-flames",
+   "note": "If this is what winning looks like, what did it win?"
+  },
+  {
+   "type": "continues",
+   "from": "system-won",
+   "to": "011/system-wins",
+   "note": "№11 said the system always wins, as a rule. №62 is the final score."
+  },
+  {
+   "type": "takes",
+   "from": "exit-the-system",
+   "to": "011/outside-players",
+   "note": "№11 left one door open, for players outside the game. This is somebody walking through it."
+  },
+  {
+   "type": "contrasts-with",
+   "from": "exit-the-system",
+   "to": "061/new-systems",
+   "note": "№61 rewrites the system with eyes closed and a hand on the heart. №62 leaves it. Two answers on the same day."
+  },
+  {
+   "type": "grows-from",
+   "from": "fawkes-mask",
+   "to": "060/fawkes-mask",
+   "note": "In №60 the mask was a small portrait in the corner. Here it has a body and is on its way out."
+  },
+  {
+   "type": "recurs",
+   "from": "big-ben",
+   "to": "060/big-ben",
+   "note": "The same tower as in №60, a few hours later."
+  },
+  {
+   "type": "recurs",
+   "from": "hooded-figure",
+   "to": [
+    "001/hooded-figure",
+    "002/hooded-figure"
+   ],
+   "note": "The hooded figure of №1 and №2, back with a mask on."
+  }
+ ],
+ "reading": [
+  "Three lines, and the third one changes the first two. The game is over. The system won. That would be a poster about defeat. Then, on the red band: exit the system. If you have lost, you are also free to go.",
+  "It is the sequel to №11, which stacked its statements the same way: the system is a game, the system is toxic, the system always wins. The conclusion there was a door for those outside the game. Here someone is walking out of it.",
+  "Look at what the figure is doing. There is no torch, no weapon and no raised fist. The gloved hands are empty. Westminster burns behind like a scene from a film, and the person in front is simply leaving. The fire is a picture of a system collapsing, and the instruction is to exit, not to burn.",
+  "The mask has a long history. Guy Fawkes was caught under Parliament in 1605, in a plot that failed. Four centuries later the comic V for Vendetta gave him this smile, the film made it famous, and protesters around the world put it on. There is an irony the poster could be proud of: the official mask was sold under licence from Warner, so for years a protest against the system also paid the system. The system won there too.",
+  "And the clock says ten past ten. That is the time shown in nearly every advertisement for a watch, because the hands look like a smile. So there are two fixed smiles in the picture: one on the mask and one on the tower."
+ ],
+ "critique": [
+  "The clearest poster in the collection for a while. One figure, one background, ten words. It can be read from across a street.",
+  "Cyan against orange does real work: cold light for the one who leaves and hot light for what is left behind.",
+  "The words arrive in the right order: white for the news, cyan for the shock, red for the way out.",
+  "The mask, the hood and the burning Parliament come ready-made from V for Vendetta and years of protest imagery. The original part is the text, and the idea of losing as an exit.",
+  "The gears are the weakest element. They illustrate the word system, which the headline has already said."
+ ],
+ "image": {
+  "file": "game-over-system-won-exit-the-system.webp",
+  "print": "game-over-system-won-exit-the-system-print.jpg",
+  "width": 1024,
+  "height": 1536,
+  "source_sha256": "e70d862c21215ecefc5a2aed51d54b7782f6b936f1c1ab828cdaa71078a1a74d",
+  "source_format": "webp",
+  "alt": "A tall illustrated poster in black, orange and cyan. A figure in a black hooded coat, gloves and a smiling white Guy Fawkes mask, outlined in cyan light, walks towards the viewer. Behind, the Palace of Westminster and Big Ben burn against a sky of flames and smoke; the clock shows ten past ten. At the upper left, dark metal gears hang loose and glowing cyan gears dissolve into pixels. Thin glitch lines cross the picture, and dark trees stand at both sides. At the top, in white and cyan: THE GAME IS OVER, THE SYSTEM WON. Across the bottom, white on a red band: EXIT THE SYSTEM."
+ },
+ "symbols": [
+  {
+   "id": "hooded-figure",
+   "name": "The one who leaves",
+   "family": "figure",
+   "box": [
+    13.7,
+    29.9,
+    58.6,
+    70.1
+   ],
+   "reads": "A figure in a dark coat, gloves and hood, edged in cyan light, walking out towards us.",
+   "role": "The player who has stopped playing."
+  },
+  {
+   "id": "fawkes-mask",
+   "name": "The Fawkes mask",
+   "family": "face",
+   "box": [
+    42.0,
+    33.5,
+    13.2,
+    12.7
+   ],
+   "reads": "A white smiling mask with a thin moustache and beard, under the hood.",
+   "role": "Anybody. That is what the mask is for."
+  },
+  {
+   "id": "game-over",
+   "name": "The game is over",
+   "family": "inscription",
+   "box": [
+    5.1,
+    2.5,
+    89.8,
+    7.6
+   ],
+   "reads": "THE GAME IS OVER, in white block capitals.",
+   "role": "The news."
+  },
+  {
+   "id": "system-won",
+   "name": "The system won",
+   "family": "inscription",
+   "box": [
+    9.6,
+    10.3,
+    81.2,
+    6.5
+   ],
+   "reads": "THE SYSTEM WON, in bright cyan.",
+   "role": "The bad news."
+  },
+  {
+   "id": "exit-the-system",
+   "name": "Exit the system",
+   "family": "inscription",
+   "box": [
+    0.0,
+    80.7,
+    100.0,
+    14.1
+   ],
+   "reads": "EXIT THE SYSTEM, in white on a red band.",
+   "role": "The move that is left."
+  },
+  {
+   "id": "burning-parliament",
+   "name": "Parliament in flames",
+   "family": "architecture",
+   "box": [
+    0.0,
+    43.6,
+    24.4,
+    29.9
+   ],
+   "reads": "The Palace of Westminster lit orange from inside and behind by fire.",
+   "role": "The old system, still standing, on fire."
+  },
+  {
+   "id": "big-ben",
+   "name": "Big Ben",
+   "family": "architecture",
+   "box": [
+    62.7,
+    17.1,
+    18.0,
+    35.8
+   ],
+   "reads": "The clock tower against the flames. Its clock says ten past ten.",
+   "role": "Time, still being kept."
+  },
+  {
+   "id": "the-gears",
+   "name": "The gears",
+   "family": "machine",
+   "box": [
+    18.0,
+    17.1,
+    23.0,
+    26.7
+   ],
+   "reads": "Dark metal gears hanging loose in the smoke, no longer touching.",
+   "role": "The machinery, come apart."
+  },
+  {
+   "id": "digital-gears",
+   "name": "The dissolving gears",
+   "family": "interface",
+   "box": [
+    7.4,
+    18.5,
+    18.2,
+    21.6
+   ],
+   "reads": "Glowing cyan wireframe gears breaking into pixels.",
+   "role": "The new machinery, or the old one turning into data."
+  },
+  {
+   "id": "the-flames",
+   "name": "The fire",
+   "family": "element",
+   "box": [
+    71.8,
+    36.5,
+    28.2,
+    29.3
+   ],
+   "reads": "Orange flames and black smoke blowing across the sky.",
+   "role": "What is left behind."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Gives a face, or the lack of one, to quitting."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Ten words, one figure, one fire. Read in two seconds."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A chill first, then a strange relief."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Can you leave a system, or only change seats in it?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Which game are you still playing after it ended?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Turns losing into permission to go."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Orange fire, cyan edges and a figure walking straight at you."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To leave something. It doesn't say how, or where to."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Bold, clean and readable from across the street."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: show the outside. One small sign of what is beyond the edge of the poster would turn an escape into a direction."
+ }
+}
