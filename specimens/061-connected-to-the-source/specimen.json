@@ -1,0 +1,432 @@
+{
+ "id": "061-connected-to-the-source",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Connected to the Source",
+ "declared": "2026-12-28",
+ "declaration": "Specimen №61. The artist's self-portrait: the artist in a natural habitat. At a desk under a galaxy, eyes closed, one hand on the heart and one hand on the code, with a line of golden light coming in at the top of the head. Three lines explain the work being done: CONNECTED TO THE SOURCE, REWRITING THE SYSTEM, HEALING THE HEART. The artist's note: “This is me connected to the source.”",
+ "provenance": "Shared by the artist on 2026-12-28 as a self-portrait, with the title. Unsigned in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "connected to the source",
+  "self-portrait",
+  "artist in a natural habitat"
+ ],
+ "palette": [
+  {
+   "hex": "#0A1630",
+   "name": "Night blue",
+   "where": "the sky and the desk shadows"
+  },
+  {
+   "hex": "#FFB347",
+   "name": "Source gold",
+   "where": "the beam, the halo and the heart"
+  },
+  {
+   "hex": "#2FB4F5",
+   "name": "System blue",
+   "where": "the screen, the cube and the city"
+  },
+  {
+   "hex": "#FF5FAE",
+   "name": "Heart pink",
+   "where": "the third sign and its words"
+  },
+  {
+   "hex": "#3E5A2A",
+   "name": "Habitat green",
+   "where": "the trees and the plants"
+  }
+ ],
+ "relations": [
+  {
+   "type": "flows-into",
+   "from": "spiral-galaxy",
+   "to": "crown-beam",
+   "note": "The light starts at the centre of the galaxy."
+  },
+  {
+   "type": "flows-into",
+   "from": "crown-beam",
+   "to": "radiant-heart",
+   "note": "In at the head, out at the heart. The artist is the wire."
+  },
+  {
+   "type": "explains",
+   "from": "three-lines",
+   "to": [
+    "crown-beam",
+    "code-hand",
+    "radiant-heart"
+   ],
+   "note": "Three sentences for three places on the body: head, hand, heart."
+  },
+  {
+   "type": "balances",
+   "from": "radiant-heart",
+   "to": "code-hand",
+   "note": "One hand on what is felt, one on what is built. Gold on one side, blue on the other."
+  },
+  {
+   "type": "rewrites",
+   "from": "code-hand",
+   "to": "code-screen",
+   "note": "One fingertip, eyes closed. The keyboard is not needed."
+  },
+  {
+   "type": "becomes",
+   "from": "new-systems",
+   "to": [
+    "future-city",
+    "the-garden"
+   ],
+   "note": "First the list, then the place it could make."
+  },
+  {
+   "type": "sums-up",
+   "from": "win-sign",
+   "to": "new-systems",
+   "note": "Six values in six words."
+  },
+  {
+   "type": "is-the-human-side-of",
+   "from": "the-artist",
+   "to": "018/marsita",
+   "note": "№18 was Marsita the Ultra, starry and antlered, with a heart on fire and a beam from the head. Same pose of stillness, same heart, same beam. This is who sits at the desk."
+  },
+  {
+   "type": "unmasks",
+   "from": "the-artist",
+   "to": [
+    "050/the-wanderer",
+    "040/rabbit-artist"
+   ],
+   "note": "№50 warned that it may contain Marsita the Ultra, and №40 drew the artist as a rabbit. Here is the face."
+  },
+  {
+   "type": "is-named-in",
+   "from": "spiral-galaxy",
+   "to": "055/card-10d",
+   "note": "In №55 the last card, 10D, was called the source. This is what being connected to it looks like."
+  },
+  {
+   "type": "recurs",
+   "from": "flower-of-life",
+   "to": [
+    "053/flower-of-life",
+    "059/flower-of-life"
+   ],
+   "note": "The pattern shared by №53 and №59, now worn as a halo."
+  },
+  {
+   "type": "recurs",
+   "from": "the-dove",
+   "to": [
+    "058/the-dove",
+    "026/the-dove"
+   ],
+   "note": "The dove, much calmer than in №58."
+  },
+  {
+   "type": "recurs",
+   "from": "future-city",
+   "to": [
+    "028/future-city",
+    "031/future-city"
+   ],
+   "note": "The city of №28 and №31, seen from the desk where it is imagined."
+  },
+  {
+   "type": "recurs",
+   "from": "the-rabbit",
+   "to": "001/white-rabbit",
+   "note": "Sixty works ago the rabbit led the way in. Now it sits on the desk like a pet."
+  }
+ ],
+ "reading": [
+  "After sixty works, the artist walks in and sits down. The collection has shown Marsita the Ultra with antlers and stars for skin, and rabbits standing in for the maker. This is the human at the desk: beard, glasses, a T-shirt, a mug.",
+  "The picture is built on one line of light. It leaves the centre of a galaxy, enters at the top of the head and comes out as a glowing heart. The artist isn't the source of it. The title says connected, and that is a modest word: a wire, a channel, somebody who has plugged in.",
+  "Then look at the two hands. One rests on the heart, the other touches the code. The three lines at the left match three places on the body: the source at the head, the system at the fingertip, the heart under the palm. It is a job description as well as a portrait.",
+  "The eyes are closed. There is a keyboard, a screen and two phones on the desk, and nobody is looking at any of them. For a portrait of someone at a computer, that is the boldest choice in it: the work happens inside first.",
+  "“Artist in a natural habitat” is how you caption a wild animal, and it is a good joke, because the habitat is half jungle, half cosmos and half office. The outside world is there too, on the right: a list of new systems, a city in a forest, people talking by a waterfall. On the desk a small sign keeps it simple. We win when we all win."
+ ],
+ "critique": [
+  "The composition is clear and strong. One vertical line of light, one face, two hands, and the eye always comes back to the centre.",
+  "Gold for what is felt, blue for what is built. The colour carries the argument without the words.",
+  "The ordinary things save it from becoming an icon. The mug, the T-shirt and the small brown rabbit say that a person works here.",
+  "It explains itself a lot. The three lines, the list of values and the sign each state the message, and the light had already shown it.",
+  "The galaxy, the sacred geometry and the glass city are familiar images from spiritual and futurist art. The two hands and the closed eyes at a keyboard are the parts nobody else would have made."
+ ],
+ "image": {
+  "file": "connected-to-the-source.webp",
+  "print": "connected-to-the-source-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "184ff93f8458292bcc4439d889bd0a2c9d692f274d3c19f51db003518bddd6a2",
+  "source_format": "webp",
+  "alt": "A square, richly lit self-portrait. A person with short brown hair, a greying beard and black glasses sits at a dark wooden desk with eyes closed, in a dark T-shirt and a gold pendant. A beam of golden light runs from a spiral galaxy above to the top of the head, in front of a large sphere of interlocking golden circles. The left hand rests on a glowing golden heart on the chest; the right hand touches a glowing cube on a transparent blue screen of code with a globe. At the upper left: CONNECTED TO THE SOURCE, REWRITING THE SYSTEM, HEALING THE HEART. On the right are a planet, a white dove, butterflies, a glass city in a forest, people beside waterfalls, and a floating list: NEW SYSTEMS, justice, freedom, sustainability, peace, equality, love. On the desk are a keyboard, two phones, crystals, a black M17 mug, a small brown rabbit and a framed sign: WE WIN WHEN WE ALL WIN."
+ },
+ "symbols": [
+  {
+   "id": "the-artist",
+   "name": "The artist",
+   "family": "figure",
+   "box": [
+    30.3,
+    27.5,
+    44.3,
+    51.0
+   ],
+   "reads": "A bearded person in black glasses and a dark T-shirt sits at a desk, eyes closed, one hand on the heart and one on the code.",
+   "role": "The artist, by the artist."
+  },
+  {
+   "id": "crown-beam",
+   "name": "The crown beam",
+   "family": "energy",
+   "box": [
+    44.7,
+    6.8,
+    11.2,
+    21.9
+   ],
+   "reads": "A line of white-gold light running from the core of a galaxy to the top of the head.",
+   "role": "The connection in the title."
+  },
+  {
+   "id": "spiral-galaxy",
+   "name": "The source",
+   "family": "cosmos",
+   "box": [
+    30.7,
+    0.0,
+    47.8,
+    16.3
+   ],
+   "reads": "A spiral galaxy in violet, blue and gold with a blazing centre.",
+   "role": "The source."
+  },
+  {
+   "id": "flower-of-life",
+   "name": "The flower of life",
+   "family": "geometry",
+   "box": [
+    30.9,
+    13.6,
+    38.0,
+    35.9
+   ],
+   "reads": "A great sphere of interlocking golden circles, lit at every crossing, behind the head.",
+   "role": "A halo made of geometry."
+  },
+  {
+   "id": "radiant-heart",
+   "name": "The heart",
+   "family": "energy",
+   "box": [
+    43.5,
+    53.8,
+    19.1,
+    15.6
+   ],
+   "reads": "Golden light in circles and a heart shape under the open hand.",
+   "role": "The second end of the line. What comes in at the top comes out here."
+  },
+  {
+   "id": "code-hand",
+   "name": "The hand on the code",
+   "family": "gesture",
+   "box": [
+    16.3,
+    56.2,
+    17.1,
+    17.5
+   ],
+   "reads": "A fingertip touching a glowing cube on a transparent screen.",
+   "role": "Rewriting the system, without looking."
+  },
+  {
+   "id": "code-screen",
+   "name": "The screen",
+   "family": "interface",
+   "box": [
+    1.8,
+    50.9,
+    23.6,
+    27.3
+   ],
+   "reads": "A blue hologram with lines of code, a globe and a small bar chart.",
+   "role": "The system, open for editing."
+  },
+  {
+   "id": "three-lines",
+   "name": "The three lines",
+   "family": "inscription",
+   "box": [
+    4.0,
+    10.4,
+    27.5,
+    27.1
+   ],
+   "reads": "CONNECTED TO THE SOURCE. REWRITING THE SYSTEM. HEALING THE HEART. Each with its own sign.",
+   "role": "The job description."
+  },
+  {
+   "id": "new-systems",
+   "name": "New systems",
+   "family": "interface",
+   "box": [
+    82.9,
+    25.9,
+    9.2,
+    20.2
+   ],
+   "reads": "NEW SYSTEMS: justice, freedom, sustainability, peace, equality, love.",
+   "role": "What the code is for."
+  },
+  {
+   "id": "future-city",
+   "name": "The future city",
+   "family": "architecture",
+   "box": [
+    65.8,
+    33.9,
+    17.5,
+    17.9
+   ],
+   "reads": "Towers of blue glass rising out of a forest at sunrise.",
+   "role": "What the new systems could build."
+  },
+  {
+   "id": "the-garden",
+   "name": "The waterfall garden",
+   "family": "landscape",
+   "box": [
+    69.8,
+    52.2,
+    21.9,
+    17.9
+   ],
+   "reads": "People sitting and talking in small groups by waterfalls, near a hut with a solar roof.",
+   "role": "The result: people with time for each other."
+  },
+  {
+   "id": "the-dove",
+   "name": "The dove",
+   "family": "bird",
+   "box": [
+    71.0,
+    17.9,
+    11.8,
+    13.2
+   ],
+   "reads": "A white dove in flight with a green sprig in its beak.",
+   "role": "Peace, arriving."
+  },
+  {
+   "id": "win-sign",
+   "name": "We win when we all win",
+   "family": "inscription",
+   "box": [
+    82.9,
+    67.4,
+    12.0,
+    14.8
+   ],
+   "reads": "A framed sign on the desk: WE WIN WHEN WE ALL WIN, with a small heart.",
+   "role": "The rule of the house."
+  },
+  {
+   "id": "the-rabbit",
+   "name": "The rabbit on the desk",
+   "family": "animal",
+   "box": [
+    92.9,
+    73.2,
+    7.1,
+    9.7
+   ],
+   "reads": "A small brown rabbit sitting beside the sign.",
+   "role": "The guide, off duty and at home."
+  },
+  {
+   "id": "the-keyboard",
+   "name": "The keyboard",
+   "family": "object",
+   "box": [
+    22.7,
+    79.7,
+    52.6,
+    4.9
+   ],
+   "reads": "A black keyboard between two dark phones, untouched.",
+   "role": "The ordinary tools, resting."
+  },
+  {
+   "id": "the-mug",
+   "name": "The mug",
+   "family": "object",
+   "box": [
+    1.0,
+    74.0,
+    9.6,
+    9.1
+   ],
+   "reads": "A black mug with a cube and M17 on it.",
+   "role": "Proof that somebody really works here."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "Gives inner connection a line, a colour and two ends."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "Three lines sum it up. The scenery then says it all again."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Calm, warm and sincere. No irony to hide behind."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 6,
+    "why": "It invites more agreement than argument."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "What are you connected to when you sit down to work?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Suggests that the best work might start with closed eyes."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "The beam, the halo and the heart light the whole room."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To close your eyes, put a hand on your heart, and then start."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Gold against deep blue, in perfect balance."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: take things away. The beam, the closed eyes and the two hands already say everything, and one strange, personal detail would say more than the city."
+ }
+}
