@@ -184,6 +184,27 @@ test('a paid webhook sends the specimen file to Gelato once', async () => {
   assert.equal((await e.ORDERS.get('order:' + created.ref, 'json')).print.gelatoId, 'gel-1');
 });
 
+test('coming back from Stripe drafts the print', async () => {
+  const e = env();
+  gelatoBody = null;
+  const created = await (await post('/api/order', { id: '055', size: 'A3', currency: 'GBP' }, {}, e)).json();
+  const session = [...sessions.values()].at(-1);
+  session.payment_status = 'paid';
+  session.amount_total = 2500;
+  session.customer_details = { email: 'buyer@example.com', name: 'Ada Lovelace' };
+  session.shipping_details = { name: 'Ada Lovelace', address: { line1: '1 Road', city: 'London', postal_code: 'E1', country: 'GB' } };
+  const res = await worker.fetch(new Request('https://api.artbenchmark.org/api/order/' + created.ref, {
+    headers: { origin: 'https://artbenchmark.org', 'x-order-key': created.key },
+  }), e);
+  assert.equal(res.status, 200);
+  assert.equal((await res.json()).status, 'paid');
+  const order = await e.ORDERS.get('order:' + created.ref, 'json');
+  assert.equal(order.status, 'printing');
+  assert.equal(order.print.status, 'draft');
+  assert.equal(gelatoBody.orderType, 'draft');
+  assert.equal(gelatoBody.items[0].files[0].url, 'https://artbenchmark.org/specimens/055/specimen-print.jpg');
+});
+
 test('a wide piece can be bought and is not sent to the printer', async () => {
   const e = env();
   gelatoBody = null;

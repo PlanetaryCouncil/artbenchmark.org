@@ -52,7 +52,7 @@ async function route(request, env, url, ctx) {
   let r;
   if (p === '/api/shop' && m === 'GET') return shopInfo(request, env, url);
   if (p === '/api/order' && m === 'POST') return createOrder(request, env, url);
-  if ((r = p.match(/^\/api\/order\/(AB-[A-Z0-9]{6})$/)) && m === 'GET') return orderStatus(request, env, url, r[1]);
+  if ((r = p.match(/^\/api\/order\/(AB-[A-Z0-9]{6})$/)) && m === 'GET') return orderStatus(request, env, url, r[1], ctx);
   if (p === '/api/stripe/webhook' && m === 'POST') return webhook(request, env, ctx);
   if ((r = p.match(/^\/api\/gelato\/webhook\/([A-Za-z0-9_-]+)$/)) && m === 'POST') {
     const res = await gelatoWebhook(request, env, r[1], { loadOrder, saveOrder, safeEqual });
@@ -128,7 +128,7 @@ async function createOrder(request, env, url) {
   return json({ ...publicOrder(order), key, url: session.url });
 }
 
-async function orderStatus(request, env, url, ref) {
+async function orderStatus(request, env, url, ref, ctx) {
   const order = await loadOrder(env, ref);
   const key = request.headers.get('x-order-key') || '';
   if (!order || !key || !safeEqual(await sha256(key), order.keyHash)) return json({ error: 'not_found' }, 404);
@@ -143,6 +143,11 @@ async function orderStatus(request, env, url, ref) {
       await saveOrder(env, order);
       payUrl = fresh.url;
     }
+  }
+  if ((order.status === 'paid' || order.status === 'printing') && !order.test) {
+    const job = sendToPrinter(env, ref, { loadOrder, saveOrder }).catch(e => console.error('printer', e));
+    if (ctx && ctx.waitUntil) ctx.waitUntil(job);
+    else await job;
   }
   return json({ ...publicOrder(order), url: payUrl }, 200, { 'cache-control': 'no-store' });
 }
