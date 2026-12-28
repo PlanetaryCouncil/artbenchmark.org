@@ -1,8 +1,6 @@
-// Paid and shipped notes. Sends only when the Worker has an EMAIL binding.
-// Cloudflare's free plan delivers only to verified destination addresses.
+// Paid and shipped notes. The sender is worker/send.js.
 import { SHOP } from './shop.js';
-
-const FROM = { email: 'orders@artbenchmark.org', name: 'Art Benchmark' };
+import { canSend, sendMessage } from './send.js';
 
 function money(order) {
   const sign = { GBP: '£', EUR: '€', USD: '$' }[order.currency] || '';
@@ -91,7 +89,7 @@ function lines(order, kind) {
 }
 
 export async function mailOrder(env, order, kind, saveOrder) {
-  if (!env.EMAIL || !order) return;
+  if (!canSend(env) || !order) return;
   order.mailed = order.mailed || {};
   const copy = lines(order, kind);
   const jobs = [];
@@ -103,7 +101,7 @@ export async function mailOrder(env, order, kind, saveOrder) {
   for (const [who, to, subject, text] of jobs) {
     try {
       const replyTo = who === 'owner' && order.email ? order.email : SHOP.notify;
-      await env.EMAIL.send({ to, from: FROM, replyTo, subject, text });
+      await sendMessage(env, { to, subject, text, replyTo, fromName: 'Art Benchmark' });
       order.mailed[kind + ':' + who] = Date.now();
       changed = true;
     } catch (e) {

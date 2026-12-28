@@ -12,14 +12,17 @@
 //   POST /api/admin/order/<ref>/print
 //   GET  /api/admin/gelato/products
 //   GET  /api/admin/gelato/check
+//   POST /api/admin/mail          { to, subject?, text? }
 //
 // Secrets (npx wrangler secret put NAME): STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET,
-// ADMIN_TOKEN, GELATO_API_KEY, GELATO_WEBHOOK_KEY, TEST_KEY.
+// ADMIN_TOKEN, GELATO_API_KEY, GELATO_WEBHOOK_KEY, TEST_KEY,
+// GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN, GMAIL_FROM.
 // Binding: ORDERS (KV). Var: SITE_URL (https://artbenchmark.org).
 
 import { SHOP, fileShape } from './shop.js';
 import { sendToPrinter, gelatoWebhook, gelatoProducts, gelatoCheck } from './printer.js';
 import { mailOrder } from './mail.js';
+import { canSend, sendMessage } from './send.js';
 
 const REF_ABC = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 const REF_RE = /^AB-[2-9A-HJKMNP-Z]{6}$/;
@@ -69,6 +72,7 @@ async function route(request, env, url, ctx) {
       return json(await sendToPrinter(env, r[1], { loadOrder, saveOrder }, true));
     if (p === '/api/admin/gelato/products' && m === 'GET') return json(await gelatoProducts(env, url));
     if (p === '/api/admin/gelato/check' && m === 'GET') return json(await gelatoCheck(env, url));
+    if (p === '/api/admin/mail' && m === 'POST') return adminMail(request, env);
   }
   return json({ error: 'not_found' }, 404);
 }
@@ -252,6 +256,17 @@ async function requireAdmin(request, env) {
   const got = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
   if (!env.ADMIN_TOKEN || env.ADMIN_TOKEN.length < 20 || !safeEqual(await sha256(got), await sha256(env.ADMIN_TOKEN)))
     throw json({ error: 'unauthorised' }, 401);
+}
+
+async function adminMail(request, env) {
+  const body = await readJson(request);
+  const to = String(body.to || '').trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) return json({ error: 'bad_address' }, 400);
+  if (!canSend(env)) return json({ error: 'no_sender' }, 503);
+  const subject = String(body.subject || 'Art Benchmark').slice(0, 200);
+  const text = String(body.text || 'Test from the shop.').slice(0, 8000);
+  const sent = await sendMessage(env, { to, subject, text, replyTo: SHOP.notify, fromName: 'Art Benchmark' });
+  return json({ ok: true, via: sent.via, to });
 }
 
 async function adminList(env, url) {
