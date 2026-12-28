@@ -144,7 +144,7 @@ async function orderStatus(request, env, url, ref, ctx) {
       payUrl = fresh.url;
     }
   }
-  if ((order.status === 'paid' || order.status === 'printing') && !order.test) {
+  if (order.status === 'paid' || order.status === 'printing') {
     const job = sendToPrinter(env, ref, { loadOrder, saveOrder }).catch(e => console.error('printer', e));
     if (ctx && ctx.waitUntil) ctx.waitUntil(job);
     else await job;
@@ -157,7 +157,7 @@ function newSession(env, order) {
   const back = `${site}/specimens/${order.specimen}/?order=${order.ref}`;
   const num = specimenLabel(order.specimen);
   const product = order.test
-    ? { name: 'Test order (not printed)', description: `Checks the payment flow · ${order.ref}` }
+    ? { name: 'Test order (Gelato draft)', description: `£1 check. A draft, not a print, until you approve it · ${order.ref}` }
     : { name: `№${num} ${order.title}`, description: `${order.sizeLabel}${order.rearrange ? ' · the artist fits this piece to the format' : ''} · ${order.ref}` };
   if (order.imageUrl && order.imageUrl.startsWith('https://') && !order.test) product.images = [order.imageUrl];
   const params = {

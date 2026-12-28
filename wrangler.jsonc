@@ -8,6 +8,7 @@
   "kv_namespaces": [
     { "binding": "ORDERS", "id": "4bb9f07bed1f4b09ae646743f60d2ae6" }
   ],
+  "send_email": [{ "name": "EMAIL" }],
   "vars": {
     "SITE_URL": "https://artbenchmark.org"
   },

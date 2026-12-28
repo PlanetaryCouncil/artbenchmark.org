@@ -9,37 +9,101 @@ function money(order) {
   return sign + order.price + (sign ? '' : ' ' + order.currency);
 }
 
+function postedTo(order) {
+  const a = order.shippingAddress || {};
+  return [order.name, a.line1, a.line2, [a.postal_code, a.city].filter(Boolean).join(' '), a.country].filter(Boolean);
+}
+
 function lines(order, kind) {
-  const where = [order.shippingAddress && order.shippingAddress.city, order.shippingAddress && order.shippingAddress.country].filter(Boolean).join(', ');
-  const head = [order.ref, order.title || '', order.sizeLabel || order.size, money(order), order.name || '', order.email || '', where].filter(Boolean);
+  const price = money(order);
+  const piece = [order.title, order.sizeLabel || order.size].filter(Boolean).join('\n');
+  const who = [order.name, order.email].filter(Boolean).join('\n');
+  const where = postedTo(order).join('\n');
+  if (order.test) {
+    return {
+      buyerSubject: `Test payment, ${order.ref}`,
+      buyer: [
+        `This is a test payment of ${price}.`,
+        'A draft is in Gelato. Nothing prints until you approve it.',
+        '',
+        piece,
+        `Order ${order.ref}.`,
+        'Reply to this email and it comes to the shop.',
+      ].join('\n'),
+      ownerSubject: `Test payment ${order.ref}, ${price}`,
+      owner: [
+        `Test payment of ${price}. A draft is in Gelato. Search Gelato for ${order.ref}.`,
+        'Nothing prints until you approve it.',
+        '',
+        piece,
+        `Order ${order.ref}.`,
+        who,
+        where,
+      ].join('\n'),
+    };
+  }
   if (kind === 'paid') {
     return {
-      buyerSubject: `Your print is paid, ${order.ref}`,
-      buyer: ['Your print is paid.', ...head, 'We print it and post it to the address you gave.'].join('\n'),
-      ownerSubject: `New print ${order.ref}, ${money(order)}`,
-      owner: ['New paid print. It waits in Gelato as a draft until you approve it.', ...head, `Search Gelato for ${order.ref}.`].join('\n'),
+      buyerSubject: `Paid, ${order.title || order.ref}`,
+      buyer: [
+        `Paid. ${price}.`,
+        '',
+        piece,
+        '',
+        'We check the file, then it is printed and posted to:',
+        '',
+        where || 'the address you gave at checkout.',
+        '',
+        `Order ${order.ref}.`,
+        'Reply if the address is wrong.',
+      ].join('\n'),
+      ownerSubject: `Paid ${price}, ${order.title || order.ref}`,
+      owner: [
+        `New order. ${price}. It waits in Gelato as a draft until you approve it.`,
+        `Search Gelato for ${order.ref}.`,
+        '',
+        piece,
+        who,
+        where,
+        '',
+        'Reply goes to the buyer.',
+      ].join('\n'),
     };
   }
   const track = order.tracking ? `Tracking: ${order.tracking}` : 'No tracking link yet.';
   return {
-    buyerSubject: `Your print is on the way, ${order.ref}`,
-    buyer: ['Your print is on the way.', ...head, track].join('\n'),
+    buyerSubject: `On the way, ${order.title || order.ref}`,
+    buyer: [
+      `${order.title || 'Your print'} is on the way.`,
+      '',
+      track,
+      `Order ${order.ref}.`,
+    ].join('\n'),
     ownerSubject: `Posted ${order.ref}`,
-    owner: ['This print is on the way.', ...head, track].join('\n'),
+    owner: [
+      `${order.title || order.ref} is on the way.`,
+      '',
+      track,
+      who,
+      where,
+    ].join('\n'),
   };
 }
 
 export async function mailOrder(env, order, kind, saveOrder) {
-  if (!env.EMAIL || !order || order.test) return;
+  if (!env.EMAIL || !order) return;
   order.mailed = order.mailed || {};
   const copy = lines(order, kind);
   const jobs = [];
   if (SHOP.notify && !order.mailed[kind + ':owner']) jobs.push(['owner', SHOP.notify, copy.ownerSubject, copy.owner]);
-  if (order.email && order.email !== SHOP.notify && !order.mailed[kind + ':buyer']) jobs.push(['buyer', order.email, copy.buyerSubject, copy.buyer]);
+  // A test to the shop address still sends the buyer letter, so both can be read.
+  const same = order.email && order.email === SHOP.notify;
+  if (order.email && (order.test || !same) && !order.mailed[kind + ':buyer']) jobs.push(['buyer', order.email, copy.buyerSubject, copy.buyer]);
   let changed = false;
   for (const [who, to, subject, text] of jobs) {
     try {
-      await env.EMAIL.send({ to, from: FROM, replyTo: SHOP.notify, subject, text });
+      const replyTo = who === 'owner' && order.email ? order.email : SHOP.notify;
+      await env.EMAIL.send({ to, from: FROM, replyTo, subject, text });
       order.mailed[kind + ':' + who] = Date.now();
       changed = true;
     } catch (e) {

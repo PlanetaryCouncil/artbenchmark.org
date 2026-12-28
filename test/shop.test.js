@@ -21,6 +21,7 @@ function kv() {
 }
 
 function env(over = {}) {
+  const sent = [];
   return {
     ORDERS: kv(),
     STRIPE_SECRET_KEY: 'sk_test_x',
@@ -28,6 +29,8 @@ function env(over = {}) {
     ADMIN_TOKEN: 'admin-token-with-20-characters',
     GELATO_API_KEY: 'gelato-key',
     SITE_URL: 'https://artbenchmark.org',
+    sent,
+    EMAIL: { async send(msg) { sent.push(msg); return { messageId: 'm' + sent.length }; } },
     ...over,
   };
 }
@@ -203,6 +206,12 @@ test('coming back from Stripe drafts the print', async () => {
   assert.equal(order.print.status, 'draft');
   assert.equal(gelatoBody.orderType, 'draft');
   assert.equal(gelatoBody.items[0].files[0].url, 'https://artbenchmark.org/specimens/055/specimen-print.jpg');
+  const buyer = e.sent.find(m => m.to === 'buyer@example.com');
+  const owner = e.sent.find(m => m.to === 'moneyfromthefuture@gmail.com');
+  assert.equal(buyer.subject, 'Paid, Print jpeg');
+  assert.match(buyer.text, /printed and posted/);
+  assert.equal(owner.replyTo, 'buyer@example.com');
+  assert.match(owner.text, /Gelato/);
 });
 
 test('a wide piece can be bought and is not sent to the printer', async () => {
@@ -280,7 +289,7 @@ test('a print jpeg is what the printer receives', async () => {
   assert.equal(gelatoBody.items[0].files[0].url, order.imageUrl);
 });
 
-test('a test size is £1 and is not sent to Gelato', async () => {
+test('a test size is £1 and opens a Gelato draft', async () => {
   const e = env();
   gelatoBody = null;
   const res = await post('/api/order', { id: '011', size: 'test', currency: 'GBP' }, {}, e);
@@ -291,7 +300,7 @@ test('a test size is £1 and is not sent to Gelato', async () => {
   assert.equal(created.test, true);
   const sent = decodeURIComponent([...sessions.values()].at(-1).body);
   assert.match(sent, /unit_amount\]=100/);
-  assert.match(sent, /Test\+order\+\(not\+printed\)/);
+  assert.match(sent, /Test\+order\+\(Gelato\+draft\)/);
   const session = [...sessions.values()].at(-1);
   session.payment_status = 'paid';
   session.amount_total = 100;
@@ -303,8 +312,18 @@ test('a test size is £1 and is not sent to Gelato', async () => {
   assert.equal(res2.status, 200);
   await Promise.all(jobs);
   const order = await e.ORDERS.get('order:' + created.ref, 'json');
-  assert.equal(order.print.status, 'skipped');
-  assert.equal(gelatoBody, null);
+  assert.equal(order.print.status, 'draft');
+  assert.equal(gelatoBody.orderType, 'draft');
+  assert.equal(gelatoBody.items[0].productUid, 'flat_product_pf_a4_pt_200-gsm-uncoated_cl_4-0_ct_none_prt_none_sft_none_set_none_ver');
+  assert.match(gelatoBody.items[0].files[0].url, /specimen\.jpg$/);
+  const buyer = e.sent.find(m => m.to === 'buyer@example.com');
+  const owner = e.sent.find(m => m.to === 'moneyfromthefuture@gmail.com');
+  assert.equal(buyer.subject, 'Test payment, ' + created.ref);
+  assert.match(buyer.text, /Nothing prints until you approve it/);
+  assert.equal(buyer.replyTo, 'moneyfromthefuture@gmail.com');
+  assert.match(owner.subject, /Test payment/);
+  assert.equal(owner.replyTo, 'buyer@example.com');
+  assert.match(owner.text, /Search Gelato for/);
 });
 
 test('a bad Stripe signature is refused', async () => {

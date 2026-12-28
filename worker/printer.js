@@ -12,7 +12,6 @@ export async function sendToPrinter(env, ref, { loadOrder, saveOrder }, force = 
   if (order.print && !force && order.print.status !== 'failed') return order.print;
   const done = async print => { order.print = { ...print, at: Date.now() }; await saveOrder(env, order); return order.print; };
 
-  if (order.test) return done({ status: 'skipped', reason: 'Test order: not printed' });
   if (order.status !== 'paid' && !force) return done({ status: 'waiting', reason: 'Not paid' });
   if (order.rearrange) return done({ status: 'manual', reason: 'Artist rearranges this piece to fit the format' });
   if (!/\.(jpe?g|png)(\?|$)/i.test(order.imageUrl || '')) return done({ status: 'manual', reason: 'Print file is not a JPEG or PNG. Send this order by hand' });
