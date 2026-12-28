@@ -259,6 +259,33 @@ test('a print jpeg is what the printer receives', async () => {
   assert.equal(gelatoBody.items[0].files[0].url, order.imageUrl);
 });
 
+test('a test size is £1 and is not sent to Gelato', async () => {
+  const e = env();
+  gelatoBody = null;
+  const res = await post('/api/order', { id: '011', size: 'test', currency: 'GBP' }, {}, e);
+  assert.equal(res.status, 200);
+  const created = await res.json();
+  assert.equal(created.price, 1);
+  assert.equal(created.currency, 'GBP');
+  assert.equal(created.test, true);
+  const sent = decodeURIComponent([...sessions.values()].at(-1).body);
+  assert.match(sent, /unit_amount\]=100/);
+  assert.match(sent, /Test\+order\+\(not\+printed\)/);
+  const session = [...sessions.values()].at(-1);
+  session.payment_status = 'paid';
+  session.amount_total = 100;
+  session.customer_details = { email: 'buyer@example.com', name: 'Ada Lovelace' };
+  session.shipping_details = { name: 'Ada Lovelace', address: { line1: '1 Road', city: 'London', postal_code: 'E1', country: 'GB' } };
+  const body = JSON.stringify({ type: 'checkout.session.completed', data: { object: { ...session, client_reference_id: created.ref } } });
+  const jobs = [];
+  const res2 = await post('/api/stripe/webhook', body, { 'stripe-signature': await sign(body), 'content-type': 'application/json' }, e, { waitUntil: p => jobs.push(p) });
+  assert.equal(res2.status, 200);
+  await Promise.all(jobs);
+  const order = await e.ORDERS.get('order:' + created.ref, 'json');
+  assert.equal(order.print.status, 'skipped');
+  assert.equal(gelatoBody, null);
+});
+
 test('a bad Stripe signature is refused', async () => {
   const body = JSON.stringify({ type: 'checkout.session.completed', data: { object: {} } });
   assert.equal((await post('/api/stripe/webhook', body, { 'stripe-signature': 't=1,v1=nope' })).status, 400);

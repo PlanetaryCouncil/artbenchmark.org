@@ -22,8 +22,7 @@ export const SHOP = {
     { id: 'A3', shape: 'vertical', label: 'A3 · 29.7×42 cm', w: 29.7, h: 42, prices: { EUR: 30, GBP: 25, USD: 32 } },
     { id: 'A2', shape: 'vertical', label: 'A2 · 42×59.4 cm', w: 42, h: 59.4, prices: { EUR: 48, GBP: 40, USD: 52 } },
   ],
-  // Hidden. A specimen page with ?test=<TEST_KEY> shows it.
-  // A real £1 charge. Marked test so Gelato never prints it.
+  // A specimen page with #test selects this. A real £1 charge. Marked test so Gelato never prints it.
   testSize: { id: 'test', label: 'Test order', w: 29.7, h: 42, prices: { EUR: 1, GBP: 1, USD: 1 }, test: true },
   shipping: { label: 'Tracked delivery', prices: { EUR: 0, GBP: 0, USD: 0 } },
   countries: ['GB', 'IE', 'FR', 'DE', 'NL', 'BE', 'LU', 'AT', 'ES', 'PT', 'IT', 'PL', 'CZ', 'DK', 'SE', 'FI', 'NO', 'US', 'CA'],

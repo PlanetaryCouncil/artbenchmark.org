@@ -8,6 +8,8 @@
 
   const api = (new URLSearchParams(location.search).get('api') || 'https://api.artbenchmark.org').replace(/\/$/, '');
   const testKey = new URLSearchParams(location.search).get('test') || '';
+  const TEST = { id: 'test', label: 'Test order · not printed', prices: { EUR: 1, GBP: 1, USD: 1 }, test: true };
+  const cheap = () => location.hash === '#test';
   const baked = JSON.parse(document.getElementById('shop-prices').textContent);
   let shop = baked;
   let currency = baked.currency || 'GBP';
@@ -36,13 +38,13 @@
 
   function paint() {
     const list = offered();
-    const size = list.find(s => s.id === sizeId) || list[0];
+    const size = sizeId === 'test' && cheap() ? TEST : (list.find(s => s.id === sizeId) || list[0]);
     if (!size) return;
     sizeId = size.id;
     const amount = sign(currency) + size.prices[currency];
     for (const el of root.querySelectorAll('[data-price]')) el.textContent = amount;
     for (const b of root.querySelectorAll('[data-buy-label]')) b.textContent = 'Buy now';
-    labelEl.textContent = size.label + (shop.shipping && shop.shipping.prices[currency] === 0 ? ' · delivery included' : '');
+    labelEl.textContent = size.test ? 'Test order · not printed' : size.label + (shop.shipping && shop.shipping.prices[currency] === 0 ? ' · delivery included' : '');
     for (const b of sizesEl.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', String(b.dataset.size === sizeId));
     for (const b of cursEl.querySelectorAll('[data-currency]')) b.setAttribute('aria-pressed', String(b.dataset.currency === currency));
     for (const b of root.querySelectorAll('[data-fit]')) b.setAttribute('aria-pressed', String(b.dataset.fit === fitShape));
@@ -71,11 +73,19 @@
       draw();
     });
     const list = offered();
-    chips(sizesEl, list.map(s => ({ id: s.id, text: s.shape === 'square' ? s.label.replace(' cm', '') : s.id })), 'size', id => { sizeId = id; });
+    const items = list.map(s => ({ id: s.id, text: s.shape === 'square' ? s.label.replace(' cm', '') : s.id }));
+    if (cheap()) items.push({ id: 'test', text: '£1', label: 'Test order, 1 pound, not printed' });
+    chips(sizesEl, items, 'size', id => { sizeId = id; });
     chips(cursEl, shop.currencies.map(c => ({ id: c, text: SIGNS[c] || c, label: c })), 'currency', id => { currency = id; try { localStorage.setItem('artbenchmark-currency', id); } catch { /* ignore */ } });
-    if (!list.some(s => s.id === sizeId)) sizeId = (list.find(s => s.id === 'S40' || s.id === 'A3') || list[0]).id;
+    if (sizeId === 'test' ? !cheap() : !list.some(s => s.id === sizeId)) sizeId = (list.find(s => s.id === 'S40' || s.id === 'A3') || list[0]).id;
     paint();
   }
+
+  addEventListener('hashchange', () => {
+    if (cheap()) sizeId = 'test';
+    else if (sizeId === 'test') sizeId = fitShape === 'square' ? 'S40' : 'A3';
+    draw();
+  });
 
   const plate = root.querySelector('.plate-img');
   const toggle = root.querySelector('.fit-toggle');
@@ -154,6 +164,7 @@
       }
     } catch { shop = { ...baked, live: false }; }
     if (shop.live == null) shop.live = false;
+    if (cheap()) sizeId = 'test';
     draw();
     showReturn();
   })();

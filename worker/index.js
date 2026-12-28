@@ -2,7 +2,7 @@
 // This Worker only answers /api and lives at api.artbenchmark.org.
 //
 //   GET  /api/shop
-//   POST /api/order                 { id, size, currency, testKey? }
+//   POST /api/order                 { id, size, currency, testKey? }  size "test" is the £1 check
 //   GET  /api/order/<ref>           header x-order-key
 //   POST /api/stripe/webhook
 //   POST /api/gelato/webhook/<key>
@@ -95,7 +95,7 @@ const isTester = (env, k) => !!(env.TEST_KEY && env.TEST_KEY.length >= 12 && typ
 async function createOrder(request, env, url) {
   if (!env.STRIPE_SECRET_KEY) return json({ error: 'payments_off' }, 503);
   const body = await readJson(request);
-  const size = [...SHOP.sizes, ...(isTester(env, body.testKey) ? [SHOP.testSize] : [])].find(s => s.id === body.size);
+  const size = [...SHOP.sizes, ...((isTester(env, body.testKey) || body.size === 'test') ? [SHOP.testSize] : [])].find(s => s.id === body.size);
   if (!size) return json({ error: 'bad_size' }, 400);
   const currency = SHOP.currencies.includes(body.currency) ? body.currency : SHOP.defaultCurrency;
   const price = size.prices[currency];
