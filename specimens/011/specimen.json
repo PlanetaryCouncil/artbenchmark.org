@@ -187,6 +187,18 @@
     "005/halo-rings"
    ],
    "note": "In №2 and №5 the rings were halos round a figure. Here they surround a triangle: the system has taken the saint's place."
+  },
+  {
+   "type": "leads-to",
+   "from": "system-wins",
+   "to": "062/system-won",
+   "note": "The rule here becomes the final score in the sequel, №62."
+  },
+  {
+   "type": "leads-to",
+   "from": "outside-players",
+   "to": "062/exit-the-system",
+   "note": "The door left open here is the one somebody walks through in №62."
   }
  ],
  "reading": [
@@ -255,5 +267,11 @@
   "overall": 7,
   "overall_label": "Really good",
   "to_reach_next": "To reach 8 (Great): flip the hierarchy. Make “The most successful players are outside of the system” the biggest line, or place it literally outside the frame of the grid and rings, so the image does what the sentence says."
- }
+ },
+ "links": [
+  {
+   "label": "The sequel, №62, The Game Is Over, the System Won: Exit the System",
+   "url": "https://artbenchmark.org/specimens/062-game-over-system-won-exit-the-system/"
+  }
+ ]
 }
