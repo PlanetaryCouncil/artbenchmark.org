@@ -1,0 +1,352 @@
+{
+ "id": "063-what-does-it-mean-to-be-human",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Tea Ceremonies: What Does It Mean to Be Human in the Age of AI",
+ "declared": "2026-12-29",
+ "declaration": "Specimen №63. Two hands pour tea into three bowls. Behind them stands a circle with two halves, brushed ink and mountains on one side, a network of points and lines on the other. Above it is a question: WHAT DOES IT MEAN TO BE HUMAN IN THE AGE OF AI. The work is a oneprompter, the artist's own word for an image made with a single prompt.",
+ "provenance": "Shared by the artist on 2026-12-29, with the address slug, as a oneprompter: a generative AI image created by a single prompt (wordshaping.org/oneprompter). Unsigned in the image. The prompt and the tool: to be recorded.",
+ "keywords_from_artist": [
+  "what does it mean to be human",
+  "oneprompter",
+  "tea ceremonies"
+ ],
+ "links": [
+  {
+   "label": "Oneprompter, defined at Wordshaping",
+   "url": "https://wordshaping.org/oneprompter/"
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#E9BE8C",
+   "name": "Tea gold",
+   "where": "the title, HUMAN and the light on the left"
+  },
+  {
+   "hex": "#0E1A24",
+   "name": "Night blue",
+   "where": "the right half"
+  },
+  {
+   "hex": "#6FD9F2",
+   "name": "Circuit cyan",
+   "where": "AI and the circuit lines"
+  },
+  {
+   "hex": "#3A2A1E",
+   "name": "Teapot brown",
+   "where": "the pot, the tray and the table"
+  },
+  {
+   "hex": "#B9A98C",
+   "name": "Stoneware",
+   "where": "the bowls and the vase"
+  }
+ ],
+ "relations": [
+  {
+   "type": "completes",
+   "from": "the-enso",
+   "to": "node-network",
+   "note": "Half a brushstroke and half a network, and together they close one circle."
+  },
+  {
+   "type": "answers",
+   "from": "pouring-hands",
+   "to": "the-question",
+   "note": "The poster asks in words. The hands reply without any."
+  },
+  {
+   "type": "crosses",
+   "from": "the-steam",
+   "to": "split-circle",
+   "note": "It starts at the table and drifts over the line. Nobody told it that there are two sides."
+  },
+  {
+   "type": "invites",
+   "from": "three-bowls",
+   "to": "the-question",
+   "note": "One person pouring, three bowls. The question isn't meant to be answered alone."
+  },
+  {
+   "type": "faces",
+   "from": "pouring-hands",
+   "to": "circuit-board",
+   "note": "The human side acts, and the machine side glows."
+  },
+  {
+   "type": "contrasts-with",
+   "from": "blossom-vase",
+   "to": "circuit-board",
+   "note": "Two branching shapes. One of them will drop its petals."
+  },
+  {
+   "type": "rethinks",
+   "from": "split-circle",
+   "to": "059/central-axis",
+   "note": "№59 set human and machine face to face with a beam between them. Here they are two halves of one shape."
+  },
+  {
+   "type": "slows-down",
+   "from": "pouring-hands",
+   "to": "053/the-hands",
+   "note": "In №53 two hands almost touch. Here two hands do something ordinary, with full attention."
+  },
+  {
+   "type": "sits-with",
+   "from": "the-question",
+   "to": "048/top-head",
+   "note": "№48 looked for a new baseline of human intelligence. №63 asks about the human part."
+  },
+  {
+   "type": "recurs",
+   "from": "node-network",
+   "to": "001/node-network",
+   "note": "The network of №1, tamed into half a circle."
+  },
+  {
+   "type": "recurs",
+   "from": "circuit-board",
+   "to": [
+    "007/circuit-board",
+    "053/circuit-board"
+   ],
+   "note": "The circuits of №7 and №53, at their quietest."
+  }
+ ],
+ "reading": [
+  "The question is one of the biggest of our time, and the picture answers it by making tea. No robot, no screen, no argument. Two hands, a pot, three bowls.",
+  "Behind them is the idea in one shape. The left half is a circle drawn in ink, the kind Zen painters call an ensō, made in one stroke with no corrections. The right half is a network of points and lines. They have the same centre and the same curve. The picture doesn't ask you to choose a side.",
+  "Then follow the steam. It rises from the middle bowl, right under the dividing line, and wanders up into the network. It is the only thing in the picture that crosses, and nobody can hold it.",
+  "A tea ceremony is a good place to ask this. It is slow, it can't be made more efficient without being destroyed, and the point is not the tea. The point is attention: to the bowl, to the guest, to this one time. That may be the answer. A machine can describe the ceremony perfectly. Somebody still has to be there.",
+  "And here is the twist. This is a oneprompter, an image made by AI from a single prompt. So a machine drew the hands that stand for being human, because a human asked it to. One stroke of the brush, one prompt: the ensō and the oneprompter follow the same rule. You get one go, and it shows who you were at that moment."
+ ],
+ "critique": [
+  "The calmest work in the collection, and the calm is an argument. Everything else about AI shouts.",
+  "The divided circle is a precise image: tradition and technology with one outline. You understand it before you read a word.",
+  "Gold for HUMAN and cyan for AI, matched to the two halves of the picture, ties the words to the image without any extra explaining.",
+  "It is very polished. Bowls, blossom, stone and light are all perfect, which is a little at odds with a question about being human. Tea bowls are often loved for their flaws.",
+  "Warm tradition on one side and blue circuits on the other is a familiar way to picture this subject. The steam is the fresh idea, and it could be allowed to do more."
+ ],
+ "image": {
+  "file": "what-does-it-mean-to-be-human.webp",
+  "print": "what-does-it-mean-to-be-human-print.jpg",
+  "width": 1055,
+  "height": 1491,
+  "source_sha256": "01d023d678d26bcb518c5c79fd015c50fcbf2c91ab4b88764158c2aeb37a04f3",
+  "source_format": "webp",
+  "alt": "A tall, softly lit poster, warm gold on the left and dark blue on the right. Two hands in the sleeves of a patterned robe pour tea from a dark clay teapot into the middle one of three stoneware bowls on a wooden tray. Steam rises across a large circle behind: its left half is a brushed ink circle around misty mountains, its right half a network of golden points and lines. Cyan circuit lines and faint digits fill the right background. A vase with a blossoming branch and a grey stone stand at the lower right. Text at the top: TEA CEREMONIES. WHAT DOES IT MEAN TO BE HUMAN IN THE AGE OF AI."
+ },
+ "symbols": [
+  {
+   "id": "the-title",
+   "name": "Tea ceremonies",
+   "family": "inscription",
+   "box": [
+    4.9,
+    5.6,
+    90.4,
+    10.5
+   ],
+   "reads": "TEA CEREMONIES, in tall gold letters above a thin ornamental line.",
+   "role": "The setting."
+  },
+  {
+   "id": "the-question",
+   "name": "The question",
+   "family": "inscription",
+   "box": [
+    24.8,
+    17.7,
+    53.1,
+    12.6
+   ],
+   "reads": "WHAT DOES IT MEAN TO BE HUMAN IN THE AGE OF AI. HUMAN is gold, AI is cyan.",
+   "role": "The title of the work, and its subject."
+  },
+  {
+   "id": "split-circle",
+   "name": "The divided circle",
+   "family": "geometry",
+   "box": [
+    19.0,
+    30.5,
+    65.9,
+    45.3
+   ],
+   "reads": "One large circle, the left half paper and ink, the right half night and network.",
+   "role": "Two worlds that share an outline."
+  },
+  {
+   "id": "the-enso",
+   "name": "The ink circle",
+   "family": "geometry",
+   "box": [
+    27.5,
+    36.6,
+    23.0,
+    29.8
+   ],
+   "reads": "Half of a brushed ink circle, dry at the ends, around misty mountains.",
+   "role": "The human half: one stroke, made by hand."
+  },
+  {
+   "id": "node-network",
+   "name": "The network",
+   "family": "field",
+   "box": [
+    50.2,
+    31.5,
+    23.2,
+    34.5
+   ],
+   "reads": "Golden points joined by thin straight lines, forming the other half of the circle.",
+   "role": "The machine half: the same shape, made of connections."
+  },
+  {
+   "id": "pouring-hands",
+   "name": "The pouring hands",
+   "family": "gesture",
+   "box": [
+    0.0,
+    46.9,
+    38.1,
+    34.5
+   ],
+   "reads": "Two hands, one on the handle and one steadying a dark clay teapot. Only the sleeves of the robe are visible.",
+   "role": "The human in the picture. No face is needed."
+  },
+  {
+   "id": "the-pour",
+   "name": "The pour",
+   "family": "element",
+   "box": [
+    41.7,
+    72.8,
+    17.1,
+    15.1
+   ],
+   "reads": "A thin stream of amber tea falling into the middle bowl.",
+   "role": "The present moment."
+  },
+  {
+   "id": "the-steam",
+   "name": "The steam",
+   "family": "element",
+   "box": [
+    42.7,
+    58.0,
+    21.8,
+    23.5
+   ],
+   "reads": "White steam curling up from the tea and drifting over the dividing line.",
+   "role": "The one thing that crosses."
+  },
+  {
+   "id": "three-bowls",
+   "name": "The three bowls",
+   "family": "object",
+   "box": [
+    26.4,
+    80.5,
+    49.1,
+    7.5
+   ],
+   "reads": "Three speckled stoneware bowls in a row.",
+   "role": "Room for company."
+  },
+  {
+   "id": "blossom-vase",
+   "name": "The blossom branch",
+   "family": "plant",
+   "box": [
+    80.6,
+    53.0,
+    19.4,
+    33.9
+   ],
+   "reads": "A bare branch with a few white blossoms in a round clay vase.",
+   "role": "Something that is only here for a week."
+  },
+  {
+   "id": "circuit-board",
+   "name": "The circuits",
+   "family": "interface",
+   "box": [
+    73.5,
+    16.4,
+    26.5,
+    51.3
+   ],
+   "reads": "Cyan circuit lines and faint columns of digits in the dark.",
+   "role": "The age of AI, quiet, in the background."
+  },
+  {
+   "id": "the-stone",
+   "name": "The stone",
+   "family": "object",
+   "box": [
+    80.1,
+    87.1,
+    16.1,
+    8.2
+   ],
+   "reads": "A rough grey stone at the edge of the table.",
+   "role": "The oldest thing in the room. It has no opinion."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Shows attention, which has no shape, as a pour of tea."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "A whole debate in one circle with two halves."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "Quiet and warm. It calms more than it moves."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "The question is on the poster, and a table is set for it."
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "It asks the question and then gives you time."
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 7,
+    "why": "Suggests that the answer is something you do, not something you know."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 6,
+    "why": "Still by design. It lowers the energy in the room, on purpose."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To put the phone down and boil some water."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Gold and ink against blue night, beautifully lit."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: one human flaw. A chipped bowl, a spilled drop or an uneven hand would answer the question better than any perfect surface."
+ }
+}
