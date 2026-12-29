@@ -1,0 +1,403 @@
+{
+ "id": "064-hacker-hacking-the-hackers",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Hacker Hacking the Hackers",
+ "declared": "2026-12-29",
+ "declaration": "Specimen №64. Under a black hole rises a dragon with three heads, labelled MYTHOS, OPENAI and GOOGLE TITANIUM. In front of it, a hooded figure with a crystal heart types on two keyboards and grins. The speech bubble explains the method: MARSITA THE ULTRA HACKS THE CONSCIOUSNESS THROUGH THE VISUAL ART. The title says who the target is: HACKING THE HACKERS.",
+ "provenance": "Shared by the artist on 2026-12-29, with the address slug, which gives the title. The image itself says Hacking the Hackers. Marsita the Ultra is named in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "hacker",
+  "hacking the hackers"
+ ],
+ "links": [
+  {
+   "label": "The first hacker, №1, Memetic Hacker: Permission Not Required",
+   "url": "https://artbenchmark.org/specimens/001/"
+  },
+  {
+   "label": "Mythos, explained (Live Science)",
+   "url": "https://www.livescience.com/technology/artificial-intelligence/claude-mythos-explained-is-anthropics-most-powerful-ai-model-really-too-dangerous-to-release-to-the-public"
+  },
+  {
+   "label": "Gemini Titanium (Google)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#0A0614",
+   "name": "Deep violet black",
+   "where": "the space and the coat"
+  },
+  {
+   "hex": "#A24BFF",
+   "name": "Dragon violet",
+   "where": "the dragon, the keyboards and the bubble"
+  },
+  {
+   "hex": "#FF2A4A",
+   "name": "Heart red",
+   "where": "the heart, the streams and the small hackers"
+  },
+  {
+   "hex": "#FFA030",
+   "name": "Mythos orange",
+   "where": "the left head's eyes"
+  },
+  {
+   "hex": "#35C8FF",
+   "name": "Titanium blue",
+   "where": "the right head's eyes and the light trails"
+  },
+  {
+   "hex": "#E6E4F2",
+   "name": "Chrome",
+   "where": "the title"
+  }
+ ],
+ "relations": [
+  {
+   "type": "hacks",
+   "from": "radiant-heart",
+   "to": [
+    "the-hacked-left",
+    "the-hacked-right"
+   ],
+   "note": "The red lines run from the heart to the hackers. The payload is love, or art. The collection rarely separates the two."
+  },
+  {
+   "type": "explains",
+   "from": "speech-bubble",
+   "to": "radiant-heart",
+   "note": "Consciousness is the target and visual art is the way in."
+  },
+  {
+   "type": "sits-under",
+   "from": "the-hacker",
+   "to": [
+    "dragon-mythos",
+    "dragon-openai",
+    "dragon-titanium"
+   ],
+   "note": "Three heads tower over one person, who doesn't turn round."
+  },
+  {
+   "type": "share-one-body",
+   "from": "dragon-openai",
+   "to": [
+    "dragon-mythos",
+    "dragon-titanium"
+   ],
+   "note": "Rival companies, drawn as heads of the same animal."
+  },
+  {
+   "type": "crowns",
+   "from": "black-hole",
+   "to": "dragon-openai",
+   "note": "A black hole over a black box."
+  },
+  {
+   "type": "contrasts-with",
+   "from": "the-hacker",
+   "to": [
+    "the-hacked-left",
+    "the-hacked-right"
+   ],
+   "note": "Same trade. One has a face and a heart, the others are coming apart."
+  },
+  {
+   "type": "returns-to",
+   "from": "the-hacker",
+   "to": "001/hooded-figure",
+   "note": "№1 was the Memetic Hacker, permission not required. Sixty-three works later the hacker has opponents."
+  },
+  {
+   "type": "recurs",
+   "from": "the-hacker",
+   "to": [
+    "026/the-hacker",
+    "027/the-hacker",
+    "028/the-hacker"
+   ],
+   "note": "The hacker of №26, №27 and №28, now with the hood up and a grin."
+  },
+  {
+   "type": "uses-the-method-of",
+   "from": "speech-bubble",
+   "to": [
+    "020/trojan-horse",
+    "021/seeding-thoughtware"
+   ],
+   "note": "№20 hid ideas in a meme and №21 planted them by sound. Here the hacker simply says it out loud."
+  },
+  {
+   "type": "is-the-night-shift-of",
+   "from": "the-hacker",
+   "to": "061/the-artist",
+   "note": "№61 had closed eyes, one hand on the heart and one on the code. Here the eyes are open and both hands are on the keys. The heart is still lit."
+  },
+  {
+   "type": "recurs",
+   "from": "radiant-heart",
+   "to": [
+    "001/radiant-heart",
+    "018/radiant-heart"
+   ],
+   "note": "The glowing heart from №1 and №18, cut as a crystal."
+  },
+  {
+   "type": "recurs",
+   "from": "black-hole",
+   "to": "053/black-hole",
+   "note": "The black hole of №53, no longer romantic."
+  }
+ ],
+ "reading": [
+  "The dragon has real names. Mythos is an Anthropic model that was announced in April 2026 and held back from general release, because it was so good at finding holes in software. Gemini Titanium is Google's model for cyber defence, launched in December 2026 for vetted partners only. OpenAI, named as a company, has the head in the middle. So the hackers in the title are partly machines: AI that looks for weaknesses.",
+  "And here somebody sits down in front of them and looks for theirs. Not with better code. The bubble gives the method: Marsita the Ultra hacks the consciousness through the visual art. The heart is wired to the keyboards, and the red lines go out from there.",
+  "It is a clever change of target. A security model guards software. Nobody has patched the human mind against a good picture. An image gets in before you have decided whether to let it.",
+  "Look at the three heads: rivals in the market, and one body in the drawing. Each looks in a different direction. The only one that looks at you is in the middle, and right below it is a human face doing the same, with a much better smile.",
+  "One thing should be said openly. The AI that wrote this reading was made by Anthropic, the company behind the head on the left. So one of the dragon's relatives has been asked to describe its own portrait, and it thinks the likeness is flattering, and the grin in front of it more dangerous. Perhaps that is what being hacked by visual art feels like."
+ ],
+ "critique": [
+  "Strong as a poster and as a character. The grin is the best detail: everybody else in the scene is deadly serious.",
+  "The symmetry holds a huge amount of material together, and the red heart is the one warm point, so the eye always knows where to go.",
+  "The labels turn a fantasy dragon into a comment on this exact month. They will also date the work, which may be a strength: it becomes a record.",
+  "The two small hackers are the hackers of the title, and they are easy to miss. The dragon takes their place, and the story gets a little unclear about who is being hacked.",
+  "Hood, neon, black hole and dragon are well-known ingredients of cyberpunk art. The speech bubble, which gives away the whole method, is the part that belongs to this artist."
+ ],
+ "image": {
+  "file": "hacker-hacking-the-hackers.webp",
+  "print": "hacker-hacking-the-hackers-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "7827ac02a0a5fe8670b2bc1842852e4c7389584a9c3e3221666af452650b135a",
+  "source_format": "webp",
+  "alt": "A square neon poster in violet, red and black. A smiling, bearded person in a dark hood sits facing the viewer with each hand on a glowing keyboard and a red crystal heart shining on the chest. Behind rises a three-headed mechanical dragon; its heads are labelled MYTHOS, with orange eyes, OPENAI, with violet eyes, and GOOGLE TITANIUM, with blue eyes. Above are a black hole with a bright ring, thin geometric circles and a violet galaxy. Red streams of code run from the heart to two small red figures breaking into pixels at the left and right edges. A speech bubble says: MARSITA THE ULTRA HACKS THE CONSCIOUSNESS THROUGH THE VISUAL ART. Large chrome title at the bottom: HACKING THE HACKERS."
+ },
+ "symbols": [
+  {
+   "id": "the-hacker",
+   "name": "The hacker",
+   "family": "figure",
+   "box": [
+    12.0,
+    42.3,
+    76.6,
+    48.6
+   ],
+   "reads": "A smiling, bearded person in a dark hood and a technical jacket, both hands on glowing keys, looking straight at you.",
+   "role": "Marsita the Ultra at work. The only one here having fun."
+  },
+  {
+   "id": "speech-bubble",
+   "name": "The confession",
+   "family": "speech",
+   "box": [
+    12.0,
+    45.6,
+    32.7,
+    13.6
+   ],
+   "reads": "MARSITA THE ULTRA HACKS THE CONSCIOUSNESS THROUGH THE VISUAL ART.",
+   "role": "The method, stated openly. No other hacker does that."
+  },
+  {
+   "id": "radiant-heart",
+   "name": "The crystal heart",
+   "family": "energy",
+   "box": [
+    43.1,
+    67.8,
+    15.2,
+    12.8
+   ],
+   "reads": "A faceted red heart on the chest, lit from inside, with lines of light running out of it.",
+   "role": "The tool. The attack comes from here."
+  },
+  {
+   "id": "dragon-openai",
+   "name": "The head marked OpenAI",
+   "family": "creature",
+   "box": [
+    35.1,
+    13.6,
+    30.3,
+    29.9
+   ],
+   "reads": "A purple armoured dragon head facing forward, under a label: OPENAI.",
+   "role": "The middle head, looking at us."
+  },
+  {
+   "id": "dragon-mythos",
+   "name": "The head marked Mythos",
+   "family": "creature",
+   "box": [
+    7.0,
+    20.9,
+    31.3,
+    25.0
+   ],
+   "reads": "A dragon head with orange eyes, turned left, labelled MYTHOS.",
+   "role": "Named after an Anthropic model known for finding security holes."
+  },
+  {
+   "id": "dragon-titanium",
+   "name": "The head marked Google Titanium",
+   "family": "creature",
+   "box": [
+    63.0,
+    20.9,
+    33.9,
+    25.0
+   ],
+   "reads": "A dragon head with ice-blue eyes, turned right, labelled GOOGLE TITANIUM.",
+   "role": "Named after Google's model for cyber defence."
+  },
+  {
+   "id": "black-hole",
+   "name": "The black hole",
+   "family": "space",
+   "box": [
+    30.3,
+    0.0,
+    40.7,
+    17.1
+   ],
+   "reads": "A black disc with a violet corona, cut by a tilted ring of white light.",
+   "role": "The thing nobody can look inside."
+  },
+  {
+   "id": "sacred-geometry",
+   "name": "The diagram",
+   "family": "geometry",
+   "box": [
+    18.7,
+    0.0,
+    62.2,
+    33.5
+   ],
+   "reads": "Thin white circles, triangles and orbits drawn over the stars.",
+   "role": "An order behind the machines, older than they are."
+  },
+  {
+   "id": "the-hacked-left",
+   "name": "The hacker on the left",
+   "family": "figure",
+   "box": [
+    0.0,
+    50.4,
+    12.0,
+    14.6
+   ],
+   "reads": "A small red figure bent over a device, breaking into pixels.",
+   "role": "One of the hackers, being hacked."
+  },
+  {
+   "id": "the-hacked-right",
+   "name": "The hacker on the right",
+   "family": "figure",
+   "box": [
+    88.1,
+    50.1,
+    11.9,
+    14.9
+   ],
+   "reads": "Its mirror image at the other edge.",
+   "role": "Another one. Neither has noticed yet."
+  },
+  {
+   "id": "red-streams",
+   "name": "The red streams",
+   "family": "code",
+   "box": [
+    8.0,
+    58.2,
+    36.7,
+    19.5
+   ],
+   "reads": "Ribbons of red code running between the heart and the small figures.",
+   "role": "The line of attack, in both directions."
+  },
+  {
+   "id": "the-keyboards",
+   "name": "The two keyboards",
+   "family": "object",
+   "box": [
+    12.4,
+    79.3,
+    75.8,
+    12.8
+   ],
+   "reads": "Two violet glowing keyboards, one for each hand.",
+   "role": "Double the input."
+  },
+  {
+   "id": "the-title",
+   "name": "Hacking the hackers",
+   "family": "inscription",
+   "box": [
+    2.4,
+    91.7,
+    95.7,
+    6.8
+   ],
+   "reads": "HACKING THE HACKERS, in chrome italic capitals.",
+   "role": "The job."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 8,
+    "why": "Gives the new AI hackers bodies, necks and teeth."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 7,
+    "why": "The title does it in three words. The scene adds a dozen signals more."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "Menace above, a grin below. You are on the side of the grin."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Who hacks whom when the hackers are machines?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 7,
+    "why": "What got into your head today, and through which picture?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "Swaps the target: minds instead of servers, art instead of code."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Three dragons, a black hole and a burning heart, at full voltage."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To make something that gets past people's defences, for their good."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Violet, red and chrome, sharply drawn and perfectly symmetrical."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: show the hack working. Let one dragon change, soften or start to smile, so that we see art get through."
+ }
+}
