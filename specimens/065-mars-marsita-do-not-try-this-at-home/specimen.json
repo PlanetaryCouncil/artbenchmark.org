@@ -1,0 +1,374 @@
+{
+ "id": "065-mars-marsita-do-not-try-this-at-home",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Mars Marsita: Do Not Try This at Home",
+ "declared": "2026-12-30",
+ "declaration": "Specimen №65. Two ancient philosophers each offer a piece of wisdom: BE THE CHANGE YOU WANT TO SEE, and TREAT OTHERS THE WAY YOU WANT TO BE TREATED. Between them stands Mars Marsita, half toga and half neon jacket, with goggles on the forehead, soot on the cheeks and lightning around the head, and adds the safety warning: DO NOT TRY THIS AT HOME.",
+ "provenance": "Shared by the artist on 2026-12-30, with the title. Mars and Marsita are named on the T-shirt in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "Mars Marsita",
+  "do not try this at home"
+ ],
+ "palette": [
+  {
+   "hex": "#000000",
+   "name": "Stage black",
+   "where": "the background and the T-shirt"
+  },
+  {
+   "hex": "#19DDF5",
+   "name": "Wisdom cyan",
+   "where": "the left sign and philosopher"
+  },
+  {
+   "hex": "#FFC21A",
+   "name": "Golden rule yellow",
+   "where": "the right sign and philosopher"
+  },
+  {
+   "hex": "#E81FE0",
+   "name": "Warning magenta",
+   "where": "the middle sign, the jacket and the halo"
+  },
+  {
+   "hex": "#F6EBD2",
+   "name": "Sign cream",
+   "where": "the lettering"
+  }
+ ],
+ "relations": [
+  {
+   "type": "undercuts",
+   "from": "the-warning",
+   "to": [
+    "be-the-change",
+    "golden-rule"
+   ],
+   "note": "Two sentences that everybody agrees with, followed by the warning label from a stunt show."
+  },
+  {
+   "type": "proves",
+   "from": "the-soot",
+   "to": "the-warning",
+   "note": "Somebody tried it. Look at the cheeks."
+  },
+  {
+   "type": "contrasts-with",
+   "from": "the-soot",
+   "to": [
+    "philosopher-left",
+    "philosopher-right"
+   ],
+   "note": "The two thinkers are spotless. They only said it."
+  },
+  {
+   "type": "mirrors",
+   "from": "philosopher-left",
+   "to": "philosopher-right",
+   "note": "The same hand on the same chin, in two colours."
+  },
+  {
+   "type": "mixes",
+   "from": "mars-marsita",
+   "to": [
+    "philosopher-left",
+    "philosopher-right"
+   ],
+   "note": "Cyan from one side and gold from the other, with magenta in the middle."
+  },
+  {
+   "type": "joins",
+   "from": "the-clasps",
+   "to": "mars-marsita",
+   "note": "All three wear the same clasp. The one in the middle belongs to the school, and is the reason for its insurance."
+  },
+  {
+   "type": "splits",
+   "from": "laurel-and-spikes",
+   "to": "mars-marsita",
+   "note": "A winner's wreath on one side and an electric shock on the other."
+  },
+  {
+   "type": "repeats",
+   "from": "the-shirt",
+   "to": "the-bolts",
+   "note": "Three bolts on the shirt, three bolts in the air."
+  },
+  {
+   "type": "is-the-loud-side-of",
+   "from": "mars-marsita",
+   "to": [
+    "061/the-artist",
+    "018/marsita"
+   ],
+   "note": "№61 was the artist at peace and №18 was Marsita among the stars. This is what happens between the two."
+  },
+  {
+   "type": "continues",
+   "from": "mars-marsita",
+   "to": "064/the-hacker",
+   "note": "The grin of №64 has become a raised chin."
+  },
+  {
+   "type": "recurs",
+   "from": "the-warning",
+   "to": "050/warning-label",
+   "note": "№50 warned: may contain Marsita the Ultra. №65 is the rest of the label."
+  },
+  {
+   "type": "answers",
+   "from": "the-warning",
+   "to": "042/and-yet",
+   "note": "№42 listed four ideals and added: and yet. Here it is two ideals and a warning. The gap is the same, and this time it is funny."
+  }
+ ],
+ "reading": [
+  "Two old men with their hands on their chins say two true things. Be the change you want to see. Treat others the way you want to be treated. You have read both on a mug. Nobody disagrees with either.",
+  "Then the third one speaks: do not try this at home. It is the warning from stunt shows and chemistry videos, and it is exactly right here. Being the change is dangerous. Treating everyone as you want to be treated, really everyone, will get you into trouble faster than any firework.",
+  "Look at the faces. The philosophers are clean. The one in the middle has soot on both cheeks and goggles pushed up on the forehead. An experiment has just taken place. The others had the idea, and this one tested it.",
+  "The figure is built from two halves. Laurel wreath and toga on one side, spikes and a neon jacket on the other. All three wear the same golden clasp, so this is no outsider making fun of wisdom. It is a member of the school who did the homework and came back smoking.",
+  "A small note on the quotes. The golden rule is ancient and turns up in many cultures and religions. Be the change is usually credited to Gandhi, though nobody has found him saying it in those words. So the toga is a costume for both of them, which suits the picture: people like their wisdom to look old.",
+  "And of course the warning works backwards. Nothing makes people want to try something like being told not to. It may be the most effective way there is to recommend kindness."
+ ],
+ "critique": [
+  "It works as a joke has to: set-up, set-up, punchline. The two upper signs are read first, and the magenta one drops in underneath at the right moment.",
+  "Three colours for three voices, each tied to its head by its own bolt. A crowded image that nobody can misread.",
+  "The soot is the best idea in it, and it is small. Many viewers will miss the one detail that turns a pose into a story.",
+  "The middle figure stands between the philosophers like their equal or their successor. Without the joke that would be arrogant. With the joke it is charming.",
+  "The neon and the glassy triangles are a familiar poster style. The writing is what makes this one stand out."
+ ],
+ "image": {
+  "file": "mars-marsita-do-not-try-this-at-home.webp",
+  "print": "mars-marsita-do-not-try-this-at-home-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "7039c8a87b75ca67d2283cc83814ecebf98cae8a21071ad94a6cc8b0014f44ec",
+  "source_format": "webp",
+  "alt": "A square neon poster on black with three figures. On the left an old bearded philosopher in a glassy cyan toga, on the right a bald bearded one in a golden toga, both with a hand on the chin. Between them stands a person with a raised chin, purple spiked hair on one side and a golden laurel wreath on the other, brass goggles on the forehead and soot on both cheeks, half in a neon jacket and half in a toga, with a ring of lightning around the head. The black T-shirt says MARS, three lightning bolts, MARSITA. Lightning connects each head to a sign above: BE THE CHANGE YOU WANT TO SEE in cyan, TREAT OTHERS THE WAY YOU WANT TO BE TREATED in yellow, and DO NOT TRY THIS AT HOME in magenta."
+ },
+ "symbols": [
+  {
+   "id": "mars-marsita",
+   "name": "Mars Marsita",
+   "family": "figure",
+   "box": [
+    21.9,
+    42.7,
+    54.2,
+    57.3
+   ],
+   "reads": "A figure with a raised chin, half in a neon jacket and half in a toga, with soot on both cheeks, between two old philosophers.",
+   "role": "The third philosopher: the one who ran the experiment."
+  },
+  {
+   "id": "be-the-change",
+   "name": "Be the change",
+   "family": "speech",
+   "box": [
+    2.8,
+    3.6,
+    46.3,
+    17.0
+   ],
+   "reads": "BE THE CHANGE YOU WANT TO SEE, in a cyan neon frame.",
+   "role": "The first piece of wisdom."
+  },
+  {
+   "id": "golden-rule",
+   "name": "The golden rule",
+   "family": "speech",
+   "box": [
+    45.9,
+    3.6,
+    51.8,
+    17.0
+   ],
+   "reads": "TREAT OTHERS THE WAY YOU WANT TO BE TREATED, in a yellow neon frame.",
+   "role": "The second piece of wisdom, and one of the oldest there is."
+  },
+  {
+   "id": "the-warning",
+   "name": "The warning",
+   "family": "speech",
+   "box": [
+    21.4,
+    21.9,
+    57.7,
+    14.2
+   ],
+   "reads": "DO NOT TRY THIS AT HOME, in a magenta neon frame.",
+   "role": "The safety notice."
+  },
+  {
+   "id": "philosopher-left",
+   "name": "The cyan philosopher",
+   "family": "figure",
+   "box": [
+    0.0,
+    41.1,
+    34.7,
+    58.9
+   ],
+   "reads": "An old man with curls and a long beard in a glassy blue toga, hand on his chin.",
+   "role": "Thought, in the classical pose."
+  },
+  {
+   "id": "philosopher-right",
+   "name": "The golden philosopher",
+   "family": "figure",
+   "box": [
+    65.0,
+    42.3,
+    35.0,
+    57.7
+   ],
+   "reads": "A bald, bearded old man in a glassy golden toga, hand on his chin.",
+   "role": "Thought again, from the other side."
+  },
+  {
+   "id": "laurel-and-spikes",
+   "name": "Half laurel, half spikes",
+   "family": "symbol",
+   "box": [
+    36.3,
+    43.1,
+    25.1,
+    21.9
+   ],
+   "reads": "On one side of the head a golden laurel wreath, on the other a burst of purple spiked hair.",
+   "role": "Classical on one side, electric on the other."
+  },
+  {
+   "id": "the-goggles",
+   "name": "The goggles",
+   "family": "object",
+   "box": [
+    44.0,
+    46.7,
+    13.8,
+    6.4
+   ],
+   "reads": "Round brass goggles pushed up on the forehead.",
+   "role": "Lab equipment. An experiment has just finished."
+  },
+  {
+   "id": "the-soot",
+   "name": "The soot",
+   "family": "mark",
+   "box": [
+    45.5,
+    55.0,
+    12.4,
+    8.0
+   ],
+   "reads": "Dark smudges on both cheeks.",
+   "role": "The evidence that somebody tried it."
+  },
+  {
+   "id": "lightning-halo",
+   "name": "The lightning halo",
+   "family": "energy",
+   "box": [
+    26.7,
+    36.8,
+    47.4,
+    29.3
+   ],
+   "reads": "A ring of violet and cyan electricity around the head, throwing off sparks.",
+   "role": "A saint's halo, or a short circuit."
+  },
+  {
+   "id": "the-bolts",
+   "name": "The three bolts",
+   "family": "energy",
+   "box": [
+    8.8,
+    18.7,
+    80.9,
+    25.5
+   ],
+   "reads": "Three lightning bolts, cyan, magenta and yellow, connecting each saying to a head.",
+   "role": "Speech arriving like a power surge."
+  },
+  {
+   "id": "the-shirt",
+   "name": "The T-shirt",
+   "family": "signature",
+   "box": [
+    42.7,
+    77.8,
+    17.5,
+    7.4
+   ],
+   "reads": "MARS, three small lightning bolts, MARSITA, in yellow on black.",
+   "role": "The artist's name, worn like a band shirt."
+  },
+  {
+   "id": "the-clasps",
+   "name": "The clasps",
+   "family": "emblem",
+   "box": [
+    8.0,
+    63.4,
+    8.4,
+    7.7
+   ],
+   "reads": "A round golden clasp with a maze pattern. Each of the three togas has one.",
+   "role": "Membership of the same school."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 7,
+    "why": "Shows the gap between saying a wise thing and living it."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "All of ethics, and its problem, in three signs."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A real laugh, and then a small sting."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Why is it so dangerous to do what everybody agrees with?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "You have repeated both of these. When did you last try them?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "You will never read a wise quote on a wall in the same way again."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "Three colours of lightning and a face in the middle of it."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To try it at home, naturally."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Neon on black, crisp and perfectly balanced."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: turn up the soot. A smoking sleeve or a singed laurel would make the joke land from across the room, before anybody has read a word."
+ }
+}
