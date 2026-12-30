@@ -3,7 +3,7 @@
  "collection": "Marsita the Ultra & Planetary Council",
  "title": "Mars Marsita: Do Not Try This at Home",
  "declared": "2026-12-30",
- "declaration": "Specimen №65. Two ancient philosophers each offer a piece of wisdom: BE THE CHANGE YOU WANT TO SEE, and TREAT OTHERS THE WAY YOU WANT TO BE TREATED. Between them stands Mars Marsita, half toga and half neon jacket, with goggles on the forehead, soot on the cheeks and lightning around the head, and adds the safety warning: DO NOT TRY THIS AT HOME.",
+ "declaration": "Specimen №65. Two ancient philosophers each offer a piece of wisdom: BE THE CHANGE YOU WANT TO SEE, and TREAT OTHERS THE WAY YOU WANT TO BE TREATED. Between them stands Mars Marsita, half toga and half neon jacket, with goggles on the forehead, soot on the cheeks and lightning around the head, and adds the safety warning: DO NOT TRY THIS AT HOME. The artist's note: “The joke is also that I am from a very different vibe, a different energy.”",
  "provenance": "Shared by the artist on 2026-12-30, with the title. Mars and Marsita are named on the T-shirt in the image. Date of making and tools: to be recorded.",
  "keywords_from_artist": [
   "Mars Marsita",
@@ -60,6 +60,15 @@
     "philosopher-right"
    ],
    "note": "The two thinkers are spotless. They only said it."
+  },
+  {
+   "type": "has-another-energy-than",
+   "from": "mars-marsita",
+   "to": [
+    "philosopher-left",
+    "philosopher-right"
+   ],
+   "note": "Two of them are thinking. The third is plugged in."
   },
   {
    "type": "mirrors",
@@ -125,6 +134,7 @@
  "reading": [
   "Two old men with their hands on their chins say two true things. Be the change you want to see. Treat others the way you want to be treated. You have read both on a mug. Nobody disagrees with either.",
   "Then the third one speaks: do not try this at home. It is the warning from stunt shows and chemistry videos, and it is exactly right here. Being the change is dangerous. Treating everyone as you want to be treated, really everyone, will get you into trouble faster than any firework.",
+  "The artist points out the other half of the joke: the third one is from a completely different vibe. Two marble-calm sages, hands on chins, centuries of silence behind them, and between them somebody who looks as if they came straight from a rave in a laboratory. The first two lines sound like a temple. The third sounds like television. You laugh at the clash before you have worked out what it means.",
   "Look at the faces. The philosophers are clean. The one in the middle has soot on both cheeks and goggles pushed up on the forehead. An experiment has just taken place. The others had the idea, and this one tested it.",
   "The figure is built from two halves. Laurel wreath and toga on one side, spikes and a neon jacket on the other. All three wear the same golden clasp, so this is no outsider making fun of wisdom. It is a member of the school who did the homework and came back smoking.",
   "A small note on the quotes. The golden rule is ancient and turns up in many cultures and religions. Be the change is usually credited to Gandhi, though nobody has found him saying it in those words. So the toga is a costume for both of them, which suits the picture: people like their wisdom to look old.",
