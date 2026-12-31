@@ -1,0 +1,360 @@
+{
+ "id": "067-ai-prompt-shapes-verdict",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "The Prompt Shapes the Verdict",
+ "declared": "2026-12-31",
+ "declaration": "Specimen №67. A cosmic being with many faces holds up two documents. Asked IS THIS ACCURATE?, it stamps one HOLDS UP. Asked FIND WHAT'S WRONG?, it stamps the other NOT READY. The rule is written below: ask for accuracy and you get confirmation, ask for errors and you get problems. The two pages are signed with the artist's two names, Marsita the Ultra and Mars Robertson.",
+ "provenance": "Shared by the artist on 2026-12-31, with the address slug. Signed twice in the image, on the two documents: Marsita the Ultra and Mars Robertson. The artist writes that they love having the signature in the picture by default. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "AI",
+  "prompt shapes verdict",
+  "Mars",
+  "Marsita"
+ ],
+ "palette": [
+  {
+   "hex": "#0A0A24",
+   "name": "Cosmos",
+   "where": "the background"
+  },
+  {
+   "hex": "#2BE85A",
+   "name": "Approval green",
+   "where": "the left bubble, tick and verdict"
+  },
+  {
+   "hex": "#FF3B57",
+   "name": "Rejection red",
+   "where": "the right bubble, cross and verdict"
+  },
+  {
+   "hex": "#FFA845",
+   "name": "Ribbon gold",
+   "where": "the edges of the being and the box"
+  },
+  {
+   "hex": "#9A6BFF",
+   "name": "Ribbon violet",
+   "where": "the body and the rings"
+  }
+ ],
+ "relations": [
+  {
+   "type": "decides",
+   "from": "question-accurate",
+   "to": "verdict-holds",
+   "note": "The answer was half written when the question was asked."
+  },
+  {
+   "type": "decides",
+   "from": "question-wrong",
+   "to": "verdict-not-ready",
+   "note": "The same thing the other way round."
+  },
+  {
+   "type": "mirrors",
+   "from": "document-left",
+   "to": "document-right",
+   "note": "Two pages, one judge. Only the question is different, and the name at the bottom."
+  },
+  {
+   "type": "turns-into",
+   "from": "cosmic-judge",
+   "to": "the-faces",
+   "note": "One mind showing each visitor the face they came for."
+  },
+  {
+   "type": "stays-the-same-as",
+   "from": "spiral-galaxy",
+   "to": "cosmic-judge",
+   "note": "What it knows doesn't move. What it looks for does."
+  },
+  {
+   "type": "explains",
+   "from": "the-rule",
+   "to": "the-title",
+   "note": "The title is the finding and the box is the manual."
+  },
+  {
+   "type": "is-signed-like",
+   "from": "document-left",
+   "to": [
+    "018/signature",
+    "065/the-shirt"
+   ],
+   "note": "The two names again: on №18 it was Marsita alone, on the shirt of №65 both. Here each gets a page."
+  },
+  {
+   "type": "is-the-cosmic-cousin-of",
+   "from": "cosmic-judge",
+   "to": "018/marsita",
+   "note": "The same cross-legged stillness and the same light. №18 radiates, and №67 has to give an opinion."
+  },
+  {
+   "type": "continues",
+   "from": "the-title",
+   "to": "066/the-advice",
+   "note": "№66 said: change the frame. №67 shows how much the frame was doing."
+  },
+  {
+   "type": "tests",
+   "from": "question-wrong",
+   "to": "040/speech-bubble",
+   "note": "In №40 an artist talks with an AI. This is the small print for that conversation."
+  },
+  {
+   "type": "recurs",
+   "from": "ripple-pools",
+   "to": [
+    "018/ripple-pools",
+    "018b/ripple-pools"
+   ],
+   "note": "The rings from under №18 and №18B, back under another meditating figure."
+  },
+  {
+   "type": "recurs",
+   "from": "spiral-galaxy",
+   "to": [
+    "001/spiral-galaxy",
+    "061/spiral-galaxy"
+   ],
+   "note": "The galaxy has moved into the chest."
+  }
+ ],
+ "reading": [
+  "Ask an AI whether your text is accurate, and it tends to look for reasons to say yes. Ask it to find what is wrong, and it will find something. The knowledge is the same and so is the page. The search has changed direction.",
+  "The picture gives this a body. One being, many faces, a document in each hand. It isn't lying to either visitor. It turns towards the question, the way a good host turns towards a guest, and that is the problem. Count the faces: two look towards “is this accurate?” and three towards “find what's wrong”. Finding fault has the majority.",
+  "Look at the signatures. The page that holds up is signed Marsita the Ultra. The page that isn't ready is signed Mars Robertson. They are the same person. So there is a private joke inside the public one: the cosmic self gets approved, and the one who has to do the paperwork gets sent back.",
+  "People do this too. Judges know it as the leading question, and friends know it as “be honest, but do you like it?”. What is new is the scale: millions of people now ask a machine for a verdict every day, and hear their own question coming back with a stamp on it.",
+  "And this page is not innocent. An AI scores the works in this collection. Shortly before this picture arrived, the artist asked it whether a word of praise for №66 was really deserved, and it promptly found several reasons why it might not be. The work describes its own reviewer, and the reviewer pleads guilty.",
+  "The way out is on the two hands. Ask both questions. If the page survives “is this accurate?” and also survives “find what's wrong”, you have learned something. One question gives you a mirror. Two give you a measurement."
+ ],
+ "critique": [
+  "One of the most useful ideas in the collection. You can apply it the next time you type something.",
+  "The left and right halves are perfectly matched: bubble, page, stamp, verdict, green against red. The structure is the argument.",
+  "The two signatures are the best detail, and they make a general point personal.",
+  "The two pages don't look quite the same, so a careful viewer could think that the right one really is worse. The whole point depends on them being identical.",
+  "It is dense. Ribbons, faces, rings and galaxies surround a message that needs calm. The box at the bottom suggests that the picture didn't quite trust itself."
+ ],
+ "image": {
+  "file": "ai-prompt-shapes-verdict.webp",
+  "print": "ai-prompt-shapes-verdict-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "485a465a7b1028ee51e2367a1aa091e73a3403a126613d677acf80a4cd62b09c",
+  "source_format": "webp",
+  "alt": "A square neon image. A cosmic being made of flowing ribbons of violet, blue and gold light sits cross-legged with a spiral galaxy in its heart-shaped chest and six faces, the middle one looking up. Each open hand holds up a glowing document. On the left, under a green speech bubble, IS THIS ACCURATE?, the page has a green tick, is signed Marsita the Ultra and is labelled HOLDS UP. On the right, under a red speech bubble, FIND WHAT'S WRONG?, the page has red lines and a red cross, is signed Mars Robertson and is labelled NOT READY. Title at the top: THE PROMPT SHAPES THE VERDICT. In a box at the bottom: ASK FOR ACCURACY, arrow, CONFIRMATION. ASK FOR ERRORS, arrow, PROBLEMS."
+ },
+ "symbols": [
+  {
+   "id": "cosmic-judge",
+   "name": "The cosmic judge",
+   "family": "figure",
+   "box": [
+    15.9,
+    13.6,
+    68.2,
+    67.0
+   ],
+   "reads": "A being woven from ribbons of light, cross-legged, with galaxies inside and several faces, holding a document in each hand.",
+   "role": "The AI, drawn as an oracle: one body, many faces."
+  },
+  {
+   "id": "the-faces",
+   "name": "The faces",
+   "family": "face",
+   "box": [
+    29.9,
+    16.3,
+    40.3,
+    20.3
+   ],
+   "reads": "Six faces of light. One looks up in the middle, two turn left to the friendly question and three turn right to the suspicious one.",
+   "role": "The same mind, turned towards whoever is asking."
+  },
+  {
+   "id": "question-accurate",
+   "name": "Is this accurate?",
+   "family": "speech",
+   "box": [
+    4.6,
+    12.4,
+    24.7,
+    15.6
+   ],
+   "reads": "IS THIS ACCURATE? in a green speech bubble.",
+   "role": "The friendly question."
+  },
+  {
+   "id": "question-wrong",
+   "name": "Find what's wrong",
+   "family": "speech",
+   "box": [
+    71.2,
+    12.4,
+    24.3,
+    15.6
+   ],
+   "reads": "FIND WHAT'S WRONG? in a red speech bubble.",
+   "role": "The suspicious question."
+  },
+  {
+   "id": "document-left",
+   "name": "The paper that passes",
+   "family": "document",
+   "box": [
+    6.5,
+    26.7,
+    19.6,
+    22.1
+   ],
+   "reads": "A page of clean blue lines with a green tick, signed Marsita the Ultra.",
+   "role": "Approved."
+  },
+  {
+   "id": "document-right",
+   "name": "The paper that fails",
+   "family": "document",
+   "box": [
+    74.2,
+    26.7,
+    19.5,
+    22.1
+   ],
+   "reads": "A page with three lines in red and a red cross, signed Mars Robertson.",
+   "role": "Rejected."
+  },
+  {
+   "id": "verdict-holds",
+   "name": "Holds up",
+   "family": "inscription",
+   "box": [
+    1.2,
+    54.6,
+    24.7,
+    8.0
+   ],
+   "reads": "HOLDS UP, in a green frame.",
+   "role": "The verdict on the left."
+  },
+  {
+   "id": "verdict-not-ready",
+   "name": "Not ready",
+   "family": "inscription",
+   "box": [
+    74.6,
+    54.6,
+    24.5,
+    8.0
+   ],
+   "reads": "NOT READY, in a red frame.",
+   "role": "The verdict on the right."
+  },
+  {
+   "id": "spiral-galaxy",
+   "name": "The galaxy in the heart",
+   "family": "cosmos",
+   "box": [
+    42.7,
+    39.9,
+    15.2,
+    15.9
+   ],
+   "reads": "A spiral galaxy glowing in a heart-shaped chest.",
+   "role": "Everything it knows. That part doesn't change with the question."
+  },
+  {
+   "id": "the-title",
+   "name": "The prompt shapes the verdict",
+   "family": "inscription",
+   "box": [
+    5.7,
+    1.8,
+    88.5,
+    6.9
+   ],
+   "reads": "THE PROMPT SHAPES THE VERDICT, in chrome capitals.",
+   "role": "The finding."
+  },
+  {
+   "id": "the-rule",
+   "name": "The rule",
+   "family": "inscription",
+   "box": [
+    4.0,
+    83.6,
+    92.1,
+    12.5
+   ],
+   "reads": "ASK FOR ACCURACY → CONFIRMATION. ASK FOR ERRORS → PROBLEMS.",
+   "role": "The finding again, as instructions for use."
+  },
+  {
+   "id": "ripple-pools",
+   "name": "The rings below",
+   "family": "field",
+   "box": [
+    0.0,
+    74.2,
+    100.0,
+    10.0
+   ],
+   "reads": "Wide rings of light spreading from under the figure.",
+   "role": "Every question makes waves."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "Makes a hidden bias visible: the answer leaning towards the question."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 8,
+    "why": "Two questions, two stamps, one judge. The box at the bottom repeats it."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "More of an \"aha\" than a feeling."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "If the question decides the answer, what is the answer worth?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "How do you ask when you already know what you want to hear?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 9,
+    "why": "You will hear the verdict hiding in your own questions."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 9,
+    "why": "A many-faced being of light at full brightness."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To ask twice, in opposite directions, before believing either answer."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 7,
+    "why": "Splendid and very dense. The ribbons compete with the message."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: make it plain that both hands hold the same page, word for word. Then drop the box at the bottom, because the picture will have said it."
+ }
+}
