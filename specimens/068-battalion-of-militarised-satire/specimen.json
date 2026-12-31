@@ -1,0 +1,344 @@
+{
+ "id": "068-battalion-of-militarised-satire",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Battalion of Militarised Satire",
+ "declared": "2026-12-31",
+ "sections": [
+  "satire"
+ ],
+ "declaration": "Specimen №68. Satire. In a military lecture hall, Professor General Admiral F. L. Amingo teaches rows of helmeted flamingos how to speak. The phrase “BEING BOMBED” SUGGESTS VIOLENCE. FROM NOW ON, SAY “HELPING THEM REPRIORITISE WHAT'S IMPORTANT.” A propaganda poster about how propaganda is made: the bombs stay, and the words are changed. Issued by the BATTALION OF MILITARISED SATIRE.",
+ "provenance": "Shared by the artist on 2026-12-31 as militarised satire and a propaganda poster. The title is taken from the words in the image, and so is the address. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "militarised satire",
+  "propaganda poster"
+ ],
+ "links": [
+  {
+   "label": "George Orwell, Politics and the English Language (1946)",
+   "url": "https://en.wikipedia.org/wiki/Politics_and_the_English_Language"
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#12322F",
+   "name": "Barracks green",
+   "where": "the metal walls"
+  },
+  {
+   "hex": "#F0E4C4",
+   "name": "Screen cream",
+   "where": "the projection"
+  },
+  {
+   "hex": "#7A0F14",
+   "name": "Forbidden red",
+   "where": "the phrase that is no longer allowed"
+  },
+  {
+   "hex": "#0D1A33",
+   "name": "Approved navy",
+   "where": "the new phrase and the uniform"
+  },
+  {
+   "hex": "#E67F83",
+   "name": "Flamingo pink",
+   "where": "everybody"
+  },
+  {
+   "hex": "#D9A441",
+   "name": "Braid gold",
+   "where": "the uniform and the nameplate"
+  }
+ ],
+ "relations": [
+  {
+   "type": "replaces",
+   "from": "approved-phrase",
+   "to": "forbidden-phrase",
+   "note": "Five words for two, and the bomb is gone. That is what it is for."
+  },
+  {
+   "type": "commands",
+   "from": "flamingo-admiral",
+   "to": "the-recruits",
+   "note": "One speaks and the rest repeat."
+  },
+  {
+   "type": "disarms",
+   "from": "the-pointer",
+   "to": "the-medals",
+   "note": "A chest full of war decorations and a stick for pointing at words."
+  },
+  {
+   "type": "puns-on",
+   "from": "the-nameplate",
+   "to": "flamingo-admiral",
+   "note": "F. L. Amingo. Rank in full, species in code."
+  },
+  {
+   "type": "decorates",
+   "from": "the-glasses",
+   "to": "the-cap",
+   "note": "Professor, general and admiral on one head. Nobody in the room outranks that hat on any subject."
+  },
+  {
+   "type": "belongs-to-the-same-state-as",
+   "from": "battalion-name",
+   "to": [
+    "024b/the-name",
+    "036/inscription",
+    "060/ministry-name"
+   ],
+   "note": "A department, an inspectorate, a ministry. Now satire has an army."
+  },
+  {
+   "type": "carries-out",
+   "from": "approved-phrase",
+   "to": "060/speech-bubble",
+   "note": "№60: increase the military. №68 shows what the new budget is spent on."
+  },
+  {
+   "type": "has-the-same-voice-as",
+   "from": "approved-phrase",
+   "to": "052/the-caption",
+   "note": "The caption of №52 said: bombing = legal. Here is the office where such sentences are written."
+  },
+  {
+   "type": "is-the-dark-side-of",
+   "from": "approved-phrase",
+   "to": "067/the-rule",
+   "note": "№67 showed how a question shapes the answer. Here a phrase shapes the crime."
+  },
+  {
+   "type": "takes-over-from",
+   "from": "flamingo-admiral",
+   "to": [
+    "035/flamingo-judge",
+    "060/flamingo-politician"
+   ],
+   "note": "The flamingo has been a judge and a politician. The uniform was only a matter of time."
+  }
+ ],
+ "reading": [
+  "The complaint on the screen is that “being bombed” suggests violence. It does. That is the problem the army has decided to solve, and it solves it in the cheapest way there is: it changes the phrase.",
+  "The new version is perfect office language. Helping them reprioritise what's important. It sounds like a workshop with coffee. There is no bomb in it, no pilot and no dead, only help. And the horrible thing is that it is nearly true. People whose houses have been bombed do find out very quickly what is important.",
+  "This is exaggerated, though not by much. Collateral damage means killed civilians. A surgical strike has no surgeon. George Orwell described the method in 1946, in “Politics and the English Language”: defenceless villages are bombarded from the air, he wrote, and “this is called pacification”.",
+  "Look at who is listening. The recruits are flamingos too, all in the same helmet, all looking the same way. We see them from behind, which means that we are sitting in the last row. The lesson is for us as well. A euphemism doesn't work until somebody repeats it.",
+  "The satire is aimed at the language of the powerful and never at the people under the bombs. They are not in the picture. In the sentence on the screen they have already become “them”. Nobody in the room mentions it."
+ ],
+ "critique": [
+  "One of the sharpest pieces of writing in the collection. The new phrase is funny, plausible and appalling, all at once.",
+  "The style is exactly right. It is a propaganda poster that explains propaganda, painted with enough care to pass for the real thing.",
+  "Red for the word that is forbidden and navy for the one that is approved. The colours have already chosen a side before you read.",
+  "F. L. Amingo is a small, silly joke in a heavy picture, and the picture needs it.",
+  "Everybody in the room agrees, so there is no tension in the scene. All of it has to come from the viewer."
+ ],
+ "image": {
+  "file": "battalion-of-militarised-satire.webp",
+  "print": "battalion-of-militarised-satire-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "703ff086a10bc55d1f92871db53e007b44c51c553178b7921ad23f6e4ad0668b",
+  "source_format": "webp",
+  "alt": "A square painted poster in the style of old military propaganda. In a dark green metal room under the stencilled words BATTALION OF MILITARISED SATIRE, a stern pink flamingo in a naval dress uniform with gold epaulettes, medals, a white cap and tiny gold glasses stands at a wooden lectern and points at a projection screen. The brass plate on the lectern says PROFESSOR GENERAL ADMIRAL F. L. AMINGO. The screen says, in red: “BEING BOMBED” SUGGESTS VIOLENCE, and below, in navy: FROM NOW ON, SAY “HELPING THEM REPRIORITISE WHAT'S IMPORTANT.” In the foreground, rows of flamingos in helmets with netting are seen from behind, listening."
+ },
+ "symbols": [
+  {
+   "id": "flamingo-admiral",
+   "name": "The Professor General Admiral",
+   "family": "figure",
+   "box": [
+    0.0,
+    11.2,
+    43.5,
+    59.4
+   ],
+   "reads": "A stern flamingo in a navy dress uniform with gold braid, medals and small gold glasses, holding a pointer.",
+   "role": "The authority on what words mean."
+  },
+  {
+   "id": "the-cap",
+   "name": "The cap",
+   "family": "object",
+   "box": [
+    6.8,
+    11.2,
+    22.1,
+    15.6
+   ],
+   "reads": "A white naval cap with a crown, an anchor and golden leaves.",
+   "role": "Rank, at the top, where it can be seen."
+  },
+  {
+   "id": "the-glasses",
+   "name": "The little glasses",
+   "family": "object",
+   "box": [
+    22.7,
+    26.3,
+    6.9,
+    3.3
+   ],
+   "reads": "Tiny gold reading glasses resting on the beak.",
+   "role": "The professor in the admiral. He has read the word carefully."
+  },
+  {
+   "id": "the-medals",
+   "name": "The medals",
+   "family": "object",
+   "box": [
+    19.1,
+    49.0,
+    8.4,
+    12.4
+   ],
+   "reads": "A row of ribbons, four medals and a star.",
+   "role": "Awarded for vocabulary."
+  },
+  {
+   "id": "forbidden-phrase",
+   "name": "Being bombed",
+   "family": "inscription",
+   "box": [
+    37.5,
+    10.8,
+    60.2,
+    16.7
+   ],
+   "reads": "“BEING BOMBED” SUGGESTS VIOLENCE, in dark red.",
+   "role": "The problem, according to the army: the word."
+  },
+  {
+   "id": "approved-phrase",
+   "name": "Helping them reprioritise",
+   "family": "inscription",
+   "box": [
+    37.9,
+    30.3,
+    60.2,
+    34.1
+   ],
+   "reads": "FROM NOW ON, SAY “HELPING THEM REPRIORITISE WHAT'S IMPORTANT.” In navy blue.",
+   "role": "The approved replacement."
+  },
+  {
+   "id": "the-pointer",
+   "name": "The pointer",
+   "family": "object",
+   "box": [
+    33.1,
+    63.4,
+    29.5,
+    7.6
+   ],
+   "reads": "A thin stick held in a feathery pink hand, aimed at the last line.",
+   "role": "The only weapon used in the room."
+  },
+  {
+   "id": "the-nameplate",
+   "name": "The nameplate",
+   "family": "inscription",
+   "box": [
+    4.9,
+    70.8,
+    25.7,
+    8.8
+   ],
+   "reads": "PROFESSOR GENERAL ADMIRAL F. L. AMINGO, on brass.",
+   "role": "Say the name quickly."
+  },
+  {
+   "id": "the-recruits",
+   "name": "The recruits",
+   "family": "crowd",
+   "box": [
+    0.0,
+    74.8,
+    100.0,
+    25.2
+   ],
+   "reads": "Rows of flamingos in helmets with netting, seen from behind, all facing the screen.",
+   "role": "The people who will have to say it."
+  },
+  {
+   "id": "battalion-name",
+   "name": "Battalion of Militarised Satire",
+   "family": "inscription",
+   "box": [
+    18.3,
+    0.0,
+    78.1,
+    4.8
+   ],
+   "reads": "BATTALION OF MILITARISED SATIRE, in stencil letters on a green metal wall.",
+   "role": "The newest unit in the collection's satirical state."
+  },
+  {
+   "id": "the-projector",
+   "name": "The projector",
+   "family": "machine",
+   "box": [
+    0.0,
+    0.0,
+    17.9,
+    18.7
+   ],
+   "reads": "An old lamp throwing a beam across the room.",
+   "role": "Light from one side only."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "Shows the moment a word is taken out of use."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "Two sentences on a screen, and a whole system of propaganda."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 8,
+    "why": "A laugh that turns cold about a second later."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 8,
+    "why": "Which phrases in today's news were approved in a room like this?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "How many of these words do you use yourself?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 9,
+    "why": "You will hear the slide behind every soft military phrase."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "Heavy and still, as a lecture should be."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To say the plain word."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 9,
+    "why": "Rich, precise and beautifully lit. It looks like a real wartime poster."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: one recruit looking back at us, or one empty seat. A single small doubt in the room would make everybody else's obedience visible."
+ }
+}
