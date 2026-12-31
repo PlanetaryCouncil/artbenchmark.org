@@ -1,0 +1,346 @@
+{
+ "id": "069-identifin-identity-adaptation",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Identifin: For AI-Induced Identity Crises",
+ "declared": "2026-12-31",
+ "sections": [
+  "satire"
+ ],
+ "declaration": "Specimen №69. Satire: Identifin is not a real medicine. Three boxes of tablets for AI-induced identity crises, in Translator, Graphic Designer and Junior Software Developer Flavour. On each one a fingerprint dissolves into pixels. The yellow label warns: Do not share with other patients. Identity mix-up may occur. Issued by the Ministry of AI Literacy and Labor Adaptation.",
+ "provenance": "Shared by the artist on 2026-12-31 with the address “identifin-identity-adaptation”. The title is taken from the words on the box. Unsigned. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "identifin",
+  "identity",
+  "adaptation"
+ ],
+ "links": [
+  {
+   "label": "The real proposal: Artificial Intelligence Replacement Dysfunction (Cureus, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12459875/"
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#BFC5D8",
+   "name": "Clinic grey-blue",
+   "where": "the background"
+  },
+  {
+   "hex": "#EEEFF5",
+   "name": "Box white",
+   "where": "the packaging and the tablets"
+  },
+  {
+   "hex": "#077085",
+   "name": "Translator teal",
+   "where": "the first box"
+  },
+  {
+   "hex": "#4A1A9C",
+   "name": "Designer violet",
+   "where": "the second box"
+  },
+  {
+   "hex": "#C00D55",
+   "name": "Developer crimson",
+   "where": "the third box"
+  },
+  {
+   "hex": "#FFEB05",
+   "name": "Warning yellow",
+   "where": "the label below"
+  }
+ ],
+ "relations": [
+  {
+   "type": "contradicts",
+   "from": "the-fingerprint",
+   "to": "the-name",
+   "note": "A fingerprint belongs to one person. Here the same print is on all three boxes."
+  },
+  {
+   "type": "exposes",
+   "from": "the-tablet",
+   "to": [
+    "translator-box",
+    "designer-box",
+    "developer-box"
+   ],
+   "note": "Three flavours outside and one white tablet inside."
+  },
+  {
+   "type": "jokes-about",
+   "from": "the-warning",
+   "to": "the-tablet",
+   "note": "If all the tablets are the same, the mix-up has already happened."
+  },
+  {
+   "type": "completes",
+   "from": "the-blister",
+   "to": [
+    "translator-box",
+    "designer-box",
+    "developer-box"
+   ],
+   "note": "It lies where a fourth box should be. The next profession has not been printed yet."
+  },
+  {
+   "type": "authorises",
+   "from": "the-ministry",
+   "to": "the-warning",
+   "note": "The ministry offers a tablet and a warning. It does not offer a job."
+  },
+  {
+   "type": "comes-from-the-same-ministry-as",
+   "from": "the-ministry",
+   "to": "048/footer-mark",
+   "note": "In №48 it was only the Ministry of AI Literacy. Labor Adaptation is new."
+  },
+  {
+   "type": "is-the-other-side-of",
+   "from": "the-name",
+   "to": "048/genius-scale",
+   "note": "№48: AI makes everybody a super genius. №69: AI makes everybody a patient."
+  },
+  {
+   "type": "repeats",
+   "from": "warning-triangle",
+   "to": [
+    "048/warning-banner",
+    "050/warning-label"
+   ],
+   "note": "The yellow label again, the collection's favourite way to tell a joke with a straight face."
+  },
+  {
+   "type": "shares-a-shelf-with",
+   "from": "the-blister",
+   "to": "045/painkiller-jar",
+   "note": "A second item for the first aid kit."
+  },
+  {
+   "type": "answers-badly",
+   "from": "the-name",
+   "to": "063/the-question",
+   "note": "№63 asks what it means to be human in the age of AI. This is the answer in tablet form."
+  },
+  {
+   "type": "continues",
+   "from": "developer-box",
+   "to": [
+    "019/fax-specialist",
+    "019/monk-copyist"
+   ],
+   "note": "№19 laughed at jobs that machines had already taken. These three are still at their desks."
+  }
+ ],
+ "reading": [
+  "“For AI-induced identity crises.” It is set in the calm type of a painkiller box, and that is why it works. Something frightening has been given a product name, a dose and a pack size.",
+  "Look at the fingerprints. A fingerprint is the one mark that should be different for everybody, and the same print is on all three boxes. Only the colour changes. The medicine for a lost identity comes with somebody else's.",
+  "The strip shows what is inside: plain white tablets, all alike. So “flavour” is only on the packaging. The warning says that an identity mix-up may occur if you share them. It would be hard to tell.",
+  "The three professions are well chosen. Translators, graphic designers and junior developers are among those who hear most often that a machine can do their work now. For many people a job is also the first thing they say about themselves, so the tablet treats two losses at once.",
+  "Reality is not far behind. In 2025 a paper in the medical journal Cureus proposed a name for this distress: artificial intelligence replacement dysfunction. Its authors include the loss of professional identity among the symptoms. It is a proposal and not a recognised diagnosis.",
+  "The joke is on the ministry. People lose their work and the state sends them something to swallow. It is not aimed at anybody who takes real medicine or who is really struggling."
+ ],
+ "critique": [
+  "The idea is complete in one glance and gets better on the second, when you notice the repeated fingerprint.",
+  "The packaging is convincing. The spacing, the coloured bands and the small print of the dose all follow the rules of a real pharmacy shelf.",
+  "“Identity mix-up may occur” is the best line: dry, short and exactly in the voice of a leaflet.",
+  "“Flavour” is British and “Labor” is American. In a picture about mixed-up identity it can almost pass for a side effect.",
+  "As an image it is a neat product shot, and the design carries it more than the picture does. There is no person here and no trace of one."
+ ],
+ "image": {
+  "file": "identifin-identity-adaptation.webp",
+  "print": "identifin-identity-adaptation-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "ac34285ccee9f174c2b26168fbbe692d0dacd7118998f2634e1f883599d483b9",
+  "source_format": "webp",
+  "alt": "A square, realistic product photo on a pale blue-grey background. Three identical white medicine boxes are labelled Identifin 20 mg, For AI-induced identity crises, 28 tablets, each with a fingerprint dissolving into pixels. The teal box says Translator Flavour, the violet box Graphic Designer Flavour and the crimson box Junior Software Developer Flavour. In the fourth place lies a silver blister pack with seven plain white tablets. Below, a bright yellow band with a black warning triangle says: Do not share with other patients. Identity mix-up may occur. Ministry of AI Literacy and Labor Adaptation."
+ },
+ "symbols": [
+  {
+   "id": "translator-box",
+   "name": "Translator Flavour",
+   "family": "object",
+   "box": [
+    2.8,
+    12.4,
+    46.3,
+    26.7
+   ],
+   "reads": "A white medicine box with a teal band: Identifin 20 mg, 28 tablets, Translator Flavour.",
+   "role": "The first patient."
+  },
+  {
+   "id": "designer-box",
+   "name": "Graphic Designer Flavour",
+   "family": "object",
+   "box": [
+    50.9,
+    12.4,
+    46.4,
+    26.7
+   ],
+   "reads": "The same box with a violet band: Graphic Designer Flavour.",
+   "role": "The second patient."
+  },
+  {
+   "id": "developer-box",
+   "name": "Junior Software Developer Flavour",
+   "family": "object",
+   "box": [
+    2.8,
+    43.9,
+    46.4,
+    26.7
+   ],
+   "reads": "The same box with a crimson band: Junior Software Developer Flavour.",
+   "role": "The third patient."
+  },
+  {
+   "id": "the-name",
+   "name": "Identifin",
+   "family": "inscription",
+   "box": [
+    4.8,
+    18.5,
+    28.3,
+    8.0
+   ],
+   "reads": "Identifin 20 mg. For AI-induced identity crises.",
+   "role": "The medicine, and the illness it was invented for."
+  },
+  {
+   "id": "the-fingerprint",
+   "name": "The dissolving fingerprint",
+   "family": "object",
+   "box": [
+    33.1,
+    16.3,
+    14.5,
+    15.9
+   ],
+   "reads": "A fingerprint whose right edge breaks into square pixels and drifts away.",
+   "role": "The oldest proof that you are you, turning into data."
+  },
+  {
+   "id": "the-blister",
+   "name": "The blister pack",
+   "family": "object",
+   "box": [
+    51.4,
+    44.8,
+    45.5,
+    26.0
+   ],
+   "reads": "A silver strip with seven round white tablets, four above and three below.",
+   "role": "One week of being somebody."
+  },
+  {
+   "id": "the-tablet",
+   "name": "The tablet",
+   "family": "object",
+   "box": [
+    64.4,
+    50.4,
+    8.8,
+    8.0
+   ],
+   "reads": "A plain white tablet with a line down the middle and no mark.",
+   "role": "The same for every profession."
+  },
+  {
+   "id": "the-warning",
+   "name": "Identity mix-up may occur",
+   "family": "inscription",
+   "box": [
+    22.7,
+    79.7,
+    69.4,
+    10.4
+   ],
+   "reads": "Do not share with other patients. Identity mix-up may occur.",
+   "role": "The punchline, written as a safety notice."
+  },
+  {
+   "id": "warning-triangle",
+   "name": "The warning triangle",
+   "family": "sign",
+   "box": [
+    9.2,
+    79.6,
+    12.5,
+    11.3
+   ],
+   "reads": "A black triangle with an exclamation mark on bright yellow.",
+   "role": "The part that looks official."
+  },
+  {
+   "id": "the-ministry",
+   "name": "Ministry of AI Literacy and Labor Adaptation",
+   "family": "inscription",
+   "box": [
+    22.7,
+    91.3,
+    58.2,
+    3.6
+   ],
+   "reads": "Ministry of AI Literacy and Labor Adaptation.",
+   "role": "The issuing authority. It has a new department."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "Losing your profession to a machine, shown as something you pick up at the pharmacy."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "One product, three flavours and one warning. Nothing needs explaining."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 7,
+    "why": "You laugh first. It gets sadder if your job is on one of the boxes."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "How much of you is left when the job title goes?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 8,
+    "why": "Which flavour would yours be?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 8,
+    "why": "You will start inventing boxes for everybody you know."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 5,
+    "why": "A product photo. Only the pixels move."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 7,
+    "why": "To say who you are without naming your job."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "Clean and completely believable packaging, with every word spelled right."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: one human trace. A bent box, a missing tablet, a name written on the label by hand. The patient is absent, and one sign of them would make the joke hurt."
+ }
+}
