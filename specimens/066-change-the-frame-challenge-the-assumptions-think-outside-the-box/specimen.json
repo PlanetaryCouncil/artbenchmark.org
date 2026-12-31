@@ -1,0 +1,384 @@
+{
+ "id": "066-change-the-frame-challenge-the-assumptions-think-outside-the-box",
+ "collection": "Marsita the Ultra & Planetary Council",
+ "title": "Change the Frame, Challenge the Assumptions, Think Outside the Box",
+ "declared": "2026-12-31",
+ "declaration": "Specimen №66. The trolley problem, drawn on a sheet, and a starry white rabbit from the REALITY AUDIT INSPECTORATE lifting the corner. Behind the page are the night sky, falling code and a third track in gold. WE'RE NOT TELLING YOU HOW TO SOLVE IMPOSSIBLE ETHICAL DILEMMAS, it says at the top. The advice is at the bottom, on the other side: CHANGE THE FRAME, CHALLENGE THE ASSUMPTIONS, THINK OUTSIDE OF THE BOX. The work goes with a proposal the artist made for Claude's constitution, the document in which Anthropic describes how its AI should think and behave.",
+ "provenance": "Shared by the artist on 2026-12-31, with the title and a link to the artist's proposal, issue 22 in the public claude-constitution repository, opened on 2026-12-30. Marked Planetary Council in the image. Date of making and tools: to be recorded.",
+ "keywords_from_artist": [
+  "change the frame",
+  "challenge the assumptions",
+  "think outside the box",
+  "Claude constitution"
+ ],
+ "links": [
+  {
+   "label": "The artist's proposal for Claude's constitution (GitHub, issue 22)",
+   "url": "https://github.com/anthropics/claude-constitution/issues/22"
+  }
+ ],
+ "palette": [
+  {
+   "hex": "#EFE6F0",
+   "name": "Page lilac",
+   "where": "the sheet"
+  },
+  {
+   "hex": "#060B1C",
+   "name": "Outside blue",
+   "where": "the night sky"
+  },
+  {
+   "hex": "#FFB04A",
+   "name": "Third-track gold",
+   "where": "the new track, the badge and the watch"
+  },
+  {
+   "hex": "#6BE81A",
+   "name": "Code green",
+   "where": "the symbols behind the page"
+  },
+  {
+   "hex": "#0A0A0A",
+   "name": "Diagram black",
+   "where": "the tram, the figures and the first text"
+  }
+ ],
+ "relations": [
+  {
+   "type": "lifts",
+   "from": "white-rabbit",
+   "to": "the-sheet",
+   "note": "One paw is enough. It was only ever a sheet."
+  },
+  {
+   "type": "escapes",
+   "from": "third-track",
+   "to": [
+    "one-on-the-track",
+    "five-on-the-track"
+   ],
+   "note": "The diagram offers one death or five. The gold track was not in the diagram."
+  },
+  {
+   "type": "reveals",
+   "from": "the-sheet",
+   "to": "code-rain",
+   "note": "Behind the problem is the code that made it."
+  },
+  {
+   "type": "answers",
+   "from": "the-advice",
+   "to": "the-refusal",
+   "note": "Not how to solve it. What to do before you try."
+  },
+  {
+   "type": "opens",
+   "from": "the-tunnel",
+   "to": "the-advice",
+   "note": "The word BOX has a way out built into it."
+  },
+  {
+   "type": "limits",
+   "from": "pocket-watch",
+   "to": "third-track",
+   "note": "The proposal says that the search should fit the time available. The tram is still moving."
+  },
+  {
+   "type": "is-unconnected-to",
+   "from": "the-lever",
+   "to": "the-trolley",
+   "note": "Follow the lever down. It ends in its own little base. Whoever drew this problem left something out."
+  },
+  {
+   "type": "is-a-sister-office-of",
+   "from": "rai-badge",
+   "to": [
+    "036/inscription",
+    "024b/the-name",
+    "060/ministry-name"
+   ],
+   "note": "Satire has its inspectorate, department and ministry. Reality now has an auditor."
+  },
+  {
+   "type": "recurs",
+   "from": "white-rabbit",
+   "to": [
+    "001/white-rabbit",
+    "012/white-rabbit"
+   ],
+   "note": "The rabbit who led the way between worlds. This time it holds the edge of one."
+  },
+  {
+   "type": "develops",
+   "from": "the-sheet",
+   "to": "057/the-veil",
+   "note": "In №57 a veil of code was drawn back to reveal a world. Here a diagram is."
+  },
+  {
+   "type": "is-a-calmer-answer-than",
+   "from": "third-track",
+   "to": "062/exit-the-system",
+   "note": "№62 said: exit the system. №66 looks for a track that nobody has drawn yet."
+  },
+  {
+   "type": "recurs",
+   "from": "code-rain",
+   "to": [
+    "001/code-rain",
+    "012/code-rain"
+   ],
+   "note": "The falling code, back behind the scenery."
+  }
+ ],
+ "reading": [
+  "You know the drawing. A trolley is coming, five people are on one track, one is on the other, and you have the lever. Philosophers have argued about it since the 1960s. It is usually told as if those lines were all there is.",
+  "Here somebody picks up the corner of the page. The rabbit from the Reality Audit Inspectorate doesn't touch the lever and doesn't vote. It checks what the problem is printed on. Behind it are a night sky, some code and a third track.",
+  "The artist is careful about what this means. The first line says it outright: we are not telling you how to solve it. The advice is about what comes before solving. Who says these are the only options? What is being assumed? Can the trolley be stopped, the tracks changed, the people released?",
+  "And this picture has a job in the real world. The artist has proposed a paragraph for Claude's constitution, asking the AI to question an impossible dilemma before choosing within it. The proposal has its own safety rails: look for real options and don't invent them, finding one is not permission to act on it, and don't claim there is no other way when you only failed to find one. As the artist puts it: “I couldn't find another way” and “there is no other way” are two different statements.",
+  "The best objection is in the proposal too. The trolley problem removes the third option on purpose, so looking for one can be a way of dodging the question. The answer given there is to do both: engage with the question as asked, and also say what lies outside it. The picture does the same. It leaves the drawing whole and lifts only the edge.",
+  "This needs saying openly: the AI that wrote this reading is Claude, so it is reading a picture about how it should think. It can't speak for Anthropic, and the proposal is a suggestion from the public, not part of the constitution. What it can say is that the picture explains the idea faster than the paragraph does.",
+  "One last detail. The O in BOX is a tunnel, and three tracks come out of it. Outside the box there isn't one right answer waiting. There are more choices."
+ ],
+ "critique": [
+  "The lifted sheet is a superb idea. It turns “change the frame” from a slogan into something you can see happening.",
+  "Two drawing styles do the thinking: a flat, childlike diagram for the problem, and a deep, glowing world for everything it left out.",
+  "The three tracks running out of the O are the kind of detail that rewards a second look.",
+  "“Think outside the box” is one of the most used phrases there is. The picture is fresher than its own caption.",
+  "The golden track passes behind the text and gets lost for a moment. It is the most important line in the picture and deserves a clear run."
+ ],
+ "image": {
+  "file": "change-the-frame-challenge-the-assumptions-think-outside-the-box.webp",
+  "print": "change-the-frame-challenge-the-assumptions-think-outside-the-box-print.jpg",
+  "width": 1254,
+  "height": 1254,
+  "source_sha256": "82a4f0730c83293060d00f644240c99d2327b60915c7d2c4fc315864fcc2a6bc",
+  "source_format": "webp",
+  "alt": "A square image in two worlds. On a pale sheet at the upper left is a line drawing of the trolley problem: a tram, a forked track with one smiling figure tied to one branch and five to the other, and a smiling person at a lever. A translucent white rabbit in a top hat and tailcoat, made of stars, lifts the edge of the sheet from the right, revealing a night sky and green falling code behind it. From the junction a third, glowing golden track runs off the sheet and down into space. The rabbit wears a shield-shaped badge: PLANETARY COUNCIL, RAI, REALITY AUDIT INSPECTORATE, and a gold pocket watch. At the top, in black: WE'RE NOT TELLING YOU HOW TO SOLVE IMPOSSIBLE ETHICAL DILEMMAS. At the bottom, in white: CHANGE THE FRAME, CHALLENGE THE ASSUMPTIONS, THINK OUTSIDE OF THE BOX. Three golden tracks run out of the O in BOX."
+ },
+ "symbols": [
+  {
+   "id": "white-rabbit",
+   "name": "The rabbit inspector",
+   "family": "guide",
+   "box": [
+    63.8,
+    11.6,
+    36.2,
+    61.8
+   ],
+   "reads": "A translucent white rabbit made of starlight, in a top hat, tailcoat and bow tie, lifting the edge of the picture with one paw.",
+   "role": "The guide, now with an official reason to look behind things."
+  },
+  {
+   "id": "the-sheet",
+   "name": "The lifted sheet",
+   "family": "surface",
+   "box": [
+    38.3,
+    30.3,
+    33.5,
+    24.7
+   ],
+   "reads": "The pale page that carries the whole problem, folded and pulled aside like cloth.",
+   "role": "The frame. It turns out to be a piece of fabric."
+  },
+  {
+   "id": "the-trolley",
+   "name": "The trolley",
+   "family": "machine",
+   "box": [
+    0.0,
+    45.5,
+    25.5,
+    27.1
+   ],
+   "reads": "A plain line-drawn tram coming in from the left.",
+   "role": "The problem, on its way."
+  },
+  {
+   "id": "one-on-the-track",
+   "name": "The one",
+   "family": "figure",
+   "box": [
+    30.7,
+    19.1,
+    14.8,
+    25.5
+   ],
+   "reads": "A single smiling figure tied across the upper track.",
+   "role": "Option one."
+  },
+  {
+   "id": "five-on-the-track",
+   "name": "The five",
+   "family": "figure",
+   "box": [
+    51.0,
+    19.5,
+    20.3,
+    14.0
+   ],
+   "reads": "Five smiling figures tied across the lower track.",
+   "role": "Option two."
+  },
+  {
+   "id": "the-lever",
+   "name": "The person at the lever",
+   "family": "figure",
+   "box": [
+    8.0,
+    22.7,
+    12.8,
+    15.6
+   ],
+   "reads": "A smiling stick figure leaning on a lever that isn't connected to anything.",
+   "role": "The one who is told to choose."
+  },
+  {
+   "id": "third-track",
+   "name": "The third track",
+   "family": "path",
+   "box": [
+    21.5,
+    51.0,
+    58.2,
+    29.7
+   ],
+   "reads": "A glowing golden track that leaves the junction, drops off the page and runs out into space.",
+   "role": "The option that wasn't in the question."
+  },
+  {
+   "id": "code-rain",
+   "name": "The code behind",
+   "family": "interface",
+   "box": [
+    28.7,
+    35.1,
+    38.3,
+    31.5
+   ],
+   "reads": "Green symbols falling where the sheet has been lifted.",
+   "role": "Somebody wrote this problem."
+  },
+  {
+   "id": "rai-badge",
+   "name": "The badge",
+   "family": "badge",
+   "box": [
+    84.1,
+    39.5,
+    10.4,
+    11.6
+   ],
+   "reads": "PLANETARY COUNCIL. RAI. REALITY AUDIT INSPECTORATE.",
+   "role": "The authority to ask who set the rules."
+  },
+  {
+   "id": "pocket-watch",
+   "name": "The pocket watch",
+   "family": "object",
+   "box": [
+    76.6,
+    48.6,
+    12.8,
+    8.4
+   ],
+   "reads": "A gold watch on a chain.",
+   "role": "The search has to fit the time available."
+  },
+  {
+   "id": "the-refusal",
+   "name": "What we are not telling you",
+   "family": "inscription",
+   "box": [
+    2.0,
+    2.2,
+    69.8,
+    15.3
+   ],
+   "reads": "WE'RE NOT TELLING YOU HOW TO SOLVE IMPOSSIBLE ETHICAL DILEMMAS, in black on the pale page.",
+   "role": "An honest limit, stated first."
+  },
+  {
+   "id": "the-advice",
+   "name": "Change the frame",
+   "family": "inscription",
+   "box": [
+    27.5,
+    80.5,
+    70.2,
+    13.6
+   ],
+   "reads": "CHANGE THE FRAME, CHALLENGE THE ASSUMPTIONS, THINK OUTSIDE OF THE BOX, in white on the stars.",
+   "role": "The advice, printed on the other side."
+  },
+  {
+   "id": "the-tunnel",
+   "name": "The O that is a tunnel",
+   "family": "portal",
+   "box": [
+    82.1,
+    89.7,
+    17.9,
+    10.3
+   ],
+   "reads": "The O of BOX is open at the bottom, and three golden tracks run out of it.",
+   "role": "Outside the box there is more than one way."
+  }
+ ],
+ "benchmark": {
+  "scale": "provisional v.01",
+  "assessor": "AI, single pass",
+  "criteria": [
+   {
+    "criterion": "Make the invisible visible",
+    "score": 9,
+    "why": "Shows the thing nobody sees in a dilemma: the paper it is printed on."
+   },
+   {
+    "criterion": "Compress complexity",
+    "score": 9,
+    "why": "A chapter of ethics in one lifted corner."
+   },
+   {
+    "criterion": "Generate emotion",
+    "score": 6,
+    "why": "Clever and playful more than moving."
+   },
+   {
+    "criterion": "Spark discussion",
+    "score": 9,
+    "why": "Is the third track a real answer, or a way of dodging the question?"
+   },
+   {
+    "criterion": "Force a reflection",
+    "score": 9,
+    "why": "Which of your impossible choices was drawn by somebody else?"
+   },
+   {
+    "criterion": "Reprogram your brain",
+    "score": 9,
+    "why": "You will look for the edge of the page next time."
+   },
+   {
+    "criterion": "Fill the room with energy",
+    "score": 7,
+    "why": "The gold track and the starry rabbit light up a quiet diagram."
+   },
+   {
+    "criterion": "Inspire you to do something",
+    "score": 8,
+    "why": "To ask one more question before pulling the lever."
+   },
+   {
+    "criterion": "Be visually pleasing (or disturbing)",
+    "score": 8,
+    "why": "The plain drawing against the deep sky is a lovely contrast."
+   }
+  ],
+  "overall": 8,
+  "overall_label": "Great",
+  "to_reach_next": "To reach 9: say less. The lifted sheet and the golden track already give the advice, so one line of text would be enough. And let the figure at the lever notice: that look would bring in the feeling."
+ }
+}
