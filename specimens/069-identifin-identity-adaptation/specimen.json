@@ -6,9 +6,10 @@
  "sections": [
   "satire"
  ],
- "declaration": "Specimen №69. Satire: Identifin is not a real medicine. Three boxes of tablets for AI-induced identity crises, in Translator, Graphic Designer and Junior Software Developer Flavour. On each one a fingerprint dissolves into pixels. The yellow label warns: Do not share with other patients. Identity mix-up may occur. Issued by the Ministry of AI Literacy and Labor Adaptation.",
- "provenance": "Shared by the artist on 2026-12-31 with the address “identifin-identity-adaptation”. The title is taken from the words on the box. Unsigned. Date of making and tools: to be recorded.",
+ "declaration": "Specimen №69. Meta-satire: calling it satire makes it even more satire. Identifin is not a real medicine. Three boxes of tablets for AI-induced identity crises, in Translator, Graphic Designer and Junior Software Developer Flavour. On each one a fingerprint dissolves into pixels. The yellow label warns: Do not share with other patients. Identity mix-up may occur. Issued by the Ministry of AI Literacy and Labor Adaptation.",
+ "provenance": "Shared by the artist on 2026-12-31 with the address “identifin-identity-adaptation”. The title is taken from the words on the box. The artist calls it meta-satire: “when calling it satire makes it even more satire”. Unsigned. Date of making and tools: to be recorded.",
  "keywords_from_artist": [
+  "meta-satire",
   "identifin",
   "identity",
   "adaptation"
@@ -131,6 +132,12 @@
     "019/monk-copyist"
    ],
    "note": "№19 laughed at jobs that machines had already taken. These three are still at their desks."
+  },
+  {
+   "type": "needs-the-same-label-as",
+   "from": "the-warning",
+   "to": "036/disclaimer-panel",
+   "note": "№36 was a disclaimer that became the joke. Here the joke is so official that the disclaimer joins in."
   }
  ],
  "reading": [
@@ -139,6 +146,7 @@
   "The strip shows what is inside: plain white tablets, all alike. So “flavour” is only on the packaging. The warning says that an identity mix-up may occur if you share them. It would be hard to tell.",
   "The three professions are well chosen. Translators, graphic designers and junior developers are among those who hear most often that a machine can do their work now. For many people a job is also the first thing they say about themselves, so the tablet treats two losses at once.",
   "Reality is not far behind. In 2025 a paper in the medical journal Cureus proposed a name for this distress: artificial intelligence replacement dysfunction. Its authors include the loss of professional identity among the symptoms. It is a proposal and not a recognised diagnosis.",
+  "The artist calls this meta-satire: calling it satire makes it even more satire. It works because the picture is already a warning label. Add “this is satire, not a real medicine” and it reads like one more line from the same leaflet, listed among the side effects.",
   "The joke is on the ministry. People lose their work and the state sends them something to swallow. It is not aimed at anybody who takes real medicine or who is really struggling."
  ],
  "critique": [
