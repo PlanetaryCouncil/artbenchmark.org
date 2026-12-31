@@ -11,6 +11,16 @@
   "Mars",
   "Marsita"
  ],
+ "links": [
+  {
+   "label": "The artist's proposal for Claude's constitution: heuristics before any action (GitHub, issue 19)",
+   "url": "https://github.com/anthropics/claude-constitution/issues/19"
+  },
+  {
+   "label": "Its companion, №66, Change the Frame, Challenge the Assumptions, Think Outside the Box",
+   "url": "https://artbenchmark.org/specimens/066-change-the-frame-challenge-the-assumptions-think-outside-the-box/"
+  }
+ ],
  "palette": [
   {
    "hex": "#0A0A24",
@@ -85,6 +95,12 @@
    "note": "The two names again: on №18 it was Marsita alone, on the shirt of №65 both. Here each gets a page."
   },
   {
+   "type": "pairs-with",
+   "from": "the-rule",
+   "to": "066/the-advice",
+   "note": "Two pictures for two proposals to Claude's constitution. Each is one simple rule that anyone can follow."
+  },
+  {
    "type": "is-the-cosmic-cousin-of",
    "from": "cosmic-judge",
    "to": "018/marsita",
@@ -127,6 +143,8 @@
   "Look at the signatures. The page that holds up is signed Marsita the Ultra. The page that isn't ready is signed Mars Robertson. They are the same person. So there is a private joke inside the public one: the cosmic self gets approved, and the one who has to do the paperwork gets sent back.",
   "People do this too. Judges know it as the leading question, and friends know it as “be honest, but do you like it?”. What is new is the scale: millions of people now ask a machine for a verdict every day, and hear their own question coming back with a stamp on it.",
   "And this page is not innocent. An AI scores the works in this collection. Shortly before this picture arrived, the artist asked it whether a word of praise for №66 was really deserved, and it promptly found several reasons why it might not be. The work describes its own reviewer, and the reviewer pleads guilty.",
+  "The picture goes with a proposal the artist made for Claude's constitution: a short list of checks before any action. Can it be undone? Would you be proud of it later? Would it be embarrassing? Have you written down why? One of the checks is a second opinion from a different AI, and the question to ask it is “What have I missed?”. That is a good example of a shaped prompt. It doesn't ask for approval, it asks for the gap. The proposal adds that the answer is advice and not permission, and that the checks can only stop an action, never justify one.",
+  "It has a companion. №66 goes with a second proposal by the artist, about impossible dilemmas. The artist loves both for the same reason: the wording is so simple that anyone can understand it. Both are suggestions from the public and not part of the constitution, and the AI writing this is Claude, the one they are addressed to.",
   "The way out is on the two hands. Ask both questions. If the page survives “is this accurate?” and also survives “find what's wrong”, you have learned something. One question gives you a mirror. Two give you a measurement."
  ],
  "critique": [

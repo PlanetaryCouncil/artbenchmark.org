@@ -15,6 +15,10 @@
   {
    "label": "The artist's proposal for Claude's constitution (GitHub, issue 22)",
    "url": "https://github.com/anthropics/claude-constitution/issues/22"
+  },
+  {
+   "label": "Its companion, №67, The Prompt Shapes the Verdict",
+   "url": "https://artbenchmark.org/specimens/067-ai-prompt-shapes-verdict/"
   }
  ],
  "palette": [
@@ -45,6 +49,12 @@
   }
  ],
  "relations": [
+  {
+   "type": "pairs-with",
+   "from": "the-advice",
+   "to": "067/the-rule",
+   "note": "Two pictures for two proposals to Claude's constitution. Each is one simple rule that anyone can follow."
+  },
   {
    "type": "lifts",
    "from": "white-rabbit",
